@@ -9,7 +9,7 @@ T = {
     lang="en", root="", other="it/2027.html", title="Paganello 2027 · Edition, fees and registration",
     desc="Paganello 2027, XXXVI edition: 26–29 March 2027 on Rimini Beach. Divisions and team slots, fees, registration deadlines, payment, food and lodging, how to get here and the programme.",
     skip="Skip to content", mainnav="Main", menu="Menu",
-    nav=["2027", "Registration", "Teams", "Schedule", "About"], cta="Register your team", sched="Schedule",
+    nav=["2027", "Rules &amp; format", "Teams", "Schedule", "About"], cta="Register your team", sched="Schedule",
     edition="XXXVI Edition", easter="Easter 2027", dates="26–29 March 2027", place="Rimini Beach",
     h1="Paganello 2027", where="Paga Village · Lungomare Murri, Parco del Mare, Rimini",
     theme="Theme of the edition: it’s a secret, for now",
@@ -71,7 +71,7 @@ T = {
     lang="it", root="../", other="../2027.html", title="Paganello 2027 · Edizione, quote e iscrizioni",
     desc="Paganello 2027, XXXVI edizione: 26–29 marzo 2027 sulla spiaggia di Rimini. Divisioni e posti, quote, scadenze, pagamento, alloggio e cibo, come arrivare e programma.",
     skip="Vai al contenuto", mainnav="Principale", menu="Menu",
-    nav=["2027", "Iscrizioni", "Squadre", "Schedule", "Chi siamo"], cta="Iscrivi la squadra", sched="Schedule",
+    nav=["2027", "Regole e formato", "Squadre", "Schedule", "Chi siamo"], cta="Iscrivi la squadra", sched="Schedule",
     edition="XXXVI edizione", easter="Pasqua 2027", dates="26–29 marzo 2027", place="Rimini Beach",
     h1="Paganello 2027", where="Paga Village · Lungomare Murri, Parco del Mare, Rimini",
     theme="Tema dell’edizione: per ora è un segreto",
@@ -133,14 +133,15 @@ T = {
 
 AC = ' aria-current="page"'
 TI = ' tabindex="-1"'
+NAVH = ["2027.html", "rules.html", "#", "#", "#"]
 ICON_COPY = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8" fill="none" stroke="currentColor" stroke-width="2"/></svg>'
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 def page(k):
     t = T[k]; r = t["root"]
     home = "index.html"
-    navlinks = "\n".join(f'      <a href="{"2027.html" if i==0 else "#"}"{AC if i==0 else ""}>{n}</a>' for i,n in enumerate(t["nav"]))
-    menulinks = "".join(f'<a href="{"2027.html" if i==0 else "#"}">{n}</a>' for i,n in enumerate(t["nav"]))
+    navlinks = "\n".join(f'      <a href="{NAVH[i]}"{AC if i==0 else ""}>{n}</a>' for i,n in enumerate(t["nav"]))
+    menulinks = "".join(f'<a href="{NAVH[i]}">{n}</a>' for i,n in enumerate(t["nav"]))
     chips = "\n".join(f'      <li><a href="#{a}">{b}</a></li>' for a,b in t["chips"])
     divs = "\n".join(f'''      <li><a class="ed-div" href="#">
         <span class="ed-div__name">{n}</span>
@@ -171,7 +172,7 @@ def page(k):
     daytabs = "\n".join(f'        <button type="button" role="tab" id="dtab-{n}" aria-controls="day-{n}" aria-selected="{"true" if n==0 else "false"}"{"" if n==0 else TI}><span>{d}</span><span>{w}</span></button>' for n,(d,w,_) in enumerate(t["days"]))
     days = "\n".join(f'''    <ul class="ed-agenda" role="tabpanel" id="day-{n}" aria-labelledby="dtab-{n}"{"" if n==0 else " hidden"}>{"".join(ev(e) for e in items)}{fin if n==3 else ""}</ul>''' for n,(d,w,items) in enumerate(t["days"]))
     flinks = "".join(f'<li><a href="#">{x}</a></li>' for x in t["foot_links"])
-    tlinks = "".join(f'<li><a href="{"2027.html" if i==0 else "#"}">{n}</a></li>' for i,n in enumerate(t["nav"]))
+    tlinks = "".join(f'<li><a href="{NAVH[i]}">{n}</a></li>' for i,n in enumerate(t["nav"]))
     it_href = "it/2027.html" if k=="en" else "2027.html"
     en_href = "2027.html" if k=="en" else "../2027.html"
     return f'''<!DOCTYPE html>
@@ -186,8 +187,8 @@ def page(k):
 <link rel="preload" href="{r}fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="{r}css/style.css?v=20261218b">
-<link rel="stylesheet" href="{r}css/edition.css?v=20261218b">
+<link rel="stylesheet" href="{r}css/style.css?v=20261218c">
+<link rel="stylesheet" href="{r}css/edition.css?v=20261218c">
 </head>
 <body>
 <!-- Generato da build-2027.py: modifica i testi lì, non qui -->
@@ -434,8 +435,8 @@ def page(k):
   <a class="btn btn--sm" href="#" data-phase="closed">{t["sched"]}</a>
 </div>
 
-<script src="{r}js/main.js?v=20261218b" defer></script>
-<script src="{r}js/edition.js?v=20261218b" defer></script>
+<script src="{r}js/main.js?v=20261218c" defer></script>
+<script src="{r}js/edition.js?v=20261218c" defer></script>
 </body>
 </html>
 '''

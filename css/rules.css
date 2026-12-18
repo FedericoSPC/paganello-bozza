@@ -1,0 +1,69 @@
+/* Paganello · pagina "Rules & format" (rules.html, it/rules.html)
+   Dal wireframe Figma "Gioca · Formato" (nodo 21:622). Usa testata, barra sezioni, sezioni, schede e card di edition.css. */
+
+/* ---------- 1 · Testata ---------- */
+.rf-head .ed-head__in { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+.rf-kicker { margin-bottom: var(--s5); color: var(--blue-ink); font-size: var(--fs-lg); }
+.rf-lead { max-width: 56ch; margin-top: var(--s5); font-size: var(--fs-xl); line-height: 1.35; }
+.rf-head__link { margin-top: var(--s5); }
+.rf-head__ill { width: 160px; margin: 0 var(--s6) var(--s2) 0; }
+
+/* ---------- 3 · Regole in breve ---------- */
+.rf-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); }
+.rf-stat { display: grid; align-content: start; gap: var(--s2); min-height: 10rem; padding: var(--s5); border-radius: 20px; background: var(--mist); }
+.rf-stat strong { font: 700 var(--fs-6xl)/1 var(--display); letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.rf-stat span { color: var(--ink-2); font-size: var(--fs-sm); line-height: 1.45; max-width: 26ch; }
+
+.rf-except { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--s5) var(--s7); margin-top: var(--s5); padding: var(--s6); border-radius: var(--radius); background: var(--butter); }
+.rf-except h3 { font-size: var(--fs-2xl); }
+.rf-except ul { display: grid; gap: var(--s3); }
+.rf-except li { position: relative; padding-left: var(--s5); text-wrap: pretty; }
+.rf-except li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); box-shadow: inset 0 0 0 1.5px var(--ink); }
+
+/* ---------- 5 · Gironi e tabelloni: testo semplice su bianco ---------- */
+.rf-plain { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5) var(--s7); }
+.rf-plain > div { padding-top: var(--s4); border-top: 1px solid var(--line); }
+.rf-plain h3 { font-size: var(--fs-xl); margin-bottom: var(--s3); }
+.rf-plain p { max-width: 52ch; }
+
+/* ---------- 4 · Formato per divisione ----------
+   Volutamente semplice: un titolo e un elenco numerato per divisione, così ogni anno si cambia solo il testo. */
+.rf-tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.rf-format__meta { padding: var(--s3) 0 var(--s4); color: var(--ink-2); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.rf-format ol { counter-reset: step; border-top: 1px solid var(--line); }
+.rf-format li { counter-increment: step; display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: var(--s4); align-items: baseline; padding: var(--s4) 0; border-bottom: 1px solid var(--line); text-wrap: pretty; }
+.rf-format li > span { max-width: 72ch; }
+.rf-format li::before { content: counter(step); font: 700 var(--fs-xl)/1 var(--display); color: var(--blue-deep); font-variant-numeric: tabular-nums; }
+.nowrap { white-space: nowrap; }
+
+/* ---------- 6 · Dettagli ---------- */
+.rf-acc { border-bottom: 1px solid var(--line); }
+.rf-acc summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s4); min-height: 4rem; padding: var(--s3) 0;
+  list-style: none; cursor: pointer; font: 700 var(--fs-xl)/1.2 var(--display); letter-spacing: -.02em;
+}
+.rf-acc summary::-webkit-details-marker { display: none; }
+.rf-acc summary::after { content: "+"; flex: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--mist); font: 500 var(--fs-lg)/1 var(--body); color: var(--ink); transition: background-color .2s var(--ease); }
+.rf-acc summary:hover::after { background: var(--tag); }
+.rf-acc[open] summary::after { content: "–"; }
+.rf-acc p { max-width: 68ch; padding: 0 0 var(--s5); color: var(--ink); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1080px) {
+  .rf-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rf-except { grid-template-columns: 1fr; }
+  .rf-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .rf-head .ed-head__in { grid-template-columns: 1fr; }
+  .rf-head__ill { display: none; }
+  .rf-kicker { font-size: var(--fs-sm); margin-bottom: var(--s4); }
+  .rf-lead { font-size: var(--fs-lg); }
+  .rf-stat { min-height: 0; padding: var(--s4); }
+  .rf-stat strong { font-size: var(--fs-5xl); }
+  .rf-except { padding: var(--s5); }
+  .rf-plain { grid-template-columns: 1fr; gap: var(--s6); }
+  .rf-tabs button { min-width: 8rem; }
+  .rf-format li { grid-template-columns: 2rem minmax(0, 1fr); gap: var(--s3); }
+  .rf-acc summary { font-size: var(--fs-lg); }
+}
