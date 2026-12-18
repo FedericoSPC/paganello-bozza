@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="it" data-registrations="open">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paganello 2027 · 26–29 marzo · Rimini Beach</title>
+<meta name="claude:search" content="Bozza della Home di un torneo di beach ultimate a Rimini. Nav bianca flottante, logo Paganello disegnato a mano e un grande video con il claim sopra, testo introduttivo, divisioni con foto che cambia in hover, tre card color burro con illustrazioni naive, fascia azzurra con i numeri, card Green e nastro di loghi partner; footer a pannello bianco su foto scura.">
+<meta name="description" content="Paganello, il primo torneo di beach ultimate frisbee al mondo, sulla spiaggia di Rimini dal 1991. 26–29 marzo 2027, Rimini Beach.">
+<meta name="theme-color" content="#EAF4F7">
+<link rel="preload" href="../fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../css/style.css?v=20261218b">
+</head>
+<body>
+
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+
+<header class="nav" data-nav>
+  <div class="nav__bar">
+    <a class="nav__logo" href="index.html" aria-label="Paganello, home">
+      <img src="../img/figma/logo-sole-nav.svg" alt="" width="32" height="30">
+    </a>
+    <nav class="nav__links" aria-label="Principale">
+      <a href="2027.html">2027</a>
+      <a href="#">Iscrizioni</a>
+      <a href="#">Squadre</a>
+      <a href="#">Schedule</a>
+      <a href="#">Chi siamo</a>
+    </nav>
+    <div class="nav__tools">
+      <!-- Bottone principale: cambia con data-registrations su <html> (open = iscrizioni aperte, closed = chiuse) -->
+      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
+      <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="sr">Menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <a href="2027.html">2027</a><a href="#">Iscrizioni</a><a href="#">Squadre</a><a href="#">Schedule</a><a href="#">Chi siamo</a>
+  </div>
+</header>
+
+<main id="contenuto">
+
+<!-- 1 · Hero: logo, date, video con il claim -->
+<section class="hero" aria-labelledby="hero-title" data-hero>
+  <div class="hero__copy">
+    <p class="hero__when"><span>XXXVI Edizione</span> <time class="hero__date" datetime="2027-03-26">26–29 marzo 2027</time> <span>Rimini Beach</span></p>
+    <h1 id="hero-title" class="hero__logo">
+      <img class="hero__sun" src="../img/figma/logo-sole.svg" alt="" width="193" height="181">
+      <img class="hero__word" src="../img/figma/logo-scritta.svg" alt="Paganello" width="506" height="92">
+    </h1>
+    <!-- Mobile only: the main button moves from the nav into the hero -->
+    <p class="hero__cta">
+      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
+      <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+    </p>
+  </div>
+
+  <figure class="hero__media">
+    <div class="hero__video" data-video>
+      <iframe src="https://player.vimeo.com/video/1253878552?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;autopause=0&amp;dnt=1" title="Video del Paganello in spiaggia a Rimini" allow="autoplay; fullscreen; picture-in-picture" loading="eager" tabindex="-1"></iframe>
+    </div>
+    <p class="hero__claim" lang="en">The Beach Ultimate Experience</p>
+    <figcaption class="hero__bar">
+      <a class="hero__credit" href="https://www.instagram.com/pablonaya71/" target="_blank" rel="noopener"><span class="sr">Video di </span>@pablonaya71</a>
+      <span class="hero__ctrls">
+        <button class="hero__btn" type="button" data-video-toggle aria-pressed="false">
+          <img class="i-pause" src="../img/figma/i-pausa.svg" alt="" width="18" height="18">
+          <svg class="i-play" viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path d="M5.5 3.6v10.8l9-5.4z" fill="#0B2A3C"/></svg>
+          <span class="sr" data-video-label>Metti in pausa il video</span>
+        </button>
+        <button class="hero__btn" type="button" data-lightbox-open aria-haspopup="dialog">
+          <img src="../img/figma/i-schermo-intero.svg" alt="" width="20" height="18">
+          <span class="sr">Guarda il video a tutto schermo</span>
+        </button>
+      </span>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- Lightbox: il video a tutto schermo, senza scritte -->
+<dialog class="lightbox" aria-label="Video del Paganello" data-lightbox>
+  <div class="lightbox__frame" data-lightbox-frame></div>
+  <button class="lightbox__close" type="button" data-lightbox-close>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span class="sr">Chiudi il video</span>
+  </button>
+</dialog>
+
+<!-- 2 · Introduzione -->
+<section class="intro" aria-label="Il Paganello">
+  <div class="intro__box">
+  <img class="intro__ill" src="../img/figma/naive-pesce.svg" alt="" width="137" height="49">
+  <p>Il Paganello è il primo torneo di Beach Ultimate Frisbee al mondo, che si tiene sulla spiaggia di Rimini dal 1991. Maggior attrazione della Pasqua riminese, il Paganello raccoglie migliaia tra giocatori, appassionati e tifosi.</p>
+  </div>
+</section>
+
+<!-- 3 · Divisioni: la foto cambia con la divisione in hover -->
+<section class="divisions" aria-labelledby="div-title" data-divisions>
+  <div class="divisions__head">
+    <h2 id="div-title">166 posti, sei divisioni</h2>
+    <p>Ogni divisione ha i suoi posti. Scegli dove giocare prima che si riempiano.</p>
+  </div>
+  <div class="divisions__body">
+    <figure class="divisions__photo" aria-hidden="true">
+      <img class="is-on" data-dv-photo="0" src="../img/div-real-mixed.webp" alt="" width="1400" height="1282" loading="lazy">
+      <img data-dv-photo="1" src="../img/div-loose-mixed.webp" alt="" width="1400" height="1050" loading="lazy">
+      <img data-dv-photo="2" src="../img/div-open.webp" alt="" width="1400" height="933" loading="lazy">
+      <img data-dv-photo="3" src="../img/div-women.webp" alt="" width="1400" height="933" loading="lazy">
+      <img data-dv-photo="4" src="../img/div-u20.webp" alt="" width="1400" height="933" loading="lazy">
+      <img data-dv-photo="5" src="../img/div-u15.webp" alt="" width="1400" height="933" loading="lazy">
+    </figure>
+    <ul class="dvlist">
+      <li><a class="dv" href="#" data-dv="0"><span class="dv__name">Real Mixed</span><span class="dv__note">2–3 donne/uomini in campo</span><span class="tag">48 squadre</span></a></li>
+      <li><a class="dv" href="#" data-dv="1"><span class="dv__name">Loose Mixed</span><span class="dv__note">1–2 donne in campo</span><span class="tag">24 squadre</span></a></li>
+      <li><a class="dv" href="#" data-dv="2"><span class="dv__name">Open</span><span class="dv__note">Divisione aperta</span><span class="tag">32 squadre</span></a></li>
+      <li><a class="dv" href="#" data-dv="3"><span class="dv__name">Women</span><span class="dv__note">Divisione femminile</span><span class="tag">32 squadre</span></a></li>
+      <li><a class="dv" href="#" data-dv="4"><span class="dv__name">U20</span><span class="dv__note">Junior</span><span class="tag">16 squadre</span></a></li>
+      <li><a class="dv" href="#" data-dv="5"><span class="dv__name">U15</span><span class="dv__note">Junior</span><span class="tag">14 squadre</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4 · Tre porte -->
+<nav class="doors" aria-label="Esplora il Paganello">
+  <ul class="doors__row">
+    <li><a class="card" href="2027.html">
+      <img class="card__ill" src="../img/figma/naive-lisca.svg" alt="" width="64" height="64">
+      <span class="card__word">2027</span>
+      <span class="card__text">Sei divisioni, 166 squadre, quattro giorni sulla sabbia a Pasqua</span>
+      <span class="card__go" aria-hidden="true"><img src="../img/figma/i-freccia.svg" alt="" width="20" height="20"></span>
+    </a></li>
+    <li><a class="card" href="#">
+      <img class="card__ill" src="../img/figma/naive-pesce-palla.svg" alt="" width="64" height="52">
+      <span class="card__word">Iscriviti</span>
+      <span class="card__text">Regole, formato per divisione, pick-up, junior e freestyle</span>
+      <span class="card__go" aria-hidden="true"><img src="../img/figma/i-freccia.svg" alt="" width="20" height="20"></span>
+    </a></li>
+    <li><a class="card" href="#">
+      <img class="card__ill" src="../img/figma/naive-rana.svg" alt="" width="64" height="55">
+      <span class="card__word">Chi siamo</span>
+      <span class="card__text">Cosa facciamo e soprattutto perché lo facciamo</span>
+      <span class="card__go" aria-hidden="true"><img src="../img/figma/i-freccia.svg" alt="" width="20" height="20"></span>
+    </a></li>
+  </ul>
+</nav>
+
+<!-- 5 · Numeri -->
+<section class="stats" aria-labelledby="stats-title">
+  <h2 id="stats-title" class="sr">Il Paganello in numeri</h2>
+  <dl class="stats__list">
+    <div><dt>Edizione</dt><dd>36</dd></div>
+    <div><dt><span class="stats__long">Nazioni partecipanti</span><span class="stats__short">Nazioni</span></dt><dd>20+</dd></div>
+    <div><dt>Giocatori</dt><dd>2.000+</dd></div>
+    <div><dt>Spettatori</dt><dd>20.000+</dd></div>
+  </dl>
+</section>
+
+<!-- 6 · Green -->
+<section class="greenwrap" aria-labelledby="green-title">
+  <article class="green">
+    <div class="green__body">
+      <img class="green__logo" src="../img/figma/logo-green.svg" alt="Green Paganello" width="141" height="56">
+      <div class="green__text">
+        <h2 id="green-title">Green Paganello</h2>
+        <p>Il progetto per un torneo da 166 squadre senza plastica monouso.</p>
+      </div>
+    </div>
+    <a class="link" href="#">Scopri il progetto
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </article>
+</section>
+
+<!-- 7 · Partner: nastro che scorre, si ferma in hover -->
+<section class="partners" aria-labelledby="partner-title">
+  <div class="partners__head">
+    <h2 id="partner-title">Con il sostegno di</h2>
+    <a class="link" href="#">Diventa partner</a>
+  </div>
+  <div class="ribbon" data-ribbon>
+    <div class="ribbon__track">
+      <ul class="ribbon__list">
+        <li><a href="#"><img src="../img/partner/comune-rimini.jpg" alt="Comune di Rimini" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/provincia-rimini.png" alt="Provincia di Rimini" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/regione-er.png" alt="Regione Emilia-Romagna" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/visit-er.png" alt="Visit Emilia Romagna" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/romagna-acque.png" alt="Romagna Acque" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/generali.png" alt="Generali" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/rossopomodoro.png" alt="Rossopomodoro" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/eurodisc.png" alt="Eurodisc" loading="lazy"></a></li>
+        <li><a href="#"><img src="../img/partner/lsdf.png" alt="LSDF" loading="lazy"></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 8 · Footer: pannello bianco sopra una foto scura -->
+<footer class="foot">
+  <img class="foot__bg" src="../img/footer.webp" alt="" width="2000" height="1333" loading="lazy">
+  <div class="foot__panel">
+    <div class="foot__cols">
+      <div class="foot__col">
+        <h2>Il torneo</h2>
+        <ul><li><a href="2027.html">2027</a></li><li><a href="#">Iscrizioni</a></li><li><a href="#">Squadre</a></li><li><a href="#">Schedule</a></li><li><a href="#">Chi siamo</a></li></ul>
+      </div>
+      <div class="foot__col">
+        <h2>Info</h2>
+        <ul><li><a href="#">FAQ</a></li><li><a href="#">Come arrivare</a></li><li><a href="#">Alloggio e cibo</a></li><li><a href="#">Contatti</a></li></ul>
+      </div>
+      <div class="foot__col foot__col--wide">
+        <h2>Scrivici</h2>
+        <p><a class="foot__mail" href="mailto:info@paganello.com">info@paganello.com</a></p>
+        <p class="foot__small">Iscrizioni, squadre e organizzazione</p>
+        <p><a class="foot__mail" href="mailto:hotel@paganello.com">hotel@paganello.com</a></p>
+        <p class="foot__small">Alloggi convenzionati</p>
+      </div>
+    </div>
+    <div class="foot__legal">
+      <div class="foot__left">
+        <ul><li><a href="#">Privacy e cookie</a></li></ul>
+        <nav class="lang" aria-label="Lingua">
+          <a href="index.html" lang="it" hreflang="it" aria-current="page">IT<span class="sr"> · Italiano</span></a>
+          <a href="../index.html" lang="en" hreflang="en">EN<span class="sr"> · English</span></a>
+        </nav>
+      </div>
+      <ul class="foot__social"><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li><li><a href="#">YouTube</a></li></ul>
+    </div>
+  </div>
+  <div class="foot__base">
+    <p class="foot__credits">© Paganello · Bozza di design, dicembre 2026. Menu, modulo e link non ancora collegati. Video: Pablo Naya (@pablonaya71), su Vimeo. Foto del Paganello. Loghi partner dal sito attuale.</p>
+    <p class="foot__word">
+      <img src="../img/figma/logo-sole-bianco.svg" alt="" width="56" height="52">
+      <img src="../img/figma/logo-scritta-bianca.svg" alt="Paganello" width="147" height="26">
+    </p>
+  </div>
+</footer>
+
+<div class="dock" data-dock>
+  <p data-phase="open"><strong>Chiude il 6 dic</strong> · senza caparra</p>
+  <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
+  <p data-phase="closed"><strong>26–29 marzo</strong> · Rimini Beach</p>
+  <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+</div>
+
+<script src="../js/main.js?v=20261218b" defer></script>
+</body>
+</html>

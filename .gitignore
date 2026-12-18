@@ -1,0 +1,7 @@
+# Originali pesanti delle foto: nel sito si usano le versioni .webp
+img/src/
+img/*.jpg
+img/*.JPG
+# Copia di lavoro della home
+*.tpl.html
+.DS_Store
