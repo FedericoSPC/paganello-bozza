@@ -1,15 +1,20 @@
-# Genera site/teams.html (EN) e site/it/teams.html (IT): "Teams" / "Squadre".
-# Uso: python3 build-teams.py   (dalla cartella site)
-# Struttura dal wireframe "Wireframe Paganello" su Claude (scheda Squadre e Schedule).
-# Dati delle edizioni passate in data/teams-archive.json (in futuro dal CMS/DB):
-#   2026 da schedule.paganello.com/api, video delle finali dal canale YouTube dell'anno.
-# Anno in corso: niente lista finché non è ufficiale; lo stato segue la fase di js/phase.js.
+# Genera teams.html (EN) e it/teams.html (IT): "Teams" / "Squadre".
+# Uso: python3 build-teams.py   (dalla cartella site, o da prototipo/sito per il prototipo)
+# Layout dal Figma "wireframe-Paga", pagina Teams (nodo 676:431), dicembre 2026.
+# Dati: data/teams-archive.json (anni passati: piazzamento, nazione, premio Spirit, finali in video)
+#       data/teams-2027-esempio.json (DATI DI ESEMPIO: lista 2027 in ordine di seeding, da sostituire).
+# Anno in corso: lo stato segue le 7 fasi di js/phase.js. La lista compare solo quando è ufficiale
+# (fase "Squadre confermate" a lista pubblicata e dopo), sempre intera e in ordine di seeding.
+# Il seeding iniziale resta, con i numeri, finché dopo il torneo non viene sostituito dalla classifica
+# finale (interruttore dell'edizione, in anteprima ?classifica=1 nella fase post; classifica 2027 DI ESEMPIO).
 
-import json
+import json, random
 from pathlib import Path
 
-V = "20261219c"
+V = "20261219v"
 SCHED = "https://schedule.paganello.com/"
+FORM = "https://forms.gle/"
+YT = "https://www.youtube.com/@ULTIdotTV"
 NEWTAB = ' target="_blank" rel="noopener"'   # i link esterni (Schedule) si aprono in una nuova scheda
 def ext(h): return NEWTAB if h.startswith("http") else ""
 NAVH = ["2027.html", "rules.html", "teams.html", SCHED, "about.html"]
@@ -18,40 +23,56 @@ ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><pat
 SEARCH = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 PLAY = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>'
 DIVS = ["Real Mixed", "Loose Mixed", "Open", "Women", "U20", "U15"]
-FORM = "https://forms.gle/"
-SCHEDULE = "https://schedule.paganello.com/"
 
 here = Path(__file__).parent
 ARCHIVE = json.loads((here / "data" / "teams-archive.json").read_text(encoding="utf-8"))["years"]
-CURRENT = {"year": 2027, "edition": "XXXVI"}
+SAMPLE = json.loads((here / "data" / "teams-2027-esempio.json").read_text(encoding="utf-8"))
+CURRENT = {"year": 2027, "edition": "XXXVI", "teams": SAMPLE["teams"]}
+# Classifica finale 2027 DI ESEMPIO, ricavata dalla lista di esempio: piazzamenti mescolati e un premio Spirit per divisione
+def sample_ranking():
+    rnd = random.Random(2027); out = []
+    for d in DIVS:
+        rows = [dict(x) for x in SAMPLE["teams"] if x["div"] == d]
+        rnd.shuffle(rows)
+        for i, x in enumerate(rows, 1): x["pos"] = i
+        if len(rows) > 3: rnd.choice(rows[3:])["sotg"] = True
+        out += rows
+    return out
+RANKING = {"year": 2027, "teams": sample_ranking()}
 
 T = {
   "en": dict(
     lang="en", root="", title="Teams · Paganello", skip="Skip to content", mainnav="Main", menu="Menu",
     desc="The teams of every Paganello edition, with final placements and the finals on video. The 2027 list goes up when it is official, before the tournament.",
-    nav=["2027", "Rules &amp; format", "Teams", "Schedule", "About"], cta="Register your team", sched="Schedule",
+    nav=["2027", "Rules &amp; format", "Teams", "Schedule", "About"], cta="Register your team",
     kicker="Every edition, every team", h1="Teams",
     lead="Final placements of every division and the finals on video. The list of the current edition goes up only when it is official.",
-    years="Edition", now="now", all="All", search_l="Search a team or a nation", search_ph="Search a team or a nation…",
-    none="No team matches your search.", pos="Pos.", team="Team", nation="Nation", teams="teams",
+    years="Edition", divs="Division", search_l="Search a team or a nation", search_ph="Search a team or a nation…",
+    none="No team matches your search.", teams="teams", pos="Position", seed="Seed",
+    placement="Final placement", seeding="Initial seeding",
+    more="See the full placement", less="Show the podium only",
     finals_h="The finals", finals_more="See all on YouTube", final="final",
     finals_part="The other finals of this edition aren’t on video.", finals_none="No videos for this edition.",
     teams_none="The teams of this edition aren’t in the archive yet.",
-    intl="Intl", intl_t="International team",
-    # Anno in corso: uno stato per fase (vedi js/phase.js e CONTESTO.md, "Stati per fase")
+    intl="Intl", intl_t="International team", sotg="SOTG", sotg_t="Spirit of the Game award",
+    sample="Sample data for the draft: the real list will replace it.",
+    sample_sotg="SOTG awards are sample data for the draft.",
+    sample_rank="Sample data for the draft: the final ranking replaces the initial seeding when it is published after the tournament.",
     cur_label="Paganello 2027", cur_rule="The 2027 list goes up here only when it is official, before the tournament.",
+    # Scheda grande (lista non ancora pubblica): una per fase
     states=[
-      ("before", "Pre-registration opens on 30 October.", [("line", "Registration and deadlines", "2027.html#registration")]),
-      ("pre", "Pre-registration is open until 6 December, with no deposit.", [("main", "Register your team", FORM), ("text", "No team? Register as a pick-up player", "rules.html#pickup")]),
-      ("selection", "Pre-registration is closed and we’re choosing the teams. Selected teams hear from us by email on 13 December.", [("line", "How registration works", "2027.html#registration")]),
-      ("deposit", "Selected teams: confirm your spot with the deposit by 27 December.", [("line", "Payment details", "2027.html#payment")]),
-      ("balance", "Spot confirmed: the balance is due by 1 February.", [("line", "Payment details", "2027.html#payment")]),
-      ("ready", "The teams are confirmed. The official list goes up here before the tournament.", [("line", "Paganello 2027", "2027.html")]),
-      ("official soon", "The official 2027 list is out.", [("line", "Event schedule", "2027.html#programme")]),
-      ("live", "Paganello 2027 is on: games, results and live streams are in Schedule.", [("main", "Follow Schedule", SCHEDULE)]),
-      ("done", "Paganello 2027 is over. Placements and finals will be here soon.", [("line", "Finals on YouTube", "https://www.youtube.com/@ULTIdotTV")]),
+      ("save", "Pre-registration opens on 30 October.", [("line", "Registration and deadlines", "2027.html#registration")]),
+      ("pre", "Pre-registration is open until 6 December, with no deposit.", [("line", "Register your team", FORM), ("text", "No team? Register as a pick-up player", "rules.html#pickup")]),
+      ("closed", "We’re selecting the teams.|Results, deposit and balance arrive by email; the waiting list runs by email too.", [("line", "How registration works", "2027.html#registration")]),
+      ("conf", "The teams are confirmed. The official list goes up here before the tournament.", [("line", "Paganello 2027", "2027.html")]),
     ],
-    list_ph="Here goes the official list of the 2027 teams, by division (from the CMS once it’s official).",
+    # Scheda a lato della lista (lista pubblica): una per fase
+    side=[
+      ("conf", "No team? Sign up as a pick-up player and we’ll find you one.", [("line", "Pick-up players", "rules.html#pickup")]),
+      ("near", "Almost there: the match schedule comes out in a few days.", [("line", "Open Schedule", SCHED), ("text", "Event schedule", "2027.html#programme")]),
+      ("live", "Paganello 2027 is on: games, results and live streams are in Schedule.", [("line", "Follow Schedule", SCHED)]),
+      ("post", "Paganello 2027 is over.|Results and final placements are in Schedule; the finals on video go up on YouTube.", [("line", "Results in Schedule", SCHED), ("text", "Finals on YouTube", YT)]),
+    ],
     foot_t="The tournament", foot_i="Info", foot_w="Write to us", foot_links=["FAQ","Getting here","Food and accommodation","Contact","Press"],
     foot_s1="Registration, teams and organisation", foot_s2="Partner hotels", privacy="Privacy and cookies", langnav="Language",
     credits="© Paganello · Design draft, December 2026. Forms and links not yet connected. 2026 teams from schedule.paganello.com; videos: ULTI.TV; photos: Paganello.",
@@ -60,28 +81,33 @@ T = {
   "it": dict(
     lang="it", root="../", title="Squadre · Paganello", skip="Vai al contenuto", mainnav="Principale", menu="Menu",
     desc="Le squadre di ogni edizione del Paganello, con i piazzamenti finali e le finali in video. La lista 2027 esce quando è ufficiale, prima del torneo.",
-    nav=["2027", "Regole e formato", "Squadre", "Schedule", "Chi siamo"], cta="Iscrivi la squadra", sched="Schedule",
+    nav=["2027", "Regole e formato", "Squadre", "Schedule", "Chi siamo"], cta="Iscrivi la squadra",
     kicker="Ogni edizione, ogni squadra", h1="Squadre",
     lead="I piazzamenti finali di ogni divisione e le finali in video. La lista dell’edizione in corso esce solo quando è ufficiale.",
-    years="Edizione", now="in corso", all="Tutte", search_l="Cerca una squadra o una nazione", search_ph="Cerca una squadra o una nazione…",
-    none="Nessuna squadra corrisponde alla ricerca.", pos="Pos.", team="Squadra", nation="Nazione", teams="squadre",
+    years="Edizione", divs="Divisione", search_l="Cerca una squadra o una nazione", search_ph="Cerca una squadra o una nazione…",
+    none="Nessuna squadra corrisponde alla ricerca.", teams="squadre", pos="Posizione", seed="Seed",
+    placement="Classifica finale", seeding="Seeding iniziale",
+    more="Vedi tutta la classifica", less="Mostra solo il podio",
     finals_h="Le finali", finals_more="Vedi tutti su YouTube", final="finale",
     finals_part="Le altre finali di questa edizione non sono in video.", finals_none="Nessun video per questa edizione.",
     teams_none="Le squadre di questa edizione non sono ancora nell’archivio.",
-    intl="Int.", intl_t="Squadra internazionale",
+    intl="Int.", intl_t="Squadra internazionale", sotg="SOTG", sotg_t="Premio Spirit of the Game",
+    sample="Dati di esempio della bozza: verranno sostituiti dalla lista vera.",
+    sample_sotg="I premi SOTG sono dati di esempio della bozza.",
+    sample_rank="Dati di esempio della bozza: la classifica finale prende il posto del seeding iniziale quando viene pubblicata, dopo il torneo.",
     cur_label="Paganello 2027", cur_rule="La lista 2027 esce qui solo quando è ufficiale, prima del torneo.",
     states=[
-      ("before", "La pre-iscrizione apre il 30 ottobre.", [("line", "Iscrizione e scadenze", "2027.html#registration")]),
-      ("pre", "Pre-iscrizione aperta fino al 6 dicembre, senza caparra.", [("main", "Iscrivi la squadra", FORM), ("text", "Senza squadra? Iscriviti come pick-up", "rules.html#pickup")]),
-      ("selection", "La pre-iscrizione è chiusa e stiamo scegliendo le squadre. Le squadre selezionate ricevono una mail il 13 dicembre.", [("line", "Come funziona l’iscrizione", "2027.html#registration")]),
-      ("deposit", "Squadre selezionate: confermate il posto con la caparra entro il 27 dicembre.", [("line", "Dati per il pagamento", "2027.html#payment")]),
-      ("balance", "Posto confermato: il saldo va versato entro il 1° febbraio.", [("line", "Dati per il pagamento", "2027.html#payment")]),
-      ("ready", "Le squadre sono confermate. La lista ufficiale esce qui prima del torneo.", [("line", "Paganello 2027", "2027.html")]),
-      ("official soon", "È uscita la lista ufficiale 2027.", [("line", "Programma dell’evento", "2027.html#programme")]),
-      ("live", "Il Paganello 2027 è in corso: partite, risultati e dirette sono in Schedule.", [("main", "Segui lo Schedule", SCHEDULE)]),
-      ("done", "Il Paganello 2027 è finito. Piazzamenti e finali arrivano qui a breve.", [("line", "Finali su YouTube", "https://www.youtube.com/@ULTIdotTV")]),
+      ("save", "La pre-iscrizione apre il 30 ottobre.", [("line", "Iscrizione e scadenze", "2027.html#registration")]),
+      ("pre", "Pre-iscrizione aperta fino al 6 dicembre, senza caparra.", [("line", "Iscrivi la squadra", FORM), ("text", "Senza squadra? Iscriviti come pick-up", "rules.html#pickup")]),
+      ("closed", "Stiamo selezionando le squadre.|Esito, caparra e saldo arrivano via email; anche la lista d’attesa si gestisce via email.", [("line", "Come funziona l’iscrizione", "2027.html#registration")]),
+      ("conf", "Le squadre sono confermate. La lista ufficiale esce qui prima del torneo.", [("line", "Paganello 2027", "2027.html")]),
     ],
-    list_ph="Qui va la lista ufficiale delle squadre 2027, per divisione (dal CMS, quando è ufficiale).",
+    side=[
+      ("conf", "Senza squadra? Iscriviti come pick-up: una squadra te la troviamo noi.", [("line", "Giocatori pick-up", "rules.html#pickup")]),
+      ("near", "Manca poco: il calendario delle partite esce tra pochi giorni.", [("line", "Apri lo Schedule", SCHED), ("text", "Programma dell’evento", "2027.html#programme")]),
+      ("live", "Il Paganello 2027 è in corso: partite, risultati e dirette sono in Schedule.", [("line", "Segui lo Schedule", SCHED)]),
+      ("post", "Il Paganello 2027 è finito.|Risultati e piazzamenti sono nello Schedule; le finali in video escono su YouTube.", [("line", "Risultati nello Schedule", SCHED), ("text", "Finali su YouTube", YT)]),
+    ],
     foot_t="Il torneo", foot_i="Info", foot_w="Scrivici", foot_links=["FAQ","Come arrivare","Cibo e alloggio","Contatti","Stampa"],
     foot_s1="Iscrizioni, squadre e organizzazione", foot_s2="Hotel convenzionati", privacy="Privacy e cookie", langnav="Lingua",
     credits="© Paganello · Bozza di design, dicembre 2026. Moduli e link non ancora collegati. Squadre 2026 da schedule.paganello.com; video: ULTI.TV; foto: Paganello.",
@@ -91,8 +117,7 @@ T = {
 
 AC = ' aria-current="page"'
 TI = ' tabindex="-1"'
-POD = ' class="is-podium"'
-LIST_PHASES = "official soon live done"   # fasi in cui la lista 2027 è pubblica
+LIST_PHASES = "conf near live post"   # fasi in cui la lista 2027 può essere pubblica (conf solo a lista uscita)
 
 def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("&amp;amp;", "&amp;")
@@ -105,74 +130,135 @@ def page(k):
     flinks = "".join(f'<li><a href="{FOOTH[i]}">{x}</a></li>' for i, x in enumerate(t["foot_links"]))
     years = [CURRENT] + ARCHIVE
     tabs = "\n".join(
-        f'      <button type="button" role="tab" id="yt-{y["year"]}" aria-controls="y{y["year"]}" aria-selected="{"true" if i == 0 else "false"}"{"" if i == 0 else TI}>'
-        f'<span>{y["year"]}</span><span>{y["edition"]}{" · " + t["now"] if i == 0 else ""}</span></button>'
+        f'      <button type="button" role="tab" id="yt-{y["year"]}" aria-controls="y{y["year"]}" aria-selected="{"true" if i == 0 else "false"}"{"" if i == 0 else TI}>{y["year"]}</button>'
         for i, y in enumerate(years))
 
-    # --- anno in corso: uno stato per fase, tutti nascosti; phase.js mostra quello giusto
     def action(kind, label, href):
-        # Dentro la pagina niente giallo: l'unico bottone giallo è la CTA principale della nav (data-main-cta)
-        if kind == "main": return f'<a class="btn btn--line" href="{href}"{NEWTAB if href == SCHED else ""}>{label}</a>'
-        if kind == "line": return f'<a class="btn btn--line" href="{href}">{label}</a>'
-        return f'<a class="link" href="{href}">{label} {ARROW}</a>'
-    states = "\n".join(
-        f'      <div class="tm-state" data-show="{ph}" hidden><p class="tm-state__text">{txt}</p><p class="tm-state__cta">{"".join(action(*a) for a in acts)}</p></div>'
-        for ph, txt, acts in t["states"])
-    cur = f'''    <div class="tm-year" role="tabpanel" tabindex="0" id="y{CURRENT["year"]}" aria-labelledby="yt-{CURRENT["year"]}">
-      <div class="tm-now">
-        <img class="tm-now__ill" src="{r}img/figma/naive-pesce.svg" alt="" width="137" height="49">
-        <h2 class="tm-now__label">{t["cur_label"]}</h2>
-{states}
-        <p class="tm-now__rule">{t["cur_rule"]}</p>
-      </div>
-      <p class="tm-listph" data-show="{LIST_PHASES}" hidden>{t["list_ph"]}</p>
-    </div>'''
+        # Dentro la pagina niente giallo: l'unico bottone giallo è la CTA principale (data-main-cta)
+        if kind == "line": return f'<a class="btn btn--line" href="{href}"{ext(href)}>{label}</a>'
+        return f'<a class="link" href="{href}"{ext(href)}>{label} {ARROW}</a>'
+    def state(ph, txt, acts, cls):
+        head, _, sub = txt.partition("|")   # "Titolo|testo che segue" = titolo grande e una riga di testo
+        sub = f'<p class="tm-card__sub">{sub}</p>' if sub else ""
+        return f'<div class="{cls}" data-show="{ph}" hidden><p class="tm-card__text">{head}</p>{sub}<p class="tm-card__cta">{"".join(action(*a) for a in acts)}</p></div>'
 
-    # --- anni passati
     def nation(c):
         if c == "INT": return f'<span class="tm-nat" title="{t["intl_t"]}">{t["intl"]}</span>'
         return f'<span class="tm-nat">{c}</span>' if c else '<span class="tm-nat tm-nat--none">–</span>'
-    def finals(y):
-        if not y["finals"]:
-            return f'      <p class="tm-note">{t["finals_none"]}</p>'
-        cards = "\n".join(
-            f'''        <li><a class="tm-final" href="https://www.youtube.com/watch?v={f["video"]}" rel="noopener">
-          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/{f["video"]}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play">{PLAY}</span></span>
-          <span class="tm-final__div">{f["div"]} · {t["final"]}</span>
-          <span class="tm-final__match">{esc(f["team1"])} – {esc(f["team2"])}{(" · " + f["score"]) if f.get("score") else ""}</span>
-        </a></li>''' for f in sorted(y["finals"], key=lambda f: DIVS.index(f["div"])))
-        part = f'\n      <p class="tm-note">{t["finals_part"]}</p>' if len(y["finals"]) < len(DIVS) else ""
-        return f'      <ul class="tm-finals">\n{cards}\n      </ul>{part}'
-    def teams_block(y):
-        if not y["teams"]:
-            return f'      <p class="tm-empty">{t["teams_none"]}</p>'
-        filters = f'<button type="button" aria-pressed="true" data-div="all">{t["all"]}</button>' + "".join(
-            f'<button type="button" aria-pressed="false" data-div="{d}">{d}</button>' for d in DIVS)
-        blocks = []
-        for d in DIVS:
-            rows = [x for x in y["teams"] if x["div"] == d]
-            if not rows: continue
-            trs = "".join(f'<tr{POD if x["pos"] <= 3 else ""}><td>{x["pos"]}</td><td>{esc(x["team"])}</td><td>{nation(x["nation"])}</td></tr>' for x in rows)
-            blocks.append(f'''        <div class="tm-div" data-div="{d}">
-          <h3>{d} <span>{len(rows)} {t["teams"]}</span></h3>
-          <table><thead><tr><th scope="col">{t["pos"]}</th><th scope="col">{t["team"]}</th><th scope="col">{t["nation"]}</th></tr></thead><tbody>{trs}</tbody></table>
-        </div>''')
+
+    # Strumenti comuni: divisioni (una alla volta, come in Figma) e ricerca su tutte le divisioni dell'anno
+    def tools(y, divs):
+        pills = "".join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-pick="{d}">{d}</button>' for i, d in enumerate(divs))
         return f'''      <div class="tm-tools">
-        <div class="ab-faq__filters" role="group" aria-label="{t["years"]} {y["year"]}">{filters}</div>
-        <label class="ab-faq__search"><span class="sr">{t["search_l"]}</span>{SEARCH}<input type="search" placeholder="{t["search_ph"]}" autocomplete="off" data-team-search></label>
+        <div class="tm-pills" role="group" aria-label="{t["divs"]} {y["year"]}">{pills}</div>
+        <label class="tm-search"><span class="sr">{t["search_l"]}</span>{SEARCH}<input type="search" placeholder="{t["search_ph"]}" autocomplete="off" data-team-search></label>
+      </div>'''
+
+    def block(y, d, rows, current, sfx=""):
+        # Una divisione: lista a righe. Archivio: piazzamento, podio e SOTG; su telefono compressa al podio (+ SOTG).
+        n = len(rows); lid = f'l{y["year"]}{sfx}-{d.replace(" ", "").lower()}'
+        items = []
+        for x in rows:
+            if current:
+                cls, num, lab = "tm-row", x["seed"], t["seed"]
+            else:
+                pod = x["pos"] <= 3
+                cls = "tm-row" + (" is-podium" if pod else "") + (" is-sotg" if x.get("sotg") else "")
+                num, lab = x["pos"], t["pos"]
+            sotg = f' <span class="tm-sotg" title="{t["sotg_t"]}">{t["sotg"]}</span>' if (not current and x.get("sotg")) else ""
+            items.append(f'<li class="{cls}" data-row><span class="tm-row__pos"><span class="sr">{lab} </span>{num}</span><span class="tm-row__team">{esc(x["team"])}{sotg}</span>{nation(x["nation"])}</li>')
+        title = t["seeding"] if current else t["placement"]
+        hidden_rows = sum(1 for x in rows if not current and x["pos"] > 3 and not x.get("sotg"))
+        more = (f'\n          <button type="button" class="tm-more" aria-expanded="false" aria-controls="{lid}" data-more data-less="{t["less"]}">{t["more"]}</button>'
+                if hidden_rows else "")
+        return f'''        <div class="tm-block{" tm-block--seed" if current else ""}" data-block="{d}">
+          <h2 class="tm-block__head"><span class="tm-block__title">{title}<span class="tm-block__div"> · {d}</span></span><span class="tm-block__n">{n} {t["teams"]}</span></h2>
+          <ol class="tm-rank" id="{lid}">{"".join(items)}</ol>{more}
+        </div>'''
+
+    # --- anno in corso
+    cur_divs = [d for d in DIVS if any(x["div"] == d for x in CURRENT["teams"])]
+    cur_blocks = "\n".join(block(CURRENT, d, sorted([x for x in CURRENT["teams"] if x["div"] == d], key=lambda x: x["seed"]), True) for d in cur_divs)
+    rank_blocks = "\n".join(block(RANKING, d, sorted([x for x in RANKING["teams"] if x["div"] == d], key=lambda x: x["pos"]), False, "r") for d in cur_divs)
+    big = "\n".join("        " + state(ph, txt, acts, "tm-state") for ph, txt, acts in t["states"])
+    side = "\n".join("          " + state(ph, txt, acts, "tm-state") for ph, txt, acts in t["side"])
+    cur = f'''    <div class="tm-year" role="tabpanel" tabindex="0" id="y{CURRENT["year"]}" aria-labelledby="yt-{CURRENT["year"]}">
+      <div class="tm-card tm-card--wide" data-show="save pre closed conf" data-list="no" hidden>
+        <img class="tm-card__ill" src="{r}img/figma/naive-pesce.svg" alt="" width="137" height="49">
+        <h2 class="tm-card__label">{t["cur_label"]}</h2>
+{big}
+        <p class="tm-card__rule">{t["cur_rule"]}</p>
       </div>
-      <div class="tm-divs">
-{chr(10).join(blocks)}
+      <div class="tm-cur" data-show="{LIST_PHASES}" data-list="out" data-rank="no" data-teamlist hidden>
+{tools(CURRENT, cur_divs)}
+        <div class="tm-cols">
+          <div class="tm-main">
+            <p class="tm-sample">{t["sample"]}</p>
+{cur_blocks}
+            <p class="tm-note" data-team-none hidden>{t["none"]}</p>
+          </div>
+          <aside class="tm-card tm-card--side" aria-label="{t["cur_label"]}">
+            <img class="tm-card__ill" src="{r}img/figma/naive-pesce.svg" alt="" width="137" height="49">
+            <h2 class="tm-card__label">{t["cur_label"]}</h2>
+{side}
+          </aside>
+        </div>
       </div>
-      <p class="tm-note" data-team-none hidden>{t["none"]}</p>'''
-    def past(y):
-        dates = (y.get("dates") or {}).get(k)
+      <div class="tm-cur" data-show="post" data-rank="out" data-archive data-teamlist hidden>
+{tools(RANKING, cur_divs)}
+        <div class="tm-cols">
+          <div class="tm-main">
+            <p class="tm-sample">{t["sample_rank"]}</p>
+{rank_blocks}
+            <p class="tm-note" data-team-none hidden>{t["none"]}</p>
+          </div>
+          <aside class="tm-card tm-card--side" aria-label="{t["cur_label"]}">
+            <img class="tm-card__ill" src="{r}img/figma/naive-pesce.svg" alt="" width="137" height="49">
+            <h2 class="tm-card__label">{t["cur_label"]}</h2>
+{side}
+          </aside>
+        </div>
+      </div>
+    </div>'''
+
+    # --- anni passati
+    def finals(y):
         more = f'<a class="link" href="{y["channel"]}" rel="noopener">{t["finals_more"]} {ARROW}</a>' if y.get("channel") and y["finals"] else ""
-        return f'''    <div class="tm-year" role="tabpanel" tabindex="0" id="y{y["year"]}" aria-labelledby="yt-{y["year"]}" data-archive hidden>
-      <h2 class="tm-year__meta">Paganello {y["year"]} · {y["edition"]}{" · " + dates if dates else ""}</h2>
-{teams_block(y)}
-      <div class="tm-finals__head"><h3>{t["finals_h"]} {y["year"]}</h3>{more}</div>
-{finals(y)}
+        head = f'<div class="tm-finals__head"><h2>{t["finals_h"]} {y["year"]}</h2>{more}</div>'
+        if not y["finals"]:
+            return f'{head}\n          <p class="tm-note">{t["finals_none"]}</p>'
+        cards = "\n".join(
+            f'''            <li><a class="tm-final" href="https://www.youtube.com/watch?v={f["video"]}" rel="noopener">
+              <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/{f["video"]}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play">{PLAY}</span></span>
+              <span class="tm-final__div">{f["div"]} · {t["final"]}</span>
+              <span class="tm-final__match">{esc(f["team1"])} – {esc(f["team2"])}{(" · " + f["score"]) if f.get("score") else ""}</span>
+            </a></li>''' for f in sorted(y["finals"], key=lambda f: DIVS.index(f["div"])))
+        part = f'\n          <p class="tm-note">{t["finals_part"]}</p>' if len(y["finals"]) < len(DIVS) else ""
+        return f'{head}\n          <ul class="tm-finals">\n{cards}\n          </ul>{part}'
+    def past(y):
+        if y["teams"]:
+            divs = [d for d in DIVS if any(x["div"] == d for x in y["teams"])]
+            blocks = "\n".join(block(y, d, sorted([x for x in y["teams"] if x["div"] == d], key=lambda x: x["pos"]), False) for d in divs)
+            sample = f'\n            <p class="tm-sample">{t["sample_sotg"]}</p>' if y.get("_esempio") else ""
+            main = f'''{tools(y, divs)}
+        <div class="tm-cols">
+          <div class="tm-main">{sample}
+{blocks}
+            <p class="tm-note" data-team-none hidden>{t["none"]}</p>
+          </div>
+          <div class="tm-side">
+          {finals(y)}
+          </div>
+        </div>'''
+        else:
+            main = f'''        <div class="tm-cols">
+          <div class="tm-main"><p class="tm-empty">{t["teams_none"]}</p></div>
+          <div class="tm-side">
+          {finals(y)}
+          </div>
+        </div>'''
+        return f'''    <div class="tm-year" role="tabpanel" tabindex="0" id="y{y["year"]}" aria-labelledby="yt-{y["year"]}" data-archive{" data-teamlist" if y["teams"] else ""} hidden>
+{main}
     </div>'''
     panels = cur + "\n" + "\n".join(past(y) for y in ARCHIVE)
 
@@ -193,12 +279,11 @@ def page(k):
 <link rel="stylesheet" href="{r}css/style.css?v={V}">
 <link rel="stylesheet" href="{r}css/edition.css?v={V}">
 <link rel="stylesheet" href="{r}css/rules.css?v={V}">
-<link rel="stylesheet" href="{r}css/about.css?v={V}">
 <link rel="stylesheet" href="{r}css/teams.css?v={V}">
 <script src="{r}js/phase.js?v={V}"></script>
 </head>
 <body>
-<!-- Generato da build-teams.py: modifica testi e dati lì e in data/teams-archive.json, non qui -->
+<!-- Generato da build-teams.py: modifica testi e dati lì e in data/, non qui -->
 
 <a class="skip" href="#contenuto">{t["skip"]}</a>
 
@@ -225,8 +310,8 @@ def page(k):
 
 <main id="contenuto">
 
-<!-- 1 · Testata -->
-<section class="ed-head rf-head" aria-labelledby="tm-title" data-hero>
+<!-- 1 · Testata con le annate a schede (in futuro un URL per anno, /teams/2026) -->
+<section class="ed-head rf-head tm-head" aria-labelledby="tm-title" data-hero>
   <div class="ed-head__in">
     <div class="ed-head__copy">
       <p class="rf-kicker">{t["kicker"]}</p>
@@ -235,16 +320,16 @@ def page(k):
     </div>
     <img class="rf-head__ill" src="{r}img/figma/naive-lisca.svg" alt="" width="140" height="140">
   </div>
-</section>
-
-<!-- 2 · Un anno alla volta: l'anno in corso segue la fase; gli altri sono l'archivio (in futuro un URL per anno, /teams/2026) -->
-<section class="ed-sec tm" aria-label="{t["years"]}">
-  <div class="tm-years" data-tabs>
-    <div class="ed-prog__tabs tm-tabs" role="tablist" aria-label="{t["years"]}">
+  <div class="tm-yearbar">
+    <div class="tm-years" role="tablist" aria-label="{t["years"]}" data-tabs>
 {tabs}
     </div>
-{panels}
   </div>
+</section>
+
+<!-- 2 · Un anno alla volta: l'anno in corso segue la fase; gli altri sono l'archivio -->
+<section class="tm" aria-labelledby="tm-title">
+{panels}
 </section>
 
 </main>
@@ -292,7 +377,7 @@ def page(k):
 <div class="dock" data-dock>
   <p data-phase="open"><strong>{t["dock_open"][0]}</strong> · {t["dock_open"][1]}</p>
   <p data-phase="closed"><strong>{t["dock_closed"][0]}</strong> · {t["dock_closed"][1]}</p>
-  <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
+  <a class="btn btn--sm" href="{FORM}" data-main-cta>{t["cta"]}</a>
 </div>
 
 <script src="{r}js/main.js?v={V}" defer></script>

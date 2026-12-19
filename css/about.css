@@ -41,7 +41,7 @@
 .ab-faq__tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s4); margin-bottom: var(--s5); }
 .ab-faq__filters { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .ab-faq__filters button {
-  min-height: 2.75rem; padding: 0 var(--s5); border: 1px solid var(--line); border-radius: 999px; background: var(--white);
+  min-height: 3rem; padding: 0 var(--s5); border: 1px solid var(--line); border-radius: 999px; background: var(--white);
   color: var(--ink); font: 500 var(--fs-sm)/1 var(--body); cursor: pointer; transition: background-color .2s var(--ease);
 }
 .ab-faq__filters button:hover { background: var(--mist); }
@@ -49,7 +49,7 @@
 .ab-faq__search { position: relative; display: flex; align-items: center; width: min(22rem, 100%); }
 .ab-faq__search svg { position: absolute; left: var(--s4); color: var(--ink-2); pointer-events: none; }
 .ab-faq__search input {
-  width: 100%; min-height: 2.75rem; padding: 0 var(--s4) 0 calc(var(--s4) + 26px); border: 1px solid #C9D6DC; border-radius: 999px;
+  width: 100%; min-height: 3rem; padding: 0 var(--s4) 0 calc(var(--s4) + 24px); border: 1px solid #C9D6DC; border-radius: 999px;
   background: var(--white); color: var(--ink); font: 400 var(--fs-base)/1.2 var(--body);
 }
 .ab-faq__search input::placeholder { color: #587080; }
@@ -98,7 +98,7 @@
   /* da telefono la foto si rimpicciolisce a fianco del nome, così 29 persone non diventano una pagina infinita */
   .ab-people { grid-template-columns: 1fr; gap: var(--s3); }
   .ab-person { grid-template-columns: 3.5rem minmax(0, 1fr); column-gap: var(--s3); align-items: center; }
-  .ab-person__pic { grid-row: span 2; width: 3.5rem; margin: 0; border-radius: 14px; font-size: var(--fs-base); }
+  .ab-person__pic { grid-row: span 2; width: 3.5rem; margin: 0; border-radius: 16px; font-size: var(--fs-base); }
   .ab-person strong { align-self: end; }
   .ab-person > span:last-child { align-self: start; }
   .ab-team + .ab-team { margin-top: var(--s6); }

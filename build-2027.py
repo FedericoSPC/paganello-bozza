@@ -197,9 +197,9 @@ def page(k):
 <link rel="preload" href="{r}fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="{r}css/style.css?v=20261219c">
-<link rel="stylesheet" href="{r}css/edition.css?v=20261219c">
-<script src="{r}js/phase.js?v=20261219c"></script>
+<link rel="stylesheet" href="{r}css/style.css?v=20261219v">
+<link rel="stylesheet" href="{r}css/edition.css?v=20261219v">
+<script src="{r}js/phase.js?v=20261219v"></script>
 </head>
 <body>
 <!-- Generato da build-2027.py: modifica i testi lì, non qui -->
@@ -460,8 +460,8 @@ def page(k):
   <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
 </div>
 
-<script src="{r}js/main.js?v=20261219c" defer></script>
-<script src="{r}js/edition.js?v=20261219c" defer></script>
+<script src="{r}js/main.js?v=20261219v" defer></script>
+<script src="{r}js/edition.js?v=20261219v" defer></script>
 </body>
 </html>
 '''
@@ -471,7 +471,7 @@ here = Path(__file__).parent
 (here / "it" / "2027.html").write_text(page("it"), encoding="utf-8")
 print("ok: 2027.html, it/2027.html")
 
-# Programma anche in HOME, solo nei giorni prima e durante il torneo (fasi "soon" e "live" di js/phase.js).
+# Programma anche in HOME, solo nei giorni prima e durante il torneo (fasi "near" e "live" di js/phase.js).
 # Si copia la stessa sezione della pagina 2027 tra due segnaposto, così il testo resta uno solo.
 import re
 HOME = {"en": ["index.html", "index.tpl.html"], "it": ["it/index.html"]}
@@ -479,7 +479,7 @@ MORE = {"en": "All the information on Paganello 2027", "it": "Tutte le informazi
 for k, files in HOME.items():
     src = (here / ("2027.html" if k == "en" else "it/2027.html")).read_text(encoding="utf-8")
     sec = re.search(r'<section class="ed-sec" id="programme".*?</section>', src, re.S).group(0)
-    sec = sec.replace('<section class="ed-sec" id="programme"', '<section class="ed-sec home-prog" id="programme" data-show="soon live" hidden', 1)
+    sec = sec.replace('<section class="ed-sec" id="programme"', '<section class="ed-sec home-prog" id="programme" data-show="near live" hidden', 1)
     sec = sec[: sec.rindex("</section>")] + f'  <p class="ed-sec__more"><a class="link" href="2027.html#programme">{MORE[k]} {ARROW}</a></p>\n</section>'
     block = "<!-- PROGRAMMA: generato da build-2027.py, non modificare qui -->\n" + sec + "\n<!-- /PROGRAMMA -->"
     for f in files:

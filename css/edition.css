@@ -1,7 +1,7 @@
 /* Paganello · pagina dell'edizione corrente (2027.html, it/2027.html)
    Dal wireframe Figma "Pagina 2027" (nodo 21:87), nello stile della home: stessi token, font, raggi e bottoni di style.css. */
 
-:root { --ed-top: 5.25rem; }   /* sotto la nav flottante: 16px + barra 60px + 8px */
+:root { --ed-top: 5.5rem; }   /* sotto la nav flottante: 16px + barra 60px + 8px */
 
 /* ---------- 1 · Testata ---------- */
 .ed-head { position: relative; isolation: isolate; background: var(--mist); padding: 9rem var(--gutter) var(--s8); }
@@ -84,7 +84,7 @@
 /* ---------- 5 · Linea del tempo ---------- */
 .ed-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s5); counter-reset: step; }
 .ed-step { position: relative; display: grid; align-content: start; gap: var(--s1); padding-top: var(--s7); }
-.ed-step::before { content: ""; position: absolute; top: 9px; left: 0; right: calc(-1 * var(--s5)); height: 2px; background: var(--line); }
+.ed-step::before { content: ""; position: absolute; top: 8px; left: 0; right: calc(-1 * var(--s5)); height: 2px; background: var(--line); }
 .ed-step:last-child::before { right: 0; }
 .ed-step::after { content: ""; position: absolute; top: 2px; left: 0; width: 16px; height: 16px; border-radius: 50%; background: var(--white); border: 2px solid var(--ink); }
 .ed-step time { font: 700 var(--fs-3xl)/1.05 var(--display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
@@ -110,7 +110,7 @@
 .ed-bank dt { color: var(--ink-2); font-size: var(--fs-sm); }
 .ed-bank dd { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s3); font: 500 var(--fs-lg)/1.3 var(--body); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .ed-copy {
-  display: inline-flex; align-items: center; gap: var(--s2); min-height: 2.75rem; padding: 0 var(--s4);
+  display: inline-flex; align-items: center; gap: var(--s2); min-height: 3rem; padding: 0 var(--s4);
   border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--ink); cursor: pointer;
   font: 700 var(--fs-xs)/1 var(--body); transition: background-color .2s var(--ease);
 }
@@ -123,7 +123,7 @@
 .ed-ref__fields { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--s3); margin-top: var(--s2); }
 .ed-ref label { display: grid; gap: var(--s1); font: 500 var(--fs-xs)/1.3 var(--body); color: var(--ink-2); }
 .ed-ref input, .ed-ref select {
-  width: 100%; min-height: 2.75rem; padding: 0 var(--s3); border: 1px solid #C9D6DC; border-radius: 14px;
+  width: 100%; min-height: 3rem; padding: 0 var(--s3); border: 1px solid #C9D6DC; border-radius: 16px;
   background: var(--white); color: var(--ink); font: 400 var(--fs-base)/1.2 var(--body);
 }
 .ed-ref input::placeholder { color: #587080; }
@@ -149,7 +149,7 @@
 .ed-modes { width: 100%; }
 .ed-modes__tabs { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); }
 .ed-modes__tabs button {
-  min-height: 2.75rem; padding: 0 var(--s5); border: 1px solid var(--line); border-radius: 999px; background: var(--white);
+  min-height: 3rem; padding: 0 var(--s5); border: 1px solid var(--line); border-radius: 999px; background: var(--white);
   color: var(--ink); font: 500 var(--fs-sm)/1 var(--body); cursor: pointer; transition: background-color .2s var(--ease);
 }
 .ed-modes__tabs button:hover { background: var(--mist); }
@@ -180,7 +180,7 @@
 .ag__finals li:last-child { background: var(--yellow); }
 .ag__finals li:last-child time { color: var(--ink); }
 @supports (text-box: trim-both cap alphabetic) {
-  .ag__finals li { text-box: trim-both cap alphabetic; padding-block: calc((1.875rem - 1cap) / 2); }
+  .ag__finals li { text-box: trim-both cap alphabetic; padding-block: calc((2rem - 1cap) / 2); }
 }
 
 /* ---------- 10 · Rimandi ---------- */
@@ -195,14 +195,14 @@
   .ed-fees__in { grid-template-columns: 1fr; gap: var(--s6); }
   .ed-steps { grid-template-columns: 1fr; gap: 0; }
   .ed-step { padding: 0 0 var(--s6) var(--s7); }
-  .ed-step::before { top: 10px; bottom: -10px; left: 8px; right: auto; width: 2px; height: auto; }
+  .ed-step::before { top: 12px; bottom: -12px; left: 8px; right: auto; width: 2px; height: auto; }
   .ed-step:last-child::before { display: none; }
   .ed-step.is-now::after { left: -2px; }
   .ed-step__now { position: static; justify-self: start; order: -1; margin-bottom: var(--s1); }
   .ed-pay, .ed-pair, .ed-travel { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
-  :root { --ed-top: 5.25rem; }
+  :root { --ed-top: 5.5rem; }
   .ed-head { padding: 6.5rem var(--gutter) var(--s7); }
   .ed-head__when { font-size: var(--fs-sm); margin-bottom: var(--s5); }
   .ed-head h1 { font-size: clamp(3rem, 15vw, 4.5rem); }
@@ -238,7 +238,7 @@
 }
 @supports (text-box: trim-both cap alphabetic) {
   .ed-step__now, .ed-fees__noteam { text-box: trim-both cap alphabetic; padding-block: calc((1.5rem - 1cap) / 2); }
-  .ed-fees__noteam { padding-block: calc((2.4375rem - 1cap) / 2); }
+  .ed-fees__noteam { padding-block: calc((2.5rem - 1cap) / 2); }
   .ed-copy, .ed-modes__tabs button { text-box: trim-both cap alphabetic; }
 }
 

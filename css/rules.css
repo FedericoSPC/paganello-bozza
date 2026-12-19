@@ -44,7 +44,7 @@
 .rf-cats { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .rf-cats li { padding: var(--s1) var(--s3); border-radius: 999px; background: var(--tag); font-size: var(--fs-sm); line-height: 1.55; }
 @supports (text-box: trim-both cap alphabetic) {
-  .rf-cats li { text-box: trim-both cap alphabetic; padding-block: calc((1.875rem - 1cap) / 2); }
+  .rf-cats li { text-box: trim-both cap alphabetic; padding-block: calc((2rem - 1cap) / 2); }
 }
 
 /* ---------- 6 · Dettagli ---------- */
@@ -54,7 +54,7 @@
   list-style: none; cursor: pointer; font: 700 var(--fs-xl)/1.2 var(--display); letter-spacing: -.02em;
 }
 .rf-acc summary::-webkit-details-marker { display: none; }
-.rf-acc summary::after { content: "+"; flex: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--mist); font: 500 var(--fs-lg)/1 var(--body); color: var(--ink); transition: background-color .2s var(--ease); }
+.rf-acc summary::after { content: "+"; flex: none; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--mist); font: 500 var(--fs-lg)/1 var(--body); color: var(--ink); transition: background-color .2s var(--ease); }
 .rf-acc summary:hover::after { background: var(--tag); }
 .rf-acc[open] summary::after { content: "–"; }
 .rf-acc p { max-width: 68ch; padding: 0 0 var(--s5); color: var(--ink); }

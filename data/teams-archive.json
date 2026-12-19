@@ -1,5 +1,5 @@
 {
- "_note": "Archivio delle edizioni passate (in futuro dal CMS/DB). 2026: squadre e piazzamenti da schedule.paganello.com/api (pools e schedule), video da youtube.com/@ULTIdotTV. 2025 e 2024: solo i video trovati sul canale, squadre non ancora importate.",
+ "_note": "Archivio delle edizioni passate (in futuro dal CMS/DB). 2026: squadre e piazzamenti da schedule.paganello.com/api (pools e schedule), video da youtube.com/@ULTIdotTV. 2025 e 2024: solo i video trovati sul canale, squadre non ancora importate. Campo sotg: premio Spirit della divisione (2026: dati di esempio).",
  "years": [
   {
    "year": 2026,
@@ -112,7 +112,8 @@
      "div": "Real Mixed",
      "pos": 10,
      "team": "Djanno",
-     "nation": "BE"
+     "nation": "BE",
+     "sotg": true
     },
     {
      "div": "Real Mixed",
@@ -448,7 +449,8 @@
      "div": "Loose Mixed",
      "pos": 18,
      "team": "Deez Hucks",
-     "nation": "US"
+     "nation": "US",
+     "sotg": true
     },
     {
      "div": "Loose Mixed",
@@ -520,7 +522,8 @@
      "div": "Open",
      "pos": 6,
      "team": "Karim Fast Food",
-     "nation": "INT"
+     "nation": "INT",
+     "sotg": true
     },
     {
      "div": "Open",
@@ -700,7 +703,8 @@
      "div": "Women",
      "pos": 4,
      "team": "Drop down",
-     "nation": "AT"
+     "nation": "AT",
+     "sotg": true
     },
     {
      "div": "Women",
@@ -844,7 +848,8 @@
      "div": "U20",
      "pos": 14,
      "team": "UFO U20 2",
-     "nation": "IT"
+     "nation": "IT",
+     "sotg": true
     },
     {
      "div": "U20",
@@ -952,7 +957,8 @@
      "div": "U15",
      "pos": 14,
      "team": "OT Rookies W",
-     "nation": "IT"
+     "nation": "IT",
+     "sotg": true
     },
     {
      "div": "U15",
@@ -990,7 +996,8 @@
      "team": "OT Rookies R",
      "nation": "IT"
     }
-   ]
+   ],
+   "_esempio": "SOTG (premio Spirit) di esempio, da sostituire con i vincitori veri."
   },
   {
    "year": 2025,

@@ -1,76 +1,87 @@
-// Fase dell'edizione: UNA sola variabile per tutto il sito, calcolata dalle date di "Registration & deadlines".
-// Home, 2027, Teams (e il bottone giallo della nav) leggono da qui. Domani queste date verranno dal CMS/DB.
+// Fase dell'edizione: UNA sola variabile per tutto il sito. 7 fasi (bozza del 19/12/2026, architettura aggiornata).
+// Home, 2027, Teams e il bottone giallo della nav leggono da qui. Domani le date verranno dal CMS/DB,
+// e le fasi cambieranno all'attivazione da parte dell'organizzazione, non a date fisse: qui le date simulano l'attivazione.
 // Caricare prima degli altri script, senza defer, così la pagina non "salta" quando cambia stato.
 //
-// Anteprima di uno stato: aggiungi all'indirizzo ?phase=<nome> (es. teams.html?phase=live)
-// oppure ?oggi=AAAA-MM-GG per simulare una data.
+// Anteprima: ?phase=<nome> forza una fase (save, pre, closed, conf, near, live, post),
+// ?lista=1 nella fase conf simula la lista squadre già pubblicata, ?schedule=1 l'app Schedule già attiva,
+// ?classifica=1 nella fase post la classifica finale già caricata (prima resta il seeding iniziale)
+// (nella fase near il bottone passa dal countdown a "Schedule live"), ?oggi=AAAA-MM-GG simula una data.
 (() => {
   const E = {
     year: 2027,
+    save:     '2026-05-04',   // save the date: 4 settimane dopo la fine dell'edizione precedente
     preOpen:  '2026-10-30',   // apre la pre-iscrizione
-    preClose: '2026-12-06',   // chiude la pre-iscrizione
-    selected: '2026-12-13',   // lista delle squadre selezionate (per email alle squadre, non pubblica)
-    deposit:  '2026-12-27',   // scadenza caparra
-    balance:  '2027-02-01',   // scadenza saldo
+    preClose: '2026-12-06',   // chiude la pre-iscrizione: poi selezione e pagamenti (via email)
+    confirmed:'2027-02-02',   // squadre confermate (dopo il saldo)
     list:     '2027-03-01',   // DA CONFERMARE: pubblicazione della lista ufficiale in Teams
-    soon:     '2027-03-19',   // DA CONFERMARE: da qui il programma compare anche in home (7 giorni prima)
-    start:    '2027-03-26',   // inizio torneo
-    end:      '2027-03-29',   // fine torneo
+    near:     '2027-03-19',   // DA CONFERMARE: 7 giorni prima, il programma compare anche in home
+    start:    '2027-03-26',   // inizio torneo (punto d'arrivo del countdown)
+    end:      '2027-03-29',   // fine torneo; post-torneo per 4 settimane
   };
-  // Fasi in ordine, ciascuna con il primo giorno in cui vale
   const day = (s, add = 0) => { const d = new Date(s + 'T00:00'); d.setDate(d.getDate() + add); return d; };
+  // Fasi in ordine, ciascuna con il primo giorno in cui vale
   const PHASES = [
-    ['before',    null],
-    ['pre',       day(E.preOpen)],
-    ['selection', day(E.preClose, 1)],
-    ['deposit',   day(E.selected)],
-    ['balance',   day(E.deposit, 1)],
-    ['ready',     day(E.balance, 1)],
-    ['official',  day(E.list)],
-    ['soon',      day(E.soon)],
-    ['live',      day(E.start)],
-    ['done',      day(E.end, 1)],
+    ['save',   day(E.save)],
+    ['pre',    day(E.preOpen)],
+    ['closed', day(E.preClose, 1)],
+    ['conf',   day(E.confirmed)],
+    ['near',   day(E.near)],
+    ['live',   day(E.start)],
+    ['post',   day(E.end, 1)],
   ];
   const q = new URLSearchParams(location.search);
   const forced = PHASES.find(([n]) => n === q.get('phase'));
   let today;
-  if (forced) today = forced[1] ? new Date(forced[1].getTime() + 12 * 3600e3) : day(E.preOpen, -10);
+  if (forced) today = new Date(forced[1].getTime() + 12 * 3600e3);
   else if (q.get('oggi')) today = new Date(q.get('oggi') + 'T12:00');
   else today = new Date();
-  let phase = 'before';
-  for (const [n, from] of PHASES) if (!from || today >= from) phase = n;
+  let phase = 'save';
+  for (const [n, from] of PHASES) if (today >= from) phase = n;
+  // Lista squadre pubblica: da "list" in poi (nella fase conf si può forzare con ?lista=1)
+  const listOut = phase !== 'conf' ? ['near', 'live', 'post'].includes(phase) : (q.get('lista') === '1' || (!forced && today >= day(E.list)));
 
   const root = document.documentElement;
   root.dataset.phase = phase;
-  root.dataset.registrations = phase === 'pre' ? 'open' : 'closed';   // bottone giallo: "Iscrivi la squadra" solo a pre-iscrizione aperta
-  window.PAGA = { edition: E, phase, today, phases: PHASES.map(([n]) => n) };
+  root.dataset.list = listOut ? 'out' : 'no';
+  root.dataset.registrations = phase === 'pre' ? 'open' : 'closed';
+  // Classifica finale dell'edizione: si pubblica a mano dopo il torneo (dal CMS) e sostituisce il seeding in Teams
+  const rankOut = phase === 'post' && q.get('classifica') === '1';
+  root.dataset.rank = rankOut ? 'out' : 'no';
+  // Interruttore dell'edizione: app Schedule attiva (dal CMS). Dalla fase Torneo in poi lo è sempre.
+  const scheduleOn = q.get('schedule') === '1' || ['live', 'post'].includes(phase);
+  const days = Math.max(0, Math.ceil((day(E.start) - new Date(today.getFullYear(), today.getMonth(), today.getDate())) / 864e5));
+  window.PAGA = { edition: E, phase, today, list: listOut, rank: rankOut, schedule: scheduleOn, days, phases: PHASES.map(([n]) => n) };
 
-  // Bottone giallo principale (nav, dock, hero della home): l'unica call to action che segue la fase.
-  // Durante il torneo è l'unico accesso allo Schedule dal menu. [testo EN, testo IT, link]
+  // Bottone giallo principale (nav, dock, hero della home): dà sempre priorità alle squadre.
+  // Durante il torneo è l'unico accesso allo Schedule dal menu. [testo EN, testo IT, link] · link null = disabilitato
   const FORM = 'https://forms.gle/', SCHEDULE = 'https://schedule.paganello.com/';
   const CTA = {
-    before:    ['Registration opens 30 Oct', 'Iscrizioni dal 30 ottobre', '2027.html#registration'],
-    pre:       ['Register your team', 'Iscrivi la squadra', FORM],
-    selection: ['Selection in progress', 'Selezione in corso', '2027.html#registration'],
-    deposit:   ['Pay your fees', 'Paga la quota', '2027.html#payment'],
-    balance:   ['Pay your fees', 'Paga la quota', '2027.html#payment'],
-    ready:     ['Paganello 2027', 'Paganello 2027', '2027.html'],
-    official:  ['2027 teams', 'Le squadre 2027', 'teams.html'],
-    soon:      ['Event schedule', 'Programma', '2027.html#programme'],
-    live:      ['Live schedule', 'Schedule live', SCHEDULE],
-    done:      ['Results & finals', 'Risultati e finali', 'teams.html'],
+    save:   [`Paganello 2027 · in ${days} days`, `Paganello 2027 · tra ${days} giorni`, '2027.html'],
+    pre:    ['Register your team', 'Iscrivi la squadra', FORM],
+    closed: ['Selection in progress', 'Selezione in corso', null],
+    conf:   listOut ? ['See the teams', 'Vedi le squadre', 'teams.html'] : [`Starts in ${days} days`, `Mancano ${days} giorni`, '2027.html'],
+    near:   scheduleOn ? ['Live schedule', 'Schedule live', SCHEDULE] : [`Starts in ${days} days`, `Mancano ${days} giorni`, '2027.html'],
+    live:   ['Live schedule', 'Schedule live', SCHEDULE],
+    post:   ['Results & finals', 'Risultati e finali', SCHEDULE],
   };
   window.PAGA.cta = CTA[phase];
 
-  // Blocchi che dipendono dalla fase: data-show="fase1 fase2". Nell'HTML partono nascosti.
+  // Blocchi che dipendono dalla fase: data-show="fase1 fase2"; data-list="out|no" per la lista squadre,
+  // data-rank="out|no" per la classifica finale.
   const apply = () => {
     document.querySelectorAll('[data-show]').forEach((el) => {
-      el.hidden = !el.dataset.show.split(/\s+/).includes(phase);
+      el.hidden = !el.dataset.show.split(/\s+/).includes(phase) || (el.dataset.list && el.dataset.list !== root.dataset.list)
+        || (el.dataset.rank && el.dataset.rank !== root.dataset.rank);
     });
     const [en, it, href] = CTA[phase];
     document.querySelectorAll('[data-main-cta]').forEach((a) => {
       a.textContent = root.lang === 'it' ? it : en;
-      a.href = href;
+      if (!href) {
+        a.removeAttribute('href'); a.setAttribute('role', 'link'); a.setAttribute('aria-disabled', 'true');
+        a.classList.add('is-off'); return;
+      }
+      a.href = href; a.removeAttribute('role'); a.removeAttribute('aria-disabled'); a.classList.remove('is-off');
       if (href.startsWith('http') && href !== FORM) { a.target = '_blank'; a.rel = 'noopener'; }
       else { a.removeAttribute('target'); a.removeAttribute('rel'); }
     });
@@ -82,7 +93,8 @@
     const a = e.target.closest('a[href]');
     if (!a || a.origin !== location.origin || a.getAttribute('href').startsWith('#')) return;
     const u = new URL(a.href);
-    if (forced) u.searchParams.set('phase', phase); else u.searchParams.set('oggi', q.get('oggi'));
+    if (forced) { u.searchParams.set('phase', phase); for (const k of ['lista', 'schedule', 'classifica']) if (q.get(k)) u.searchParams.set(k, q.get(k)); }
+    else u.searchParams.set('oggi', q.get('oggi'));
     a.href = u.toString();
   });
 })();
