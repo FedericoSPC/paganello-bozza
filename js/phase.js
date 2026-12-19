@@ -98,3 +98,12 @@
     a.href = u.toString();
   });
 })();
+
+// ANTEPRIMA · DA TOGLIERE AL LANCIO: sulla bozza (GitHub Pages) e in locale carica il selettore delle fasi
+// (js/anteprima-fasi.js), che non fa parte del sito. Non compare dentro il banco di prova del prototipo.
+(() => {
+  const me = document.currentScript;
+  if (!me || window.top !== window || !/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) return;
+  const add = () => { const s = document.createElement('script'); s.src = me.src.replace('phase.js', 'anteprima-fasi.js'); document.body.appendChild(s); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add); else add();
+})();

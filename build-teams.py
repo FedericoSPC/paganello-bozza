@@ -11,7 +11,7 @@
 import json, random
 from pathlib import Path
 
-V = "20261219v"
+V = "20261219w"
 SCHED = "https://schedule.paganello.com/"
 FORM = "https://forms.gle/"
 YT = "https://www.youtube.com/@ULTIdotTV"
