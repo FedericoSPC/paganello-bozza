@@ -241,3 +241,10 @@
   .ed-fees__noteam { padding-block: calc((2.4375rem - 1cap) / 2); }
   .ed-copy, .ed-modes__tabs button { text-box: trim-both cap alphabetic; }
 }
+
+/* ---------- 9b · Volontari: solo negli anni in cui c'è il programma ---------- */
+.ed-vol { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s4) var(--s6); padding: var(--s6); border-radius: var(--radius); background: var(--mist); }
+.ed-vol h3 { font-size: var(--fs-2xl); margin-bottom: var(--s2); }
+.ed-vol p { max-width: 56ch; }
+.ed-vol__note { margin-top: var(--s4); color: var(--ink-2); font-size: var(--fs-sm); }
+@media (max-width: 680px) { .ed-vol { padding: var(--s5); } }

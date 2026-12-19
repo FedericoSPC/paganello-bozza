@@ -2,13 +2,12 @@
 const ED_IT = document.documentElement.lang === 'it';
 const ED_T = ED_IT ? { copy: 'Copia', copied: 'Copiato' } : { copy: 'Copy', copied: 'Copied' };
 
-// Fase: la scadenza successiva a oggi è "ora", quelle prima sono passate.
-// Per provare un'altra data: 2027.html?oggi=2026-11-20
+// Linea del tempo: la scadenza successiva a oggi è "ora", quelle prima sono passate.
+// La data di oggi (anche simulata con ?oggi= o ?phase=) viene da phase.js.
 (() => {
   const steps = [...document.querySelectorAll('[data-steps] [data-date]')];
   if (!steps.length) return;
-  const q = new URLSearchParams(location.search).get('oggi');
-  const today = q ? new Date(q + 'T12:00') : new Date();
+  const today = window.PAGA?.today ?? new Date();
   const day = (s) => new Date(s + 'T23:59');
   let next = steps.findIndex((s) => day(s.dataset.date) >= today);
   if (next === -1) next = steps.length;
@@ -17,8 +16,6 @@ const ED_T = ED_IT ? { copy: 'Copia', copied: 'Copiato' } : { copy: 'Copy', copi
   const status = document.querySelector('[data-status]');
   const text = status?.dataset['s' + keys[next][0].toUpperCase() + keys[next].slice(1)];
   if (text) status.querySelector('[data-status-text]').textContent = text;
-  // Il bottone giallo dice "iscriviti" solo a pre-iscrizione aperta
-  document.documentElement.dataset.registrations = next === 1 ? 'open' : 'closed';
 })();
 
 // Sotto-navigazione: evidenzia la sezione che si sta leggendo e la tiene in vista nella riga
@@ -92,4 +89,12 @@ document.querySelectorAll('[data-tabs]').forEach((box) => {
   window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
   window.addEventListener('resize', check);
   check();
+})();
+
+// Durante il torneo il programma si apre sul giorno di oggi (venerdì = primo giorno della scheda)
+(() => {
+  const P = window.PAGA;
+  if (!P || P.phase !== 'live') return;
+  const i = Math.floor((P.today - new Date(P.edition.start + 'T00:00')) / 864e5);
+  document.getElementById('dtab-' + i)?.click();
 })();

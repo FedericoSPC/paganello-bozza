@@ -1,0 +1,1028 @@
+{
+ "_note": "Archivio delle edizioni passate (in futuro dal CMS/DB). 2026: squadre e piazzamenti da schedule.paganello.com/api (pools e schedule), video da youtube.com/@ULTIdotTV. 2025 e 2024: solo i video trovati sul canale, squadre non ancora importate.",
+ "years": [
+  {
+   "year": 2026,
+   "edition": "XXXV",
+   "dates": {
+    "en": "4–6 April 2026",
+    "it": "4–6 aprile 2026"
+   },
+   "channel": "https://www.youtube.com/@ULTIdotTV",
+   "finals": [
+    {
+     "div": "Real Mixed",
+     "video": "bwUqRE15Sys",
+     "team1": "Bling!",
+     "team2": "Team Giro⚽",
+     "score": "13–5"
+    },
+    {
+     "div": "Loose Mixed",
+     "video": "ikYtL0AGMC0",
+     "team1": "Coldhams FC",
+     "team2": "Embassy Ultimate",
+     "score": "11–10"
+    },
+    {
+     "div": "Open",
+     "video": "q0O46mzalyw",
+     "team1": "M🌝🌚nface Amoa",
+     "team2": "Beach Knights",
+     "score": "11–12"
+    },
+    {
+     "div": "Women",
+     "video": "SlahVtA9gdI",
+     "team1": "Furie",
+     "team2": "SHAKA",
+     "score": "13–7"
+    },
+    {
+     "div": "U20",
+     "video": "t42TkXpj0UA",
+     "team1": "MuH U20",
+     "team2": "Donkey 20",
+     "score": "13–8"
+    },
+    {
+     "div": "U15",
+     "video": "lS_xYwTuTwg",
+     "team1": "One Tribe Red",
+     "team2": "Cota King Kong",
+     "score": "10–11"
+    }
+   ],
+   "teams": [
+    {
+     "div": "Real Mixed",
+     "pos": 1,
+     "team": "Bling!",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 2,
+     "team": "Team Giro⚽",
+     "nation": "CH"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 3,
+     "team": "Crop Tops",
+     "nation": "US"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 4,
+     "team": "Splash'D",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 5,
+     "team": "Bronx In Love",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 6,
+     "team": "F.U.J.",
+     "nation": "CZ"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 7,
+     "team": "In and around",
+     "nation": "SK"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 8,
+     "team": "Mashed Potatoes",
+     "nation": "DE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 9,
+     "team": "Boston Baiters",
+     "nation": "US"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 10,
+     "team": "Djanno",
+     "nation": "BE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 11,
+     "team": "Flugsaurier",
+     "nation": "AT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 12,
+     "team": "Padova Rangers",
+     "nation": "IT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 13,
+     "team": "Disconnection",
+     "nation": "DE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 14,
+     "team": "Messiah Complex",
+     "nation": "SE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 15,
+     "team": "Friendzone",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 16,
+     "team": "Bubbalien",
+     "nation": "IT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 17,
+     "team": "Que chimba!",
+     "nation": "CO"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 18,
+     "team": "Sakun Shakkinappulat",
+     "nation": "FI"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 19,
+     "team": "Discobolo",
+     "nation": "IT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 20,
+     "team": "Nonna's Secret",
+     "nation": "US"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 21,
+     "team": "FABsters",
+     "nation": "CH"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 22,
+     "team": "Verti-GO",
+     "nation": "SI"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 23,
+     "team": "Alveare Reale",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 24,
+     "team": "Super Swimsuits",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 25,
+     "team": "Sottobosco",
+     "nation": "CH"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 26,
+     "team": "Genghila",
+     "nation": "IT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 27,
+     "team": "Raptors",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 28,
+     "team": "prague devils",
+     "nation": "CZ"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 29,
+     "team": "Ant Madness",
+     "nation": "US"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 30,
+     "team": "QUiL",
+     "nation": "GB"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 31,
+     "team": "Goldspuds",
+     "nation": "DE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 32,
+     "team": "Scorillaz",
+     "nation": "CH"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 33,
+     "team": "OMGWTF",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 34,
+     "team": "Ichnos",
+     "nation": "IT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 35,
+     "team": "Garbage Collectors",
+     "nation": "NL"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 36,
+     "team": "Gardyloo",
+     "nation": "GB"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 37,
+     "team": "Phoenix",
+     "nation": "INT"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 38,
+     "team": "Jetset Mixed",
+     "nation": "BE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 39,
+     "team": "Impossibile!",
+     "nation": "UA"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 40,
+     "team": "Solklar Mixed",
+     "nation": "SE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 41,
+     "team": "Double 0 Seaslugs",
+     "nation": "GB"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 42,
+     "team": "Planet Windmill",
+     "nation": "NL"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 43,
+     "team": "FlyHigh",
+     "nation": "CH"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 44,
+     "team": "Jabba the Huck",
+     "nation": "IE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 45,
+     "team": "Saxy Divers",
+     "nation": "DE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 46,
+     "team": "MINT",
+     "nation": "DE"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 47,
+     "team": "UCL SIlverbaddies",
+     "nation": "GB"
+    },
+    {
+     "div": "Real Mixed",
+     "pos": 48,
+     "team": "Love Handles",
+     "nation": "US"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 1,
+     "team": "Coldhams FC",
+     "nation": "GB"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 2,
+     "team": "Embassy Ultimate",
+     "nation": "US"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 3,
+     "team": "monkey fighters",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 4,
+     "team": "Fam Jam",
+     "nation": "DK"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 5,
+     "team": "Vecchia Romagna",
+     "nation": ""
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 6,
+     "team": "ZAMZAM",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 7,
+     "team": "Ostrów Islanders",
+     "nation": "PL"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 8,
+     "team": "7 cloni dj Faber",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 9,
+     "team": "Fdf",
+     "nation": "DE"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 10,
+     "team": "WOODLANDS",
+     "nation": "SG"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 11,
+     "team": "Awkward Paws",
+     "nation": "US"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 12,
+     "team": "Flight Club",
+     "nation": "INT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 13,
+     "team": "Baywatchers",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 14,
+     "team": "Sham a disc",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 15,
+     "team": "Scheibenmanufaktur",
+     "nation": "AT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 16,
+     "team": "Gremila",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 17,
+     "team": "Cotequila Gold",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 18,
+     "team": "Deez Hucks",
+     "nation": "US"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 19,
+     "team": "MuH Mixed",
+     "nation": "DE"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 20,
+     "team": "Cotekin",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 21,
+     "team": "Cú Callahan",
+     "nation": "IE"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 22,
+     "team": "SBILF",
+     "nation": "IT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 23,
+     "team": "Yell Ow and Friends",
+     "nation": "INT"
+    },
+    {
+     "div": "Loose Mixed",
+     "pos": 24,
+     "team": "Cotequila Vintage",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 1,
+     "team": "Beach Knights",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 2,
+     "team": "M🌝🌚nface Amoa",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 3,
+     "team": "Zamperl OPEN",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 4,
+     "team": "Tram Tram Tram",
+     "nation": "CH"
+    },
+    {
+     "div": "Open",
+     "pos": 5,
+     "team": "Blue Tractor",
+     "nation": "INT"
+    },
+    {
+     "div": "Open",
+     "pos": 6,
+     "team": "Karim Fast Food",
+     "nation": "INT"
+    },
+    {
+     "div": "Open",
+     "pos": 7,
+     "team": "Sneaky Goblins",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 8,
+     "team": "JackPiviTurboDeluxe",
+     "nation": "INT"
+    },
+    {
+     "div": "Open",
+     "pos": 9,
+     "team": "One Tribe U20 Red",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 10,
+     "team": "Chuchichästli",
+     "nation": "INT"
+    },
+    {
+     "div": "Open",
+     "pos": 11,
+     "team": "La Winga",
+     "nation": "ES"
+    },
+    {
+     "div": "Open",
+     "pos": 12,
+     "team": "FT Würzburg",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 13,
+     "team": "Rumble",
+     "nation": "AT"
+    },
+    {
+     "div": "Open",
+     "pos": 14,
+     "team": "Capibaras",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 15,
+     "team": "Pyramide Bümpliz",
+     "nation": "CH"
+    },
+    {
+     "div": "Open",
+     "pos": 16,
+     "team": "Brblava",
+     "nation": "CZ"
+    },
+    {
+     "div": "Open",
+     "pos": 17,
+     "team": "Team Ukraine",
+     "nation": "UA"
+    },
+    {
+     "div": "Open",
+     "pos": 18,
+     "team": "Schürrle Connection",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 19,
+     "team": "One Tribe U20 White",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 20,
+     "team": "Rage 'n' raclette",
+     "nation": "CH"
+    },
+    {
+     "div": "Open",
+     "pos": 21,
+     "team": "UFO Open",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 22,
+     "team": "Bonnsai",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 23,
+     "team": "NXT",
+     "nation": "UA"
+    },
+    {
+     "div": "Open",
+     "pos": 24,
+     "team": "Gigolo",
+     "nation": "UA"
+    },
+    {
+     "div": "Open",
+     "pos": 25,
+     "team": "Hässliche Erdferkel",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 26,
+     "team": "Cota Flowers",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 27,
+     "team": "Difigiano Ultimate",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 28,
+     "team": "Monkey Deliveroo",
+     "nation": "FR"
+    },
+    {
+     "div": "Open",
+     "pos": 29,
+     "team": "SMEG",
+     "nation": "IT"
+    },
+    {
+     "div": "Open",
+     "pos": 30,
+     "team": "Heidees",
+     "nation": "DE"
+    },
+    {
+     "div": "Open",
+     "pos": 31,
+     "team": "Red Lions",
+     "nation": "SG"
+    },
+    {
+     "div": "Open",
+     "pos": 32,
+     "team": "Flatball Open",
+     "nation": "GB"
+    },
+    {
+     "div": "Women",
+     "pos": 1,
+     "team": "Furie",
+     "nation": "US"
+    },
+    {
+     "div": "Women",
+     "pos": 2,
+     "team": "SHAKA",
+     "nation": "INT"
+    },
+    {
+     "div": "Women",
+     "pos": 3,
+     "team": "Blue Tractor",
+     "nation": "INT"
+    },
+    {
+     "div": "Women",
+     "pos": 4,
+     "team": "Drop down",
+     "nation": "AT"
+    },
+    {
+     "div": "Women",
+     "pos": 5,
+     "team": "Tequila Boom Boom",
+     "nation": "IT"
+    },
+    {
+     "div": "Women",
+     "pos": 6,
+     "team": "Zamperl WOMEN",
+     "nation": "DE"
+    },
+    {
+     "div": "Women",
+     "pos": 7,
+     "team": "BBF",
+     "nation": "DE"
+    },
+    {
+     "div": "Women",
+     "pos": 8,
+     "team": "coco nuts",
+     "nation": "IT"
+    },
+    {
+     "div": "Women",
+     "pos": 9,
+     "team": "Sui Sui Suirup",
+     "nation": "CH"
+    },
+    {
+     "div": "Women",
+     "pos": 10,
+     "team": "Turkish Delights",
+     "nation": "TR"
+    },
+    {
+     "div": "Women",
+     "pos": 11,
+     "team": "Undercover Dresden",
+     "nation": "DE"
+    },
+    {
+     "div": "Women",
+     "pos": 12,
+     "team": "SANDORA",
+     "nation": "DE"
+    },
+    {
+     "div": "Women",
+     "pos": 13,
+     "team": "tequiracy",
+     "nation": "IT"
+    },
+    {
+     "div": "Women",
+     "pos": 14,
+     "team": "FABuhaft",
+     "nation": "CH"
+    },
+    {
+     "div": "U20",
+     "pos": 1,
+     "team": "MuH U20",
+     "nation": "DE"
+    },
+    {
+     "div": "U20",
+     "pos": 2,
+     "team": "Donkey 20",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 3,
+     "team": "CUS Barbafighto",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 4,
+     "team": "Cota Lemon",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 5,
+     "team": "OT U17 Red",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 6,
+     "team": "Couscous Bergamo",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 7,
+     "team": "OT U20 Blue",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 8,
+     "team": "Donkey 17",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 9,
+     "team": "Cota Soda",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 10,
+     "team": "CUS Barbadifesi",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 11,
+     "team": "OT U17 White",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 12,
+     "team": "CUS Barbaoffesi",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 13,
+     "team": "CUS Frisbonsai",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 14,
+     "team": "UFO U20 2",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 15,
+     "team": "UFO U20 1",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 16,
+     "team": "UFO U20 3",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 17,
+     "team": "BFD Ironbeater",
+     "nation": "IT"
+    },
+    {
+     "div": "U20",
+     "pos": 18,
+     "team": "OT U17 Blue",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 1,
+     "team": "Cota King Kong",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 2,
+     "team": "One Tribe Red",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 3,
+     "team": "Padova White",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 4,
+     "team": "Lions",
+     "nation": "DE"
+    },
+    {
+     "div": "U15",
+     "pos": 5,
+     "team": "Di Duccio Accademy",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 6,
+     "team": "One Tribe Blue",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 7,
+     "team": "Padova NewGen",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 8,
+     "team": "BDF GO.AT!",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 9,
+     "team": "Padova Red",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 10,
+     "team": "tequila boom baby",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 11,
+     "team": "Casteldisc",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 12,
+     "team": "Donkeys Divers",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 13,
+     "team": "Vola 45",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 14,
+     "team": "OT Rookies W",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 15,
+     "team": "OT Rookies B",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 16,
+     "team": "Padova School",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 17,
+     "team": "IronBeaters U15",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 18,
+     "team": "BFD Good Morning",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 19,
+     "team": "Dante Accademy",
+     "nation": "IT"
+    },
+    {
+     "div": "U15",
+     "pos": 20,
+     "team": "OT Rookies R",
+     "nation": "IT"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "edition": "XXXIV",
+   "dates": null,
+   "channel": "https://www.youtube.com/@ULTIdotTV",
+   "finals": [
+    {
+     "div": "U15",
+     "video": "lu-6z6XvGVM",
+     "team1": "Cota King",
+     "team2": "Padova White",
+     "score": null
+    }
+   ],
+   "teams": null
+  },
+  {
+   "year": 2024,
+   "edition": "XXXIII",
+   "dates": null,
+   "channel": "https://www.youtube.com/@ULTIdotTV",
+   "finals": [
+    {
+     "div": "U20",
+     "video": "IjZ0B_OO4Oo",
+     "team1": "Cotaring",
+     "team2": "Intimlm Team",
+     "score": null
+    }
+   ],
+   "teams": null
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" data-registrations="open">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teams · Paganello</title>
+<meta name="description" content="The teams of every Paganello edition, with final placements and the finals on video. The 2027 list goes up when it is official, before the tournament.">
+<meta name="theme-color" content="#EAF4F7">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="css/style.css?v=20261219c">
+<link rel="stylesheet" href="css/edition.css?v=20261219c">
+<link rel="stylesheet" href="css/rules.css?v=20261219c">
+<link rel="stylesheet" href="css/about.css?v=20261219c">
+<link rel="stylesheet" href="css/teams.css?v=20261219c">
+<script src="js/phase.js?v=20261219c"></script>
+</head>
+<body>
+<!-- Generato da build-teams.py: modifica testi e dati lì e in data/teams-archive.json, non qui -->
+
+<a class="skip" href="#contenuto">Skip to content</a>
+
+<header class="nav" data-nav>
+  <div class="nav__bar">
+    <a class="nav__logo" href="index.html" aria-label="Paganello, home">
+      <img src="img/figma/logo-sole-nav.svg" alt="" width="32" height="30">
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="2027.html">2027</a>
+      <a href="rules.html">Rules &amp; format</a>
+      <a href="teams.html" aria-current="page">Teams</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav__tools">
+      <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Register your team</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="sr">Menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <a href="2027.html">2027</a><a href="rules.html">Rules &amp; format</a><a href="teams.html">Teams</a><a href="about.html">About</a>
+  </div>
+</header>
+
+<main id="contenuto">
+
+<!-- 1 · Testata -->
+<section class="ed-head rf-head" aria-labelledby="tm-title" data-hero>
+  <div class="ed-head__in">
+    <div class="ed-head__copy">
+      <p class="rf-kicker">Every edition, every team</p>
+      <h1 id="tm-title">Teams</h1>
+      <p class="rf-lead">Final placements of every division and the finals on video. The list of the current edition goes up only when it is official.</p>
+    </div>
+    <img class="rf-head__ill" src="img/figma/naive-lisca.svg" alt="" width="140" height="140">
+  </div>
+</section>
+
+<!-- 2 · Un anno alla volta: l'anno in corso segue la fase; gli altri sono l'archivio (in futuro un URL per anno, /teams/2026) -->
+<section class="ed-sec tm" aria-label="Edition">
+  <div class="tm-years" data-tabs>
+    <div class="ed-prog__tabs tm-tabs" role="tablist" aria-label="Edition">
+      <button type="button" role="tab" id="yt-2027" aria-controls="y2027" aria-selected="true"><span>2027</span><span>XXXVI · now</span></button>
+      <button type="button" role="tab" id="yt-2026" aria-controls="y2026" aria-selected="false" tabindex="-1"><span>2026</span><span>XXXV</span></button>
+      <button type="button" role="tab" id="yt-2025" aria-controls="y2025" aria-selected="false" tabindex="-1"><span>2025</span><span>XXXIV</span></button>
+      <button type="button" role="tab" id="yt-2024" aria-controls="y2024" aria-selected="false" tabindex="-1"><span>2024</span><span>XXXIII</span></button>
+    </div>
+    <div class="tm-year" role="tabpanel" tabindex="0" id="y2027" aria-labelledby="yt-2027">
+      <div class="tm-now">
+        <img class="tm-now__ill" src="img/figma/naive-pesce.svg" alt="" width="137" height="49">
+        <h2 class="tm-now__label">Paganello 2027</h2>
+      <div class="tm-state" data-show="before" hidden><p class="tm-state__text">Pre-registration opens on 30 October.</p><p class="tm-state__cta"><a class="btn btn--line" href="2027.html#registration">Registration and deadlines</a></p></div>
+      <div class="tm-state" data-show="pre" hidden><p class="tm-state__text">Pre-registration is open until 6 December, with no deposit.</p><p class="tm-state__cta"><a class="btn btn--line" href="https://forms.gle/">Register your team</a><a class="link" href="rules.html#pickup">No team? Register as a pick-up player <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
+      <div class="tm-state" data-show="selection" hidden><p class="tm-state__text">Pre-registration is closed and we’re choosing the teams. Selected teams hear from us by email on 13 December.</p><p class="tm-state__cta"><a class="btn btn--line" href="2027.html#registration">How registration works</a></p></div>
+      <div class="tm-state" data-show="deposit" hidden><p class="tm-state__text">Selected teams: confirm your spot with the deposit by 27 December.</p><p class="tm-state__cta"><a class="btn btn--line" href="2027.html#payment">Payment details</a></p></div>
+      <div class="tm-state" data-show="balance" hidden><p class="tm-state__text">Spot confirmed: the balance is due by 1 February.</p><p class="tm-state__cta"><a class="btn btn--line" href="2027.html#payment">Payment details</a></p></div>
+      <div class="tm-state" data-show="ready" hidden><p class="tm-state__text">The teams are confirmed. The official list goes up here before the tournament.</p><p class="tm-state__cta"><a class="btn btn--line" href="2027.html">Paganello 2027</a></p></div>
+      <div class="tm-state" data-show="official soon" hidden><p class="tm-state__text">The official 2027 list is out.</p><p class="tm-state__cta"><a class="btn btn--line" href="2027.html#programme">Event schedule</a></p></div>
+      <div class="tm-state" data-show="live" hidden><p class="tm-state__text">Paganello 2027 is on: games, results and live streams are in Schedule.</p><p class="tm-state__cta"><a class="btn btn--line" href="https://schedule.paganello.com/" target="_blank" rel="noopener">Follow Schedule</a></p></div>
+      <div class="tm-state" data-show="done" hidden><p class="tm-state__text">Paganello 2027 is over. Placements and finals will be here soon.</p><p class="tm-state__cta"><a class="btn btn--line" href="https://www.youtube.com/@ULTIdotTV">Finals on YouTube</a></p></div>
+        <p class="tm-now__rule">The 2027 list goes up here only when it is official, before the tournament.</p>
+      </div>
+      <p class="tm-listph" data-show="official soon live done" hidden>Here goes the official list of the 2027 teams, by division (from the CMS once it’s official).</p>
+    </div>
+    <div class="tm-year" role="tabpanel" tabindex="0" id="y2026" aria-labelledby="yt-2026" data-archive hidden>
+      <h2 class="tm-year__meta">Paganello 2026 · XXXV · 4–6 April 2026</h2>
+      <div class="tm-tools">
+        <div class="ab-faq__filters" role="group" aria-label="Edition 2026"><button type="button" aria-pressed="true" data-div="all">All</button><button type="button" aria-pressed="false" data-div="Real Mixed">Real Mixed</button><button type="button" aria-pressed="false" data-div="Loose Mixed">Loose Mixed</button><button type="button" aria-pressed="false" data-div="Open">Open</button><button type="button" aria-pressed="false" data-div="Women">Women</button><button type="button" aria-pressed="false" data-div="U20">U20</button><button type="button" aria-pressed="false" data-div="U15">U15</button></div>
+        <label class="ab-faq__search"><span class="sr">Search a team or a nation</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search a team or a nation…" autocomplete="off" data-team-search></label>
+      </div>
+      <div class="tm-divs">
+        <div class="tm-div" data-div="Real Mixed">
+          <h3>Real Mixed <span>48 teams</span></h3>
+          <table><thead><tr><th scope="col">Pos.</th><th scope="col">Team</th><th scope="col">Nation</th></tr></thead><tbody><tr class="is-podium"><td>1</td><td>Bling!</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr class="is-podium"><td>2</td><td>Team Giro⚽</td><td><span class="tm-nat">CH</span></td></tr><tr class="is-podium"><td>3</td><td>Crop Tops</td><td><span class="tm-nat">US</span></td></tr><tr><td>4</td><td>Splash'D</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>5</td><td>Bronx In Love</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>6</td><td>F.U.J.</td><td><span class="tm-nat">CZ</span></td></tr><tr><td>7</td><td>In and around</td><td><span class="tm-nat">SK</span></td></tr><tr><td>8</td><td>Mashed Potatoes</td><td><span class="tm-nat">DE</span></td></tr><tr><td>9</td><td>Boston Baiters</td><td><span class="tm-nat">US</span></td></tr><tr><td>10</td><td>Djanno</td><td><span class="tm-nat">BE</span></td></tr><tr><td>11</td><td>Flugsaurier</td><td><span class="tm-nat">AT</span></td></tr><tr><td>12</td><td>Padova Rangers</td><td><span class="tm-nat">IT</span></td></tr><tr><td>13</td><td>Disconnection</td><td><span class="tm-nat">DE</span></td></tr><tr><td>14</td><td>Messiah Complex</td><td><span class="tm-nat">SE</span></td></tr><tr><td>15</td><td>Friendzone</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>16</td><td>Bubbalien</td><td><span class="tm-nat">IT</span></td></tr><tr><td>17</td><td>Que chimba!</td><td><span class="tm-nat">CO</span></td></tr><tr><td>18</td><td>Sakun Shakkinappulat</td><td><span class="tm-nat">FI</span></td></tr><tr><td>19</td><td>Discobolo</td><td><span class="tm-nat">IT</span></td></tr><tr><td>20</td><td>Nonna's Secret</td><td><span class="tm-nat">US</span></td></tr><tr><td>21</td><td>FABsters</td><td><span class="tm-nat">CH</span></td></tr><tr><td>22</td><td>Verti-GO</td><td><span class="tm-nat">SI</span></td></tr><tr><td>23</td><td>Alveare Reale</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>24</td><td>Super Swimsuits</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>25</td><td>Sottobosco</td><td><span class="tm-nat">CH</span></td></tr><tr><td>26</td><td>Genghila</td><td><span class="tm-nat">IT</span></td></tr><tr><td>27</td><td>Raptors</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>28</td><td>prague devils</td><td><span class="tm-nat">CZ</span></td></tr><tr><td>29</td><td>Ant Madness</td><td><span class="tm-nat">US</span></td></tr><tr><td>30</td><td>QUiL</td><td><span class="tm-nat">GB</span></td></tr><tr><td>31</td><td>Goldspuds</td><td><span class="tm-nat">DE</span></td></tr><tr><td>32</td><td>Scorillaz</td><td><span class="tm-nat">CH</span></td></tr><tr><td>33</td><td>OMGWTF</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>34</td><td>Ichnos</td><td><span class="tm-nat">IT</span></td></tr><tr><td>35</td><td>Garbage Collectors</td><td><span class="tm-nat">NL</span></td></tr><tr><td>36</td><td>Gardyloo</td><td><span class="tm-nat">GB</span></td></tr><tr><td>37</td><td>Phoenix</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>38</td><td>Jetset Mixed</td><td><span class="tm-nat">BE</span></td></tr><tr><td>39</td><td>Impossibile!</td><td><span class="tm-nat">UA</span></td></tr><tr><td>40</td><td>Solklar Mixed</td><td><span class="tm-nat">SE</span></td></tr><tr><td>41</td><td>Double 0 Seaslugs</td><td><span class="tm-nat">GB</span></td></tr><tr><td>42</td><td>Planet Windmill</td><td><span class="tm-nat">NL</span></td></tr><tr><td>43</td><td>FlyHigh</td><td><span class="tm-nat">CH</span></td></tr><tr><td>44</td><td>Jabba the Huck</td><td><span class="tm-nat">IE</span></td></tr><tr><td>45</td><td>Saxy Divers</td><td><span class="tm-nat">DE</span></td></tr><tr><td>46</td><td>MINT</td><td><span class="tm-nat">DE</span></td></tr><tr><td>47</td><td>UCL SIlverbaddies</td><td><span class="tm-nat">GB</span></td></tr><tr><td>48</td><td>Love Handles</td><td><span class="tm-nat">US</span></td></tr></tbody></table>
+        </div>
+        <div class="tm-div" data-div="Loose Mixed">
+          <h3>Loose Mixed <span>24 teams</span></h3>
+          <table><thead><tr><th scope="col">Pos.</th><th scope="col">Team</th><th scope="col">Nation</th></tr></thead><tbody><tr class="is-podium"><td>1</td><td>Coldhams FC</td><td><span class="tm-nat">GB</span></td></tr><tr class="is-podium"><td>2</td><td>Embassy Ultimate</td><td><span class="tm-nat">US</span></td></tr><tr class="is-podium"><td>3</td><td>monkey fighters</td><td><span class="tm-nat">IT</span></td></tr><tr><td>4</td><td>Fam Jam</td><td><span class="tm-nat">DK</span></td></tr><tr><td>5</td><td>Vecchia Romagna</td><td><span class="tm-nat tm-nat--none">–</span></td></tr><tr><td>6</td><td>ZAMZAM</td><td><span class="tm-nat">IT</span></td></tr><tr><td>7</td><td>Ostrów Islanders</td><td><span class="tm-nat">PL</span></td></tr><tr><td>8</td><td>7 cloni dj Faber</td><td><span class="tm-nat">IT</span></td></tr><tr><td>9</td><td>Fdf</td><td><span class="tm-nat">DE</span></td></tr><tr><td>10</td><td>WOODLANDS</td><td><span class="tm-nat">SG</span></td></tr><tr><td>11</td><td>Awkward Paws</td><td><span class="tm-nat">US</span></td></tr><tr><td>12</td><td>Flight Club</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>13</td><td>Baywatchers</td><td><span class="tm-nat">IT</span></td></tr><tr><td>14</td><td>Sham a disc</td><td><span class="tm-nat">IT</span></td></tr><tr><td>15</td><td>Scheibenmanufaktur</td><td><span class="tm-nat">AT</span></td></tr><tr><td>16</td><td>Gremila</td><td><span class="tm-nat">IT</span></td></tr><tr><td>17</td><td>Cotequila Gold</td><td><span class="tm-nat">IT</span></td></tr><tr><td>18</td><td>Deez Hucks</td><td><span class="tm-nat">US</span></td></tr><tr><td>19</td><td>MuH Mixed</td><td><span class="tm-nat">DE</span></td></tr><tr><td>20</td><td>Cotekin</td><td><span class="tm-nat">IT</span></td></tr><tr><td>21</td><td>Cú Callahan</td><td><span class="tm-nat">IE</span></td></tr><tr><td>22</td><td>SBILF</td><td><span class="tm-nat">IT</span></td></tr><tr><td>23</td><td>Yell Ow and Friends</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>24</td><td>Cotequila Vintage</td><td><span class="tm-nat">IT</span></td></tr></tbody></table>
+        </div>
+        <div class="tm-div" data-div="Open">
+          <h3>Open <span>32 teams</span></h3>
+          <table><thead><tr><th scope="col">Pos.</th><th scope="col">Team</th><th scope="col">Nation</th></tr></thead><tbody><tr class="is-podium"><td>1</td><td>Beach Knights</td><td><span class="tm-nat">IT</span></td></tr><tr class="is-podium"><td>2</td><td>M🌝🌚nface Amoa</td><td><span class="tm-nat">IT</span></td></tr><tr class="is-podium"><td>3</td><td>Zamperl OPEN</td><td><span class="tm-nat">DE</span></td></tr><tr><td>4</td><td>Tram Tram Tram</td><td><span class="tm-nat">CH</span></td></tr><tr><td>5</td><td>Blue Tractor</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>6</td><td>Karim Fast Food</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>7</td><td>Sneaky Goblins</td><td><span class="tm-nat">DE</span></td></tr><tr><td>8</td><td>JackPiviTurboDeluxe</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>9</td><td>One Tribe U20 Red</td><td><span class="tm-nat">IT</span></td></tr><tr><td>10</td><td>Chuchichästli</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>11</td><td>La Winga</td><td><span class="tm-nat">ES</span></td></tr><tr><td>12</td><td>FT Würzburg</td><td><span class="tm-nat">DE</span></td></tr><tr><td>13</td><td>Rumble</td><td><span class="tm-nat">AT</span></td></tr><tr><td>14</td><td>Capibaras</td><td><span class="tm-nat">IT</span></td></tr><tr><td>15</td><td>Pyramide Bümpliz</td><td><span class="tm-nat">CH</span></td></tr><tr><td>16</td><td>Brblava</td><td><span class="tm-nat">CZ</span></td></tr><tr><td>17</td><td>Team Ukraine</td><td><span class="tm-nat">UA</span></td></tr><tr><td>18</td><td>Schürrle Connection</td><td><span class="tm-nat">DE</span></td></tr><tr><td>19</td><td>One Tribe U20 White</td><td><span class="tm-nat">IT</span></td></tr><tr><td>20</td><td>Rage 'n' raclette</td><td><span class="tm-nat">CH</span></td></tr><tr><td>21</td><td>UFO Open</td><td><span class="tm-nat">IT</span></td></tr><tr><td>22</td><td>Bonnsai</td><td><span class="tm-nat">DE</span></td></tr><tr><td>23</td><td>NXT</td><td><span class="tm-nat">UA</span></td></tr><tr><td>24</td><td>Gigolo</td><td><span class="tm-nat">UA</span></td></tr><tr><td>25</td><td>Hässliche Erdferkel</td><td><span class="tm-nat">DE</span></td></tr><tr><td>26</td><td>Cota Flowers</td><td><span class="tm-nat">IT</span></td></tr><tr><td>27</td><td>Difigiano Ultimate</td><td><span class="tm-nat">DE</span></td></tr><tr><td>28</td><td>Monkey Deliveroo</td><td><span class="tm-nat">FR</span></td></tr><tr><td>29</td><td>SMEG</td><td><span class="tm-nat">IT</span></td></tr><tr><td>30</td><td>Heidees</td><td><span class="tm-nat">DE</span></td></tr><tr><td>31</td><td>Red Lions</td><td><span class="tm-nat">SG</span></td></tr><tr><td>32</td><td>Flatball Open</td><td><span class="tm-nat">GB</span></td></tr></tbody></table>
+        </div>
+        <div class="tm-div" data-div="Women">
+          <h3>Women <span>14 teams</span></h3>
+          <table><thead><tr><th scope="col">Pos.</th><th scope="col">Team</th><th scope="col">Nation</th></tr></thead><tbody><tr class="is-podium"><td>1</td><td>Furie</td><td><span class="tm-nat">US</span></td></tr><tr class="is-podium"><td>2</td><td>SHAKA</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr class="is-podium"><td>3</td><td>Blue Tractor</td><td><span class="tm-nat" title="International team">Intl</span></td></tr><tr><td>4</td><td>Drop down</td><td><span class="tm-nat">AT</span></td></tr><tr><td>5</td><td>Tequila Boom Boom</td><td><span class="tm-nat">IT</span></td></tr><tr><td>6</td><td>Zamperl WOMEN</td><td><span class="tm-nat">DE</span></td></tr><tr><td>7</td><td>BBF</td><td><span class="tm-nat">DE</span></td></tr><tr><td>8</td><td>coco nuts</td><td><span class="tm-nat">IT</span></td></tr><tr><td>9</td><td>Sui Sui Suirup</td><td><span class="tm-nat">CH</span></td></tr><tr><td>10</td><td>Turkish Delights</td><td><span class="tm-nat">TR</span></td></tr><tr><td>11</td><td>Undercover Dresden</td><td><span class="tm-nat">DE</span></td></tr><tr><td>12</td><td>SANDORA</td><td><span class="tm-nat">DE</span></td></tr><tr><td>13</td><td>tequiracy</td><td><span class="tm-nat">IT</span></td></tr><tr><td>14</td><td>FABuhaft</td><td><span class="tm-nat">CH</span></td></tr></tbody></table>
+        </div>
+        <div class="tm-div" data-div="U20">
+          <h3>U20 <span>18 teams</span></h3>
+          <table><thead><tr><th scope="col">Pos.</th><th scope="col">Team</th><th scope="col">Nation</th></tr></thead><tbody><tr class="is-podium"><td>1</td><td>MuH U20</td><td><span class="tm-nat">DE</span></td></tr><tr class="is-podium"><td>2</td><td>Donkey 20</td><td><span class="tm-nat">IT</span></td></tr><tr class="is-podium"><td>3</td><td>CUS Barbafighto</td><td><span class="tm-nat">IT</span></td></tr><tr><td>4</td><td>Cota Lemon</td><td><span class="tm-nat">IT</span></td></tr><tr><td>5</td><td>OT U17 Red</td><td><span class="tm-nat">IT</span></td></tr><tr><td>6</td><td>Couscous Bergamo</td><td><span class="tm-nat">IT</span></td></tr><tr><td>7</td><td>OT U20 Blue</td><td><span class="tm-nat">IT</span></td></tr><tr><td>8</td><td>Donkey 17</td><td><span class="tm-nat">IT</span></td></tr><tr><td>9</td><td>Cota Soda</td><td><span class="tm-nat">IT</span></td></tr><tr><td>10</td><td>CUS Barbadifesi</td><td><span class="tm-nat">IT</span></td></tr><tr><td>11</td><td>OT U17 White</td><td><span class="tm-nat">IT</span></td></tr><tr><td>12</td><td>CUS Barbaoffesi</td><td><span class="tm-nat">IT</span></td></tr><tr><td>13</td><td>CUS Frisbonsai</td><td><span class="tm-nat">IT</span></td></tr><tr><td>14</td><td>UFO U20 2</td><td><span class="tm-nat">IT</span></td></tr><tr><td>15</td><td>UFO U20 1</td><td><span class="tm-nat">IT</span></td></tr><tr><td>16</td><td>UFO U20 3</td><td><span class="tm-nat">IT</span></td></tr><tr><td>17</td><td>BFD Ironbeater</td><td><span class="tm-nat">IT</span></td></tr><tr><td>18</td><td>OT U17 Blue</td><td><span class="tm-nat">IT</span></td></tr></tbody></table>
+        </div>
+        <div class="tm-div" data-div="U15">
+          <h3>U15 <span>20 teams</span></h3>
+          <table><thead><tr><th scope="col">Pos.</th><th scope="col">Team</th><th scope="col">Nation</th></tr></thead><tbody><tr class="is-podium"><td>1</td><td>Cota King Kong</td><td><span class="tm-nat">IT</span></td></tr><tr class="is-podium"><td>2</td><td>One Tribe Red</td><td><span class="tm-nat">IT</span></td></tr><tr class="is-podium"><td>3</td><td>Padova White</td><td><span class="tm-nat">IT</span></td></tr><tr><td>4</td><td>Lions</td><td><span class="tm-nat">DE</span></td></tr><tr><td>5</td><td>Di Duccio Accademy</td><td><span class="tm-nat">IT</span></td></tr><tr><td>6</td><td>One Tribe Blue</td><td><span class="tm-nat">IT</span></td></tr><tr><td>7</td><td>Padova NewGen</td><td><span class="tm-nat">IT</span></td></tr><tr><td>8</td><td>BDF GO.AT!</td><td><span class="tm-nat">IT</span></td></tr><tr><td>9</td><td>Padova Red</td><td><span class="tm-nat">IT</span></td></tr><tr><td>10</td><td>tequila boom baby</td><td><span class="tm-nat">IT</span></td></tr><tr><td>11</td><td>Casteldisc</td><td><span class="tm-nat">IT</span></td></tr><tr><td>12</td><td>Donkeys Divers</td><td><span class="tm-nat">IT</span></td></tr><tr><td>13</td><td>Vola 45</td><td><span class="tm-nat">IT</span></td></tr><tr><td>14</td><td>OT Rookies W</td><td><span class="tm-nat">IT</span></td></tr><tr><td>15</td><td>OT Rookies B</td><td><span class="tm-nat">IT</span></td></tr><tr><td>16</td><td>Padova School</td><td><span class="tm-nat">IT</span></td></tr><tr><td>17</td><td>IronBeaters U15</td><td><span class="tm-nat">IT</span></td></tr><tr><td>18</td><td>BFD Good Morning</td><td><span class="tm-nat">IT</span></td></tr><tr><td>19</td><td>Dante Accademy</td><td><span class="tm-nat">IT</span></td></tr><tr><td>20</td><td>OT Rookies R</td><td><span class="tm-nat">IT</span></td></tr></tbody></table>
+        </div>
+      </div>
+      <p class="tm-note" data-team-none hidden>No team matches your search.</p>
+      <div class="tm-finals__head"><h3>The finals 2026</h3><a class="link" href="https://www.youtube.com/@ULTIdotTV" rel="noopener">See all on YouTube <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <ul class="tm-finals">
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=bwUqRE15Sys" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/bwUqRE15Sys/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">Real Mixed · final</span>
+          <span class="tm-final__match">Bling! – Team Giro⚽ · 13–5</span>
+        </a></li>
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=ikYtL0AGMC0" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/ikYtL0AGMC0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">Loose Mixed · final</span>
+          <span class="tm-final__match">Coldhams FC – Embassy Ultimate · 11–10</span>
+        </a></li>
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=q0O46mzalyw" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/q0O46mzalyw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">Open · final</span>
+          <span class="tm-final__match">M🌝🌚nface Amoa – Beach Knights · 11–12</span>
+        </a></li>
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=SlahVtA9gdI" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/SlahVtA9gdI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">Women · final</span>
+          <span class="tm-final__match">Furie – SHAKA · 13–7</span>
+        </a></li>
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=t42TkXpj0UA" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/t42TkXpj0UA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">U20 · final</span>
+          <span class="tm-final__match">MuH U20 – Donkey 20 · 13–8</span>
+        </a></li>
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=lS_xYwTuTwg" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/lS_xYwTuTwg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">U15 · final</span>
+          <span class="tm-final__match">One Tribe Red – Cota King Kong · 10–11</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="tm-year" role="tabpanel" tabindex="0" id="y2025" aria-labelledby="yt-2025" data-archive hidden>
+      <h2 class="tm-year__meta">Paganello 2025 · XXXIV</h2>
+      <p class="tm-empty">The teams of this edition aren’t in the archive yet.</p>
+      <div class="tm-finals__head"><h3>The finals 2025</h3><a class="link" href="https://www.youtube.com/@ULTIdotTV" rel="noopener">See all on YouTube <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <ul class="tm-finals">
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=lu-6z6XvGVM" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/lu-6z6XvGVM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">U15 · final</span>
+          <span class="tm-final__match">Cota King – Padova White</span>
+        </a></li>
+      </ul>
+      <p class="tm-note">The other finals of this edition aren’t on video.</p>
+    </div>
+    <div class="tm-year" role="tabpanel" tabindex="0" id="y2024" aria-labelledby="yt-2024" data-archive hidden>
+      <h2 class="tm-year__meta">Paganello 2024 · XXXIII</h2>
+      <p class="tm-empty">The teams of this edition aren’t in the archive yet.</p>
+      <div class="tm-finals__head"><h3>The finals 2024</h3><a class="link" href="https://www.youtube.com/@ULTIdotTV" rel="noopener">See all on YouTube <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <ul class="tm-finals">
+        <li><a class="tm-final" href="https://www.youtube.com/watch?v=IjZ0B_OO4Oo" rel="noopener">
+          <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/IjZ0B_OO4Oo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span>
+          <span class="tm-final__div">U20 · final</span>
+          <span class="tm-final__match">Cotaring – Intimlm Team</span>
+        </a></li>
+      </ul>
+      <p class="tm-note">The other finals of this edition aren’t on video.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <img class="foot__bg" src="img/footer.webp" alt="" width="2000" height="1333" loading="lazy">
+  <div class="foot__panel">
+    <div class="foot__cols">
+      <div class="foot__col">
+        <h2>The tournament</h2>
+        <ul><li><a href="2027.html">2027</a></li><li><a href="rules.html">Rules &amp; format</a></li><li><a href="teams.html">Teams</a></li><li><a href="https://schedule.paganello.com/" target="_blank" rel="noopener">Schedule</a></li><li><a href="about.html">About</a></li></ul>
+      </div>
+      <div class="foot__col">
+        <h2>Info</h2>
+        <ul><li><a href="faq.html">FAQ</a></li><li><a href="#">Getting here</a></li><li><a href="#">Food and accommodation</a></li><li><a href="about.html#contact">Contact</a></li><li><a href="#">Press</a></li></ul>
+      </div>
+      <div class="foot__col foot__col--wide">
+        <h2>Write to us</h2>
+        <p><a class="foot__mail" href="mailto:info@paganello.com">info@paganello.com</a></p>
+        <p class="foot__small">Registration, teams and organisation</p>
+        <p><a class="foot__mail" href="mailto:hotel@paganello.com">hotel@paganello.com</a></p>
+        <p class="foot__small">Partner hotels</p>
+      </div>
+    </div>
+    <div class="foot__legal">
+      <div class="foot__left">
+        <ul><li><a href="#">Privacy and cookies</a></li></ul>
+        <nav class="lang" aria-label="Language">
+          <a href="it/teams.html" lang="it" hreflang="it">IT<span class="sr"> · Italiano</span></a>
+          <a href="teams.html" lang="en" hreflang="en" aria-current="page">EN<span class="sr"> · English</span></a>
+        </nav>
+      </div>
+      <ul class="foot__social"><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li><li><a href="#">YouTube</a></li></ul>
+    </div>
+  </div>
+  <div class="foot__base">
+    <p class="foot__credits">© Paganello · Design draft, December 2026. Forms and links not yet connected. 2026 teams from schedule.paganello.com; videos: ULTI.TV; photos: Paganello.</p>
+    <p class="foot__word">
+      <img src="img/figma/logo-sole-bianco.svg" alt="" width="56" height="52">
+      <img src="img/figma/logo-scritta-bianca.svg" alt="Paganello" width="147" height="26">
+    </p>
+  </div>
+</footer>
+
+<div class="dock" data-dock>
+  <p data-phase="open"><strong>Closes 6 Dec</strong> · no deposit</p>
+  <p data-phase="closed"><strong>26–29 March</strong> · Rimini Beach</p>
+  <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Register your team</a>
+</div>
+
+<script src="js/main.js?v=20261219c" defer></script>
+<script src="js/edition.js?v=20261219c" defer></script>
+<script src="js/teams.js?v=20261219c" defer></script>
+</body>
+</html>

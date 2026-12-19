@@ -36,6 +36,17 @@
 .rf-format li::before { content: counter(step); font: 700 var(--fs-xl)/1 var(--display); color: var(--blue-deep); font-variant-numeric: tabular-nums; }
 .nowrap { white-space: nowrap; }
 
+/* ---------- Pick-up, Junior, Freestyle: testo semplice ---------- */
+.rf-pickup { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s5) var(--s7); align-items: center; padding-top: var(--s4); border-top: 1px solid var(--line); }
+.rf-pickup__text { max-width: 60ch; font-size: var(--fs-lg); line-height: 1.5; }
+.rf-pickup__btns { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: flex-end; }
+.rf-plain--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rf-cats { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.rf-cats li { padding: var(--s1) var(--s3); border-radius: 999px; background: var(--tag); font-size: var(--fs-sm); line-height: 1.55; }
+@supports (text-box: trim-both cap alphabetic) {
+  .rf-cats li { text-box: trim-both cap alphabetic; padding-block: calc((1.875rem - 1cap) / 2); }
+}
+
 /* ---------- 6 · Dettagli ---------- */
 .rf-acc { border-bottom: 1px solid var(--line); }
 .rf-acc summary {
@@ -53,6 +64,9 @@
   .rf-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rf-except { grid-template-columns: 1fr; }
   .rf-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rf-pickup { grid-template-columns: 1fr; }
+  .rf-pickup__btns { justify-content: flex-start; }
+  .rf-plain--3 { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
   .rf-head .ed-head__in { grid-template-columns: 1fr; }

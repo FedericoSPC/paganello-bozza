@@ -10,9 +10,10 @@
 <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="../css/style.css?v=20261218c">
-<link rel="stylesheet" href="../css/edition.css?v=20261218c">
-<link rel="stylesheet" href="../css/rules.css?v=20261218c">
+<link rel="stylesheet" href="../css/style.css?v=20261219c">
+<link rel="stylesheet" href="../css/edition.css?v=20261219c">
+<link rel="stylesheet" href="../css/rules.css?v=20261219c">
+<script src="../js/phase.js?v=20261219c"></script>
 </head>
 <body>
 <!-- Generato da build-rules.py: modifica i testi lì, non qui -->
@@ -27,13 +28,11 @@
     <nav class="nav__links" aria-label="Principale">
       <a href="2027.html">2027</a>
       <a href="rules.html" aria-current="page">Regole e formato</a>
-      <a href="#">Squadre</a>
-      <a href="#">Schedule</a>
-      <a href="#">Chi siamo</a>
+      <a href="teams.html">Squadre</a>
+      <a href="about.html">Chi siamo</a>
     </nav>
     <div class="nav__tools">
-      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
-      <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+      <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Iscrivi la squadra</a>
       <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <span class="sr">Menu</span>
@@ -41,7 +40,7 @@
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    <a href="2027.html">2027</a><a href="rules.html">Regole e formato</a><a href="#">Squadre</a><a href="#">Schedule</a><a href="#">Chi siamo</a>
+    <a href="2027.html">2027</a><a href="rules.html">Regole e formato</a><a href="teams.html">Squadre</a><a href="about.html">Chi siamo</a>
   </div>
 </header>
 
@@ -66,6 +65,9 @@
       <li><a href="#brief">Regole in breve</a></li>
       <li><a href="#pools">Gironi e tabelloni</a></li>
       <li><a href="#format">Formato per divisione</a></li>
+      <li><a href="#pickup">Pick-up</a></li>
+      <li><a href="#junior">Junior</a></li>
+      <li><a href="#freestyle">Freestyle</a></li>
       <li><a href="#details">Regole nel dettaglio</a></li>
   </ul>
 </nav>
@@ -125,6 +127,41 @@
   </div>
 </section>
 
+<!-- 5b · Pick-up, Junior, Freestyle: sezioni brevi, testo semplice -->
+<section class="ed-sec" id="pickup" aria-labelledby="h-pickup">
+  <div class="ed-sec__head">
+    <h2 id="h-pickup">Giocatori pick-up</h2>
+    <p>Come vengono formate le squadre pick-up: dettagli da confermare.</p>
+  </div>
+  <div class="rf-pickup">
+    <p class="rf-pickup__text">Arrivi senza squadra? Iscriviti come giocatore pick-up. Poi compila il modulo di fatturazione e paga con il modulo di pagamento pick-up.</p>
+    <p class="rf-pickup__btns"><a class="btn btn--line" href="#">Iscriviti come pick-up</a><a class="btn btn--line" href="https://forms.gle/tFY6tGyLtY22GTgo8">Modulo di fatturazione</a><a class="btn btn--line" href="https://forms.gle/3CPNWbuDojUvqewW7">Modulo di pagamento</a></p>
+  </div>
+</section>
+
+<section class="ed-sec" id="junior" aria-labelledby="h-junior">
+  <div class="ed-sec__head">
+    <h2 id="h-junior">Junior U20 e U15</h2>
+    <p>Due divisioni junior, per i giocatori più giovani.</p>
+  </div>
+  <div class="rf-plain rf-plain--3">
+    <div><h3>Chi gioca</h3><p>Squadre U20 e U15, senza vincoli di genere.</p></div>
+    <div><h3>Quota</h3><p>100 € a giocatore junior, nessuna quota squadra. Accompagnatori che non giocano: 90 €.</p></div>
+    <div><h3>Allenatori e genitori</h3><p>L’alloggio dei gruppi passa da B2 Event, l’agenzia ufficiale. Altre informazioni per allenatori e genitori: da confermare.</p></div>
+  </div>
+</section>
+
+<section class="ed-sec" id="freestyle" aria-labelledby="h-free">
+  <div class="ed-sec__head">
+    <h2 id="h-free">Freestyle</h2>
+    <p>La World Freestyle Challenge si gioca sulla riva del mare durante il weekend del torneo, con categorie e iscrizione proprie.</p>
+  </div>
+  <div class="rf-plain">
+    <div><h3>Categorie</h3><ul class="rf-cats"><li>Open Pairs</li><li>Open Coop (3 giocatori)</li><li>Super Pro (Turboshred)</li><li>Westerfield Challenge</li><li>Mixed Pairs</li></ul></div>
+    <div><h3>Quote e iscrizione</h3><p>Scrivi a <a href='mailto:info@paganello.com'>info@paganello.com</a></p></div>
+  </div>
+</section>
+
 <!-- 6 · Dettagli del regolamento -->
 <section class="ed-sec" id="details" aria-labelledby="h-details">
   <div class="ed-sec__head"><h2 id="h-details">Regole nel dettaglio</h2></div>
@@ -138,7 +175,7 @@
 
 <section class="ed-end" aria-label="Spirit of the Game">
   <p>Lo Spirit of the Game si vota dopo ogni partita nell’app Schedule. Domande su regole o formato: <a href='mailto:info@paganello.com'>info@paganello.com</a></p>
-  <a class="link" href="#">Apri Schedule <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="link" href="https://schedule.paganello.com/" target="_blank" rel="noopener">Apri Schedule <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </section>
 
 </main>
@@ -149,11 +186,11 @@
     <div class="foot__cols">
       <div class="foot__col">
         <h2>Il torneo</h2>
-        <ul><li><a href="2027.html">2027</a></li><li><a href="rules.html">Regole e formato</a></li><li><a href="#">Squadre</a></li><li><a href="#">Schedule</a></li><li><a href="#">Chi siamo</a></li></ul>
+        <ul><li><a href="2027.html">2027</a></li><li><a href="rules.html">Regole e formato</a></li><li><a href="teams.html">Squadre</a></li><li><a href="https://schedule.paganello.com/" target="_blank" rel="noopener">Schedule</a></li><li><a href="about.html">Chi siamo</a></li></ul>
       </div>
       <div class="foot__col">
         <h2>Info</h2>
-        <ul><li><a href="#">FAQ</a></li><li><a href="#">Come arrivare</a></li><li><a href="#">Cibo e alloggio</a></li><li><a href="#">Contatti</a></li></ul>
+        <ul><li><a href="faq.html">FAQ</a></li><li><a href="#">Come arrivare</a></li><li><a href="#">Cibo e alloggio</a></li><li><a href="about.html#contact">Contatti</a></li><li><a href="#">Stampa</a></li></ul>
       </div>
       <div class="foot__col foot__col--wide">
         <h2>Scrivici</h2>
@@ -185,12 +222,11 @@
 
 <div class="dock" data-dock>
   <p data-phase="open"><strong>Chiude il 6 dic</strong> · senza caparra</p>
-  <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
   <p data-phase="closed"><strong>26–29 marzo</strong> · Rimini Beach</p>
-  <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+  <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Iscrivi la squadra</a>
 </div>
 
-<script src="../js/main.js?v=20261218c" defer></script>
-<script src="../js/edition.js?v=20261218c" defer></script>
+<script src="../js/main.js?v=20261219c" defer></script>
+<script src="../js/edition.js?v=20261219c" defer></script>
 </body>
 </html>

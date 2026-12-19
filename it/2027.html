@@ -10,8 +10,9 @@
 <link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="../css/style.css?v=20261218c">
-<link rel="stylesheet" href="../css/edition.css?v=20261218c">
+<link rel="stylesheet" href="../css/style.css?v=20261219c">
+<link rel="stylesheet" href="../css/edition.css?v=20261219c">
+<script src="../js/phase.js?v=20261219c"></script>
 </head>
 <body>
 <!-- Generato da build-2027.py: modifica i testi lì, non qui -->
@@ -26,13 +27,11 @@
     <nav class="nav__links" aria-label="Principale">
       <a href="2027.html" aria-current="page">2027</a>
       <a href="rules.html">Regole e formato</a>
-      <a href="#">Squadre</a>
-      <a href="#">Schedule</a>
-      <a href="#">Chi siamo</a>
+      <a href="teams.html">Squadre</a>
+      <a href="about.html">Chi siamo</a>
     </nav>
     <div class="nav__tools">
-      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
-      <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+      <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Iscrivi la squadra</a>
       <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <span class="sr">Menu</span>
@@ -40,7 +39,7 @@
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    <a href="2027.html">2027</a><a href="rules.html">Regole e formato</a><a href="#">Squadre</a><a href="#">Schedule</a><a href="#">Chi siamo</a>
+    <a href="2027.html">2027</a><a href="rules.html">Regole e formato</a><a href="teams.html">Squadre</a><a href="about.html">Chi siamo</a>
   </div>
 </header>
 
@@ -60,7 +59,7 @@
       <p class="ed-status__label">A che punto siamo</p>
       <p class="ed-status__text" data-status-text>Pre-iscrizione aperta fino al 6 dicembre, senza caparra</p>
       <p class="ed-status__cta">
-        <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
+        <a class="btn btn--sm btn--line" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
         <a class="link" href="#payment" data-phase="closed">Pagamento <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </p>
     </aside>
@@ -77,6 +76,7 @@
       <li><a href="#stay">Alloggio e cibo</a></li>
       <li><a href="#travel">Come arrivare</a></li>
       <li><a href="#programme">Programma dell’evento</a></li>
+      <li><a href="#volunteers">Volontari</a></li>
   </ul>
 </nav>
 
@@ -188,7 +188,7 @@
       </li>
   </ol>
   <div class="ed-reg">
-    <a class="btn" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
+    <a class="btn btn--line" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
     <p class="ed-reg__note" data-phase="open">Google Form · senza caparra fino al 6 dicembre</p>
     <a class="link" href="#">Senza squadra? Iscriviti come pick-up <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
@@ -292,10 +292,26 @@
   </div>
 </section>
 
+<!-- 9b · Volontari: il programma non c'è tutti gli anni. Nel CMS è un interruttore dell'edizione: se spento, sezione e voce della barra spariscono -->
+<section class="ed-sec" id="volunteers" aria-labelledby="h-vol" data-volunteers>
+  <div class="ed-sec__head">
+    <h2 id="h-vol">Volontari</h2>
+    <p>Aiutaci a costruire il Paganello: in spiaggia, in cucina, alla direzione gara.</p>
+  </div>
+  <div class="ed-vol">
+    <div>
+      <h3>Diventa volontario</h3>
+      <p>Le candidature aprono con la chiamata di questa edizione. Il modulo sarà qui.</p>
+    </div>
+    <a class="btn btn--line" href="#">Candidati</a>
+  </div>
+  <p class="ed-vol__note">Il programma volontari non c’è tutti gli anni: si conferma edizione per edizione. Per il 2027: da confermare.</p>
+</section>
+
 <!-- 10 · Rimandi a Squadre e Schedule -->
 <section class="ed-end" aria-label="Squadre, Schedule">
-  <p>Le squadre 2027 sono in Squadre dal 13 dicembre; partite, risultati e dirette sono in Schedule durante il torneo.</p>
-  <a class="link" href="#">Squadre delle edizioni passate <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <p>La lista ufficiale delle squadre 2027 esce in Squadre prima del torneo; partite, risultati e dirette sono in Schedule durante il torneo.</p>
+  <a class="link" href="teams.html">Squadre delle edizioni passate <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </section>
 
 </main>
@@ -306,11 +322,11 @@
     <div class="foot__cols">
       <div class="foot__col">
         <h2>Il torneo</h2>
-        <ul><li><a href="2027.html">2027</a></li><li><a href="rules.html">Regole e formato</a></li><li><a href="#">Squadre</a></li><li><a href="#">Schedule</a></li><li><a href="#">Chi siamo</a></li></ul>
+        <ul><li><a href="2027.html">2027</a></li><li><a href="rules.html">Regole e formato</a></li><li><a href="teams.html">Squadre</a></li><li><a href="https://schedule.paganello.com/" target="_blank" rel="noopener">Schedule</a></li><li><a href="about.html">Chi siamo</a></li></ul>
       </div>
       <div class="foot__col">
         <h2>Info</h2>
-        <ul><li><a href="#">FAQ</a></li><li><a href="#">Come arrivare</a></li><li><a href="#">Cibo e alloggio</a></li><li><a href="#">Contatti</a></li></ul>
+        <ul><li><a href="faq.html">FAQ</a></li><li><a href="#">Come arrivare</a></li><li><a href="#">Cibo e alloggio</a></li><li><a href="about.html#contact">Contatti</a></li><li><a href="#">Stampa</a></li></ul>
       </div>
       <div class="foot__col foot__col--wide">
         <h2>Scrivici</h2>
@@ -342,12 +358,11 @@
 
 <div class="dock" data-dock>
   <p data-phase="open"><strong>Chiude il 6 dic</strong> · senza caparra</p>
-  <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Iscrivi la squadra</a>
   <p data-phase="closed"><strong>26–29 marzo</strong> · Rimini Beach</p>
-  <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+  <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Iscrivi la squadra</a>
 </div>
 
-<script src="../js/main.js?v=20261218c" defer></script>
-<script src="../js/edition.js?v=20261218c" defer></script>
+<script src="../js/main.js?v=20261219c" defer></script>
+<script src="../js/edition.js?v=20261219c" defer></script>
 </body>
 </html>

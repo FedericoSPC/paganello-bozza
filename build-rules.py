@@ -4,8 +4,12 @@
 
 from pathlib import Path
 
-V = "20261218c"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
-NAVH = ["2027.html", "rules.html", "#", "#", "#"]
+V = "20261219c"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
+SCHED = "https://schedule.paganello.com/"
+NEWTAB = ' target="_blank" rel="noopener"'   # i link esterni (Schedule) si aprono in una nuova scheda
+def ext(h): return NEWTAB if h.startswith("http") else ""
+NAVH = ["2027.html", "rules.html", "teams.html", SCHED, "about.html"]
+FOOTH = ["faq.html", "#", "#", "about.html#contact", "#"]   # FAQ: pagina a sé, solo dal footer; Contatti in About; Press: pagina pianificata, non ancora costruita
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 # STEP = '<svg class="rf-flow__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
@@ -18,7 +22,7 @@ T = {
     kicker="XXXVI Edition · 26–29 March 2027 · Rimini Beach", h1="Rules &amp; format",
     lead="Paganello plays the WFDF rules of <span class='nowrap'>5-on-5</span> beach ultimate (2025–2028). Every team gets a rules booklet at the tournament; this page sums up what changes here and how each division plays.",
     wfdf="WFDF beach rules", sections="On this page",
-    chips=[("brief","Rules in brief"),("pools","Pools and brackets"),("format","Format by division"),("details","Rules in detail")],
+    chips=[("brief","Rules in brief"),("pools","Pools and brackets"),("format","Format by division"),("pickup","Pick-up"),("junior","Junior"),("freestyle","Freestyle"),("details","Rules in detail")],
     brief_h="Rules in brief", brief_p="The numbers that decide every game.",
     stats=[("13","points to win"),("50′","time cap: play ends the point, +1 on the highest score"),("7","points at half time · 3′ break"),("1","time-out of 75″ per team")],
     except_h="Paganello exceptions",
@@ -62,6 +66,14 @@ T = {
     pools_h="Pools and brackets",
     pool_h="How a pool works", pool_p="Round robin, single or double. A win is 1 point, a loss 0. Ties are broken by, in order: head-to-head result, head-to-head point difference, overall point difference, then a draw.",
     bracket_h="How a bracket works", bracket_p="Groups of 4 or multiples, seeded by ranking (1&nbsp;v&nbsp;4 and 2&nbsp;v&nbsp;3, or 1&nbsp;v&nbsp;8, 2&nbsp;v&nbsp;7 and so on). Single elimination: winners play for the higher places, losers for the lower ones.",
+    pickup_h="Pick-up players", pickup_p="Coming without a team? Register as a pick-up player. Then fill in the billing form and pay with the pick-up payment form.",
+    pickup_note="How pick-up players are grouped into teams: details to be confirmed.",
+    pickup_btns=[("Register as a pick-up player","#"),("Billing form","https://forms.gle/tFY6tGyLtY22GTgo8"),("Payment form","https://forms.gle/3CPNWbuDojUvqewW7")],
+    junior_h="Junior U20 and U15", junior_p="Two junior divisions, for the youngest players.",
+    junior_cols=[("Who plays","U20 and U15 teams, with no gender restriction."),("Fee","100 € per junior player, no team fee. Companions who don’t play: 90 €."),("Coaches and parents","Group lodging goes through B2 Event, the official agency. More information for coaches and parents: to be confirmed.")],
+    free_h="Freestyle", free_p="The World Freestyle Challenge is played on the sea shore during the tournament weekend, with its own categories and registration.",
+    free_cats_h="Categories", free_cats=["Open Pairs","Open Coop (3 players)","Super Pro (Turboshred)","Westerfield Challenge","Mixed Pairs"],
+    free_fee_h="Fees and registration", free_fee="Write to <a href='mailto:info@paganello.com'>info@paganello.com</a>",
     details_h="Rules in detail",
     details=[
       ("Time","Games go to 13 with a 50-minute cap. When time runs out, play finishes the point; if nobody has 13, the cap becomes the highest score plus 1. Half time comes when a team reaches 7, lasts 3 minutes and has its own cap at 25 minutes, with the same logic. Jingles announce time running, half time, 5 minutes left and time over."),
@@ -71,7 +83,7 @@ T = {
     ],
     end_p="Spirit of the Game is voted after every game in the Schedule app. Questions about the rules or the format: <a href='mailto:info@paganello.com'>info@paganello.com</a>",
     end_a="Open Schedule",
-    foot_t="The tournament", foot_i="Info", foot_w="Write to us", foot_links=["FAQ","Getting here","Food and accommodation","Contact"],
+    foot_t="The tournament", foot_i="Info", foot_w="Write to us", foot_links=["FAQ","Getting here","Food and accommodation","Contact","Press"],
     foot_s1="Registration, teams and organisation", foot_s2="Partner hotels", privacy="Privacy and cookies", langnav="Language",
     credits="© Paganello · Design draft, December 2026. Forms and links not yet connected. Texts from paganello.com; photos: Paganello.",
     dock_open=("Closes 6 Dec","no deposit"), dock_closed=("26–29 March","Rimini Beach"),
@@ -84,7 +96,7 @@ T = {
     kicker="XXXVI edizione · 26–29 marzo 2027 · Rimini Beach", h1="Regole e formato",
     lead="Al Paganello si gioca con le regole WFDF del beach ultimate <span class='nowrap'>5 contro 5</span> (2025–2028). Ogni squadra riceve il regolamento al torneo; qui trovi cosa cambia da noi e come gioca ogni divisione.",
     wfdf="Regole beach WFDF", sections="In questa pagina",
-    chips=[("brief","Regole in breve"),("pools","Gironi e tabelloni"),("format","Formato per divisione"),("details","Regole nel dettaglio")],
+    chips=[("brief","Regole in breve"),("pools","Gironi e tabelloni"),("format","Formato per divisione"),("pickup","Pick-up"),("junior","Junior"),("freestyle","Freestyle"),("details","Regole nel dettaglio")],
     brief_h="Regole in breve", brief_p="I numeri che decidono ogni partita.",
     stats=[("13","punti per vincere"),("50′","time cap: si chiude il punto, +1 sul punteggio più alto"),("7","punti a metà partita · 3′ di pausa"),("1","time-out da 75″ per squadra")],
     except_h="Eccezioni del Paganello",
@@ -127,6 +139,14 @@ T = {
     pools_h="Gironi e tabelloni",
     pool_h="Come funziona un girone", pool_p="Girone all’italiana, di sola andata o andata e ritorno. Vittoria 1 punto, sconfitta 0. In caso di parità contano, in ordine: scontro diretto, differenza punti nello scontro diretto, differenza punti totale, sorteggio.",
     bracket_h="Come funziona un tabellone", bracket_p="Gruppi da 4 o multipli, con incroci per classifica (1–4 e 2–3, oppure 1–8, 2–7 e così via). Eliminazione diretta: chi vince gioca per i posti più alti, chi perde per quelli più bassi.",
+    pickup_h="Giocatori pick-up", pickup_p="Arrivi senza squadra? Iscriviti come giocatore pick-up. Poi compila il modulo di fatturazione e paga con il modulo di pagamento pick-up.",
+    pickup_note="Come vengono formate le squadre pick-up: dettagli da confermare.",
+    pickup_btns=[("Iscriviti come pick-up","#"),("Modulo di fatturazione","https://forms.gle/tFY6tGyLtY22GTgo8"),("Modulo di pagamento","https://forms.gle/3CPNWbuDojUvqewW7")],
+    junior_h="Junior U20 e U15", junior_p="Due divisioni junior, per i giocatori più giovani.",
+    junior_cols=[("Chi gioca","Squadre U20 e U15, senza vincoli di genere."),("Quota","100 € a giocatore junior, nessuna quota squadra. Accompagnatori che non giocano: 90 €."),("Allenatori e genitori","L’alloggio dei gruppi passa da B2 Event, l’agenzia ufficiale. Altre informazioni per allenatori e genitori: da confermare.")],
+    free_h="Freestyle", free_p="La World Freestyle Challenge si gioca sulla riva del mare durante il weekend del torneo, con categorie e iscrizione proprie.",
+    free_cats_h="Categorie", free_cats=["Open Pairs","Open Coop (3 giocatori)","Super Pro (Turboshred)","Westerfield Challenge","Mixed Pairs"],
+    free_fee_h="Quote e iscrizione", free_fee="Scrivi a <a href='mailto:info@paganello.com'>info@paganello.com</a>",
     details_h="Regole nel dettaglio",
     details=[
       ("Tempo","Si gioca a 13 con limite di 50 minuti. Allo scadere si chiude il punto; se nessuno è a 13, il nuovo obiettivo è il punteggio più alto più 1. La metà partita arriva quando una squadra fa 7, dura 3 minuti e ha un suo limite a 25 minuti, con la stessa logica. Un jingle segnala tempo in scadenza, metà partita, 5 minuti alla fine e tempo scaduto."),
@@ -136,7 +156,7 @@ T = {
     ],
     end_p="Lo Spirit of the Game si vota dopo ogni partita nell’app Schedule. Domande su regole o formato: <a href='mailto:info@paganello.com'>info@paganello.com</a>",
     end_a="Apri Schedule",
-    foot_t="Il torneo", foot_i="Info", foot_w="Scrivici", foot_links=["FAQ","Come arrivare","Cibo e alloggio","Contatti"],
+    foot_t="Il torneo", foot_i="Info", foot_w="Scrivici", foot_links=["FAQ","Come arrivare","Cibo e alloggio","Contatti","Stampa"],
     foot_s1="Iscrizioni, squadre e organizzazione", foot_s2="Hotel convenzionati", privacy="Privacy e cookie", langnav="Lingua",
     credits="© Paganello · Bozza di design, dicembre 2026. Moduli e link non ancora collegati. Testi da paganello.com; foto: Paganello.",
     dock_open=("Chiude il 6 dic","senza caparra"), dock_closed=("26–29 marzo","Rimini Beach"),
@@ -148,8 +168,8 @@ TI = ' tabindex="-1"'
 
 def page(k):
     t = T[k]; r = t["root"]
-    navlinks = "\n".join(f'      <a href="{NAVH[i]}"{AC if i == 1 else ""}>{n}</a>' for i, n in enumerate(t["nav"]))
-    menulinks = "".join(f'<a href="{NAVH[i]}">{n}</a>' for i, n in enumerate(t["nav"]))
+    navlinks = "\n".join(f'      <a href="{NAVH[i]}"{ext(NAVH[i])}{AC if i == 1 else ""}>{n}</a>' for i, n in enumerate(t["nav"]) if i != 3)
+    menulinks = "".join(f'<a href="{NAVH[i]}"{ext(NAVH[i])}>{n}</a>' for i, n in enumerate(t["nav"]) if i != 3)
     chips = "\n".join(f'      <li><a href="#{a}">{b}</a></li>' for a, b in t["chips"])
     stats = "\n".join(f'    <li class="rf-stat"><strong>{v}</strong><span>{l}</span></li>' for v, l in t["stats"])
     excepts = "\n".join(f"      <li>{x}</li>" for x in t["excepts"])
@@ -163,8 +183,8 @@ def page(k):
                 f'<p class="rf-format__meta">{meta}</p><ol>{items}</ol></div>')
     blocks = "\n".join(panel(n, d) for n, d in enumerate(t["divs"]))
     details = "\n".join(f'    <details class="rf-acc"{" open" if i == 0 else ""}><summary>{h}</summary><p>{p}</p></details>' for i, (h, p) in enumerate(t["details"]))
-    tlinks = "".join(f'<li><a href="{NAVH[i]}">{n}</a></li>' for i, n in enumerate(t["nav"]))
-    flinks = "".join(f'<li><a href="#">{x}</a></li>' for x in t["foot_links"])
+    tlinks = "".join(f'<li><a href="{NAVH[i]}"{ext(NAVH[i])}>{n}</a></li>' for i, n in enumerate(t["nav"]))
+    flinks = "".join(f'<li><a href="{FOOTH[i]}">{x}</a></li>' for i, x in enumerate(t["foot_links"]))
     it_href = "it/rules.html" if k == "en" else "rules.html"
     en_href = "rules.html" if k == "en" else "../rules.html"
     return f'''<!DOCTYPE html>
@@ -182,6 +202,7 @@ def page(k):
 <link rel="stylesheet" href="{r}css/style.css?v={V}">
 <link rel="stylesheet" href="{r}css/edition.css?v={V}">
 <link rel="stylesheet" href="{r}css/rules.css?v={V}">
+<script src="{r}js/phase.js?v={V}"></script>
 </head>
 <body>
 <!-- Generato da build-rules.py: modifica i testi lì, non qui -->
@@ -197,8 +218,7 @@ def page(k):
 {navlinks}
     </nav>
     <div class="nav__tools">
-      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
-      <a class="btn btn--sm" href="#" data-phase="closed">{t["sched"]}</a>
+      <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
       <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <span class="sr">{t["menu"]}</span>
@@ -272,6 +292,38 @@ def page(k):
   </div>
 </section>
 
+<!-- 5b · Pick-up, Junior, Freestyle: sezioni brevi, testo semplice -->
+<section class="ed-sec" id="pickup" aria-labelledby="h-pickup">
+  <div class="ed-sec__head">
+    <h2 id="h-pickup">{t["pickup_h"]}</h2>
+    <p>{t["pickup_note"]}</p>
+  </div>
+  <div class="rf-pickup">
+    <p class="rf-pickup__text">{t["pickup_p"]}</p>
+    <p class="rf-pickup__btns">{"".join(f'<a class="btn btn--line" href="{h}">{l}</a>' for l, h in t["pickup_btns"])}</p>
+  </div>
+</section>
+
+<section class="ed-sec" id="junior" aria-labelledby="h-junior">
+  <div class="ed-sec__head">
+    <h2 id="h-junior">{t["junior_h"]}</h2>
+    <p>{t["junior_p"]}</p>
+  </div>
+  <div class="rf-plain rf-plain--3">
+{"".join(f'    <div><h3>{h}</h3><p>{x}</p></div>' + chr(10) for h, x in t["junior_cols"])}  </div>
+</section>
+
+<section class="ed-sec" id="freestyle" aria-labelledby="h-free">
+  <div class="ed-sec__head">
+    <h2 id="h-free">{t["free_h"]}</h2>
+    <p>{t["free_p"]}</p>
+  </div>
+  <div class="rf-plain">
+    <div><h3>{t["free_cats_h"]}</h3><ul class="rf-cats">{"".join(f"<li>{c}</li>" for c in t["free_cats"])}</ul></div>
+    <div><h3>{t["free_fee_h"]}</h3><p>{t["free_fee"]}</p></div>
+  </div>
+</section>
+
 <!-- 6 · Dettagli del regolamento -->
 <section class="ed-sec" id="details" aria-labelledby="h-details">
   <div class="ed-sec__head"><h2 id="h-details">{t["details_h"]}</h2></div>
@@ -282,7 +334,7 @@ def page(k):
 
 <section class="ed-end" aria-label="Spirit of the Game">
   <p>{t["end_p"]}</p>
-  <a class="link" href="#">{t["end_a"]} {ARROW}</a>
+  <a class="link" href="{SCHED}"{NEWTAB}>{t["end_a"]} {ARROW}</a>
 </section>
 
 </main>
@@ -329,9 +381,8 @@ def page(k):
 
 <div class="dock" data-dock>
   <p data-phase="open"><strong>{t["dock_open"][0]}</strong> · {t["dock_open"][1]}</p>
-  <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
   <p data-phase="closed"><strong>{t["dock_closed"][0]}</strong> · {t["dock_closed"][1]}</p>
-  <a class="btn btn--sm" href="#" data-phase="closed">{t["sched"]}</a>
+  <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
 </div>
 
 <script src="{r}js/main.js?v={V}" defer></script>

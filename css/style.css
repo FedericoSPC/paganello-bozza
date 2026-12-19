@@ -80,6 +80,7 @@ h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; letter-
 p { margin: 0; text-wrap: pretty; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
 figure, dl, dd { margin: 0; }
+[hidden] { display: none !important; }   /* i blocchi legati alla fase (data-show) e le schede nascoste restano nascosti anche se la classe dà un display */
 ::selection { background: var(--yellow); color: var(--ink); }
 :focus-visible { outline: 2.5px solid var(--blue-deep); outline-offset: 3px; border-radius: 6px; }
 

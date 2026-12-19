@@ -14,7 +14,7 @@ T = {
     h1="Paganello 2027", where="Paga Village · Lungomare Murri, Parco del Mare, Rimini",
     theme="Theme of the edition: it’s a secret, for now",
     status_label="Where we are", sections_label="On this page",
-    chips=[("divisions","Divisions"),("fees","Fees"),("registration","Registration"),("payment","Payment"),("stay","Food and lodging"),("travel","Getting here"),("programme","Event schedule")],
+    chips=[("divisions","Divisions"),("fees","Fees"),("registration","Registration"),("payment","Payment"),("stay","Food and lodging"),("travel","Getting here"),("programme","Event schedule"),("volunteers","Volunteers")],
     div_h="Divisions and team slots", div_p="166 team slots in six divisions. Every division plays WFDF 5-on-5 beach ultimate, games to 13 with a 50-minute cap.",
     divs=[("Real Mixed","48","2–3 women on the line"),("Loose Mixed","24","1–2 women on the line"),("Open","32","Open division"),("Women","32","Women’s division"),("U20","16","Junior, no gender restriction"),("U15","14","Junior, no gender restriction")],
     teams="teams", div_link="Rules and format of each division",
@@ -60,9 +60,12 @@ T = {
             ("11:00–15:00","Traditional wooden games for everyone",None,"Ludobus Scombussolo",None),
             ("11:30–13:30","Freestyle","Sea shore",None,None)])],
     finals_h="Beach ultimate finals", finals=[("10:00","U15"),("11:00","U20"),("12:00","Loose Mixed"),("13:00","Women"),("14:00","Open"),("15:00","Real Mixed"),("16:00","Awards ceremony")],
-    end_p="The 2027 teams are in Teams from 13 December; games, results and live streams are in Schedule during the tournament.",
+    vol_h="Volunteers", vol_p="Help us build Paganello: on the beach, in the kitchen, at the tournament desk.",
+    vol_card="Become a volunteer", vol_text="Applications open with the call for this edition. The application form will be here.", vol_a="Apply",
+    vol_note="The volunteer programme doesn’t run every year: it is confirmed edition by edition. For 2027: to be confirmed.",
+    end_p="The official 2027 team list goes up in Teams before the tournament; games, results and live streams are in Schedule during the tournament.",
     end_a="Teams of past editions",
-    foot_t="The tournament", foot_i="Info", foot_w="Write to us", foot_links=["FAQ","Getting here","Food and accommodation","Contact"],
+    foot_t="The tournament", foot_i="Info", foot_w="Write to us", foot_links=["FAQ","Getting here","Food and accommodation","Contact","Press"],
     foot_s1="Registration, teams and organisation", foot_s2="Partner hotels", privacy="Privacy and cookies", langnav="Language",
     credits="© Paganello · Design draft, December 2026. Forms and links not yet connected. Texts from paganello.com; photos: Paganello.",
     dock_open=("Closes 6 Dec","no deposit"), dock_closed=("26–29 March","Rimini Beach"),
@@ -76,7 +79,7 @@ T = {
     h1="Paganello 2027", where="Paga Village · Lungomare Murri, Parco del Mare, Rimini",
     theme="Tema dell’edizione: per ora è un segreto",
     status_label="A che punto siamo", sections_label="In questa pagina",
-    chips=[("divisions","Divisioni"),("fees","Quote"),("registration","Iscrizione"),("payment","Pagamento"),("stay","Alloggio e cibo"),("travel","Come arrivare"),("programme","Programma dell’evento")],
+    chips=[("divisions","Divisioni"),("fees","Quote"),("registration","Iscrizione"),("payment","Pagamento"),("stay","Alloggio e cibo"),("travel","Come arrivare"),("programme","Programma dell’evento"),("volunteers","Volontari")],
     div_h="Divisioni e posti", div_p="166 posti squadra in sei divisioni. Si gioca beach ultimate WFDF 5 contro 5, partite a 13 punti con limite di 50 minuti.",
     divs=[("Real Mixed","48","2–3 donne in campo"),("Loose Mixed","24","1–2 donne in campo"),("Open","32","Divisione open"),("Women","32","Divisione femminile"),("U20","16","Junior, senza vincoli di genere"),("U15","14","Junior, senza vincoli di genere")],
     teams="squadre", div_link="Regole e formato di ogni divisione",
@@ -122,9 +125,12 @@ T = {
             ("11:00–15:00","Giochi tradizionali in legno per tutti",None,"Ludobus Scombussolo",None),
             ("11:30–13:30","Freestyle","Riva del mare",None,None)])],
     finals_h="Finali di beach ultimate", finals=[("10:00","U15"),("11:00","U20"),("12:00","Loose Mixed"),("13:00","Women"),("14:00","Open"),("15:00","Real Mixed"),("16:00","Premiazione")],
-    end_p="Le squadre 2027 sono in Squadre dal 13 dicembre; partite, risultati e dirette sono in Schedule durante il torneo.",
+    vol_h="Volontari", vol_p="Aiutaci a costruire il Paganello: in spiaggia, in cucina, alla direzione gara.",
+    vol_card="Diventa volontario", vol_text="Le candidature aprono con la chiamata di questa edizione. Il modulo sarà qui.", vol_a="Candidati",
+    vol_note="Il programma volontari non c’è tutti gli anni: si conferma edizione per edizione. Per il 2027: da confermare.",
+    end_p="La lista ufficiale delle squadre 2027 esce in Squadre prima del torneo; partite, risultati e dirette sono in Schedule durante il torneo.",
     end_a="Squadre delle edizioni passate",
-    foot_t="Il torneo", foot_i="Info", foot_w="Scrivici", foot_links=["FAQ","Come arrivare","Cibo e alloggio","Contatti"],
+    foot_t="Il torneo", foot_i="Info", foot_w="Scrivici", foot_links=["FAQ","Come arrivare","Cibo e alloggio","Contatti","Stampa"],
     foot_s1="Iscrizioni, squadre e organizzazione", foot_s2="Hotel convenzionati", privacy="Privacy e cookie", langnav="Lingua",
     credits="© Paganello · Bozza di design, dicembre 2026. Moduli e link non ancora collegati. Testi da paganello.com; foto: Paganello.",
     dock_open=("Chiude il 6 dic","senza caparra"), dock_closed=("26–29 marzo","Rimini Beach"),
@@ -133,15 +139,19 @@ T = {
 
 AC = ' aria-current="page"'
 TI = ' tabindex="-1"'
-NAVH = ["2027.html", "rules.html", "#", "#", "#"]
+SCHED = "https://schedule.paganello.com/"
+NEWTAB = ' target="_blank" rel="noopener"'   # i link esterni (Schedule) si aprono in una nuova scheda
+def ext(h): return NEWTAB if h.startswith("http") else ""
+NAVH = ["2027.html", "rules.html", "teams.html", SCHED, "about.html"]
+FOOTH = ["faq.html", "#", "#", "about.html#contact", "#"]   # FAQ: pagina a sé, solo dal footer; Contatti in About; Press: pagina pianificata, non ancora costruita
 ICON_COPY = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8" fill="none" stroke="currentColor" stroke-width="2"/></svg>'
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 def page(k):
     t = T[k]; r = t["root"]
     home = "index.html"
-    navlinks = "\n".join(f'      <a href="{NAVH[i]}"{AC if i==0 else ""}>{n}</a>' for i,n in enumerate(t["nav"]))
-    menulinks = "".join(f'<a href="{NAVH[i]}">{n}</a>' for i,n in enumerate(t["nav"]))
+    navlinks = "\n".join(f'      <a href="{NAVH[i]}"{ext(NAVH[i])}{AC if i==0 else ""}>{n}</a>' for i,n in enumerate(t["nav"]) if i != 3)
+    menulinks = "".join(f'<a href="{NAVH[i]}"{ext(NAVH[i])}>{n}</a>' for i,n in enumerate(t["nav"]) if i != 3)
     chips = "\n".join(f'      <li><a href="#{a}">{b}</a></li>' for a,b in t["chips"])
     divs = "\n".join(f'''      <li><a class="ed-div" href="#">
         <span class="ed-div__name">{n}</span>
@@ -171,8 +181,8 @@ def page(k):
            + '</strong><ul class="ag__finals">' + "".join(f'<li><time>{a}</time> {b}</li>' for a,b in t["finals"]) + '</ul></div><div class="ag__meta"></div></li>')
     daytabs = "\n".join(f'        <button type="button" role="tab" id="dtab-{n}" aria-controls="day-{n}" aria-selected="{"true" if n==0 else "false"}"{"" if n==0 else TI}><span>{d}</span><span>{w}</span></button>' for n,(d,w,_) in enumerate(t["days"]))
     days = "\n".join(f'''    <ul class="ed-agenda" role="tabpanel" id="day-{n}" aria-labelledby="dtab-{n}"{"" if n==0 else " hidden"}>{"".join(ev(e) for e in items)}{fin if n==3 else ""}</ul>''' for n,(d,w,items) in enumerate(t["days"]))
-    flinks = "".join(f'<li><a href="#">{x}</a></li>' for x in t["foot_links"])
-    tlinks = "".join(f'<li><a href="{NAVH[i]}">{n}</a></li>' for i,n in enumerate(t["nav"]))
+    flinks = "".join(f'<li><a href="{FOOTH[i]}">{x}</a></li>' for i, x in enumerate(t["foot_links"]))
+    tlinks = "".join(f'<li><a href="{NAVH[i]}"{ext(NAVH[i])}>{n}</a></li>' for i,n in enumerate(t["nav"]))
     it_href = "it/2027.html" if k=="en" else "2027.html"
     en_href = "2027.html" if k=="en" else "../2027.html"
     return f'''<!DOCTYPE html>
@@ -187,8 +197,9 @@ def page(k):
 <link rel="preload" href="{r}fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="{r}css/style.css?v=20261218c">
-<link rel="stylesheet" href="{r}css/edition.css?v=20261218c">
+<link rel="stylesheet" href="{r}css/style.css?v=20261219c">
+<link rel="stylesheet" href="{r}css/edition.css?v=20261219c">
+<script src="{r}js/phase.js?v=20261219c"></script>
 </head>
 <body>
 <!-- Generato da build-2027.py: modifica i testi lì, non qui -->
@@ -204,8 +215,7 @@ def page(k):
 {navlinks}
     </nav>
     <div class="nav__tools">
-      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
-      <a class="btn btn--sm" href="#" data-phase="closed">{t["sched"]}</a>
+      <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
       <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <span class="sr">{t["menu"]}</span>
@@ -233,7 +243,7 @@ def page(k):
       <p class="ed-status__label">{t["status_label"]}</p>
       <p class="ed-status__text" data-status-text>{t["status"]["pre"]}</p>
       <p class="ed-status__cta">
-        <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
+        <a class="btn btn--sm btn--line" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
         <a class="link" href="#payment" data-phase="closed">{t["chips"][3][1]} {ARROW}</a>
       </p>
     </aside>
@@ -288,7 +298,7 @@ def page(k):
 {steps}
   </ol>
   <div class="ed-reg">
-    <a class="btn" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
+    <a class="btn btn--line" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
     <p class="ed-reg__note" data-phase="open">{t["reg_note"]}</p>
     <a class="link" href="#">{t["pickup"]} {ARROW}</a>
   </div>
@@ -380,10 +390,26 @@ def page(k):
   </div>
 </section>
 
+<!-- 9b · Volontari: il programma non c'è tutti gli anni. Nel CMS è un interruttore dell'edizione: se spento, sezione e voce della barra spariscono -->
+<section class="ed-sec" id="volunteers" aria-labelledby="h-vol" data-volunteers>
+  <div class="ed-sec__head">
+    <h2 id="h-vol">{t["vol_h"]}</h2>
+    <p>{t["vol_p"]}</p>
+  </div>
+  <div class="ed-vol">
+    <div>
+      <h3>{t["vol_card"]}</h3>
+      <p>{t["vol_text"]}</p>
+    </div>
+    <a class="btn btn--line" href="#">{t["vol_a"]}</a>
+  </div>
+  <p class="ed-vol__note">{t["vol_note"]}</p>
+</section>
+
 <!-- 10 · Rimandi a Squadre e Schedule -->
 <section class="ed-end" aria-label="{t["nav"][2]}, {t["nav"][3]}">
   <p>{t["end_p"]}</p>
-  <a class="link" href="#">{t["end_a"]} {ARROW}</a>
+  <a class="link" href="teams.html">{t["end_a"]} {ARROW}</a>
 </section>
 
 </main>
@@ -430,13 +456,12 @@ def page(k):
 
 <div class="dock" data-dock>
   <p data-phase="open"><strong>{t["dock_open"][0]}</strong> · {t["dock_open"][1]}</p>
-  <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>{t["cta"]}</a>
   <p data-phase="closed"><strong>{t["dock_closed"][0]}</strong> · {t["dock_closed"][1]}</p>
-  <a class="btn btn--sm" href="#" data-phase="closed">{t["sched"]}</a>
+  <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
 </div>
 
-<script src="{r}js/main.js?v=20261218c" defer></script>
-<script src="{r}js/edition.js?v=20261218c" defer></script>
+<script src="{r}js/main.js?v=20261219c" defer></script>
+<script src="{r}js/edition.js?v=20261219c" defer></script>
 </body>
 </html>
 '''
@@ -445,3 +470,21 @@ here = Path(__file__).parent
 (here / "2027.html").write_text(page("en"), encoding="utf-8")
 (here / "it" / "2027.html").write_text(page("it"), encoding="utf-8")
 print("ok: 2027.html, it/2027.html")
+
+# Programma anche in HOME, solo nei giorni prima e durante il torneo (fasi "soon" e "live" di js/phase.js).
+# Si copia la stessa sezione della pagina 2027 tra due segnaposto, così il testo resta uno solo.
+import re
+HOME = {"en": ["index.html", "index.tpl.html"], "it": ["it/index.html"]}
+MORE = {"en": "All the information on Paganello 2027", "it": "Tutte le informazioni su Paganello 2027"}
+for k, files in HOME.items():
+    src = (here / ("2027.html" if k == "en" else "it/2027.html")).read_text(encoding="utf-8")
+    sec = re.search(r'<section class="ed-sec" id="programme".*?</section>', src, re.S).group(0)
+    sec = sec.replace('<section class="ed-sec" id="programme"', '<section class="ed-sec home-prog" id="programme" data-show="soon live" hidden', 1)
+    sec = sec[: sec.rindex("</section>")] + f'  <p class="ed-sec__more"><a class="link" href="2027.html#programme">{MORE[k]} {ARROW}</a></p>\n</section>'
+    block = "<!-- PROGRAMMA: generato da build-2027.py, non modificare qui -->\n" + sec + "\n<!-- /PROGRAMMA -->"
+    for f in files:
+        p = here / f
+        h = p.read_text(encoding="utf-8")
+        h = re.sub(r"<!-- PROGRAMMA:.*?<!-- /PROGRAMMA -->", lambda m: block, h, flags=re.S)
+        p.write_text(h, encoding="utf-8")
+print("ok: programma copiato in home")

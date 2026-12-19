@@ -11,7 +11,9 @@
 <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="css/style.css?v=20261218c">
+<link rel="stylesheet" href="css/style.css?v=20261219c">
+<link rel="stylesheet" href="css/edition.css?v=20261219c">
+<script src="js/phase.js?v=20261219c"></script>
 </head>
 <body>
 
@@ -25,14 +27,12 @@
     <nav class="nav__links" aria-label="Main">
       <a href="2027.html">2027</a>
       <a href="rules.html">Rules &amp; format</a>
-      <a href="#">Teams</a>
-      <a href="#">Schedule</a>
-      <a href="#">About</a>
+      <a href="teams.html">Teams</a>
+      <a href="about.html">About</a>
     </nav>
     <div class="nav__tools">
-      <!-- Main button: switches with data-registrations on <html> (open = registration open, closed = closed) -->
-      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Register your team</a>
-      <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+      <!-- Bottone giallo principale: testo e link cambiano con la fase dell'edizione (js/phase.js). Unico accesso allo Schedule durante il torneo -->
+      <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Register your team</a>
       <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <span class="sr">Menu</span>
@@ -40,7 +40,7 @@
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    <a href="2027.html">2027</a><a href="rules.html">Rules &amp; format</a><a href="#">Teams</a><a href="#">Schedule</a><a href="#">About</a>
+    <a href="2027.html">2027</a><a href="rules.html">Rules &amp; format</a><a href="teams.html">Teams</a><a href="about.html">About</a>
   </div>
 </header>
 
@@ -56,8 +56,7 @@
     </h1>
     <!-- Mobile only: the main button moves from the nav into the hero -->
     <p class="hero__cta">
-      <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Register your team</a>
-      <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+      <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Register your team</a>
     </p>
   </div>
 
@@ -91,6 +90,28 @@
     <span class="sr">Close the video</span>
   </button>
 </dialog>
+
+<!-- PROGRAMMA: generato da build-2027.py, non modificare qui -->
+<section class="ed-sec home-prog" id="programme" data-show="soon live" hidden aria-labelledby="h-prog">
+  <div class="ed-sec__head">
+    <h2 id="h-prog">Event schedule</h2>
+    <p>Based on the 2026 schedule: names and times for 2027 are still to be confirmed.</p>
+  </div>
+  <div class="ed-prog" data-tabs>
+    <div class="ed-prog__tabs" role="tablist" aria-label="Event schedule">
+        <button type="button" role="tab" id="dtab-0" aria-controls="day-0" aria-selected="true"><span>Friday</span><span>26 March</span></button>
+        <button type="button" role="tab" id="dtab-1" aria-controls="day-1" aria-selected="false" tabindex="-1"><span>Saturday</span><span>27 March</span></button>
+        <button type="button" role="tab" id="dtab-2" aria-controls="day-2" aria-selected="false" tabindex="-1"><span>Sunday</span><span>28 March</span></button>
+        <button type="button" role="tab" id="dtab-3" aria-controls="day-3" aria-selected="false" tabindex="-1"><span>Monday</span><span>29 March</span></button>
+    </div>
+    <ul class="ed-agenda" role="tabpanel" id="day-0" aria-labelledby="dtab-0"><li class="ag"><time>20:00–00:00</time><div class="ag__main"><strong>Welcome party</strong><p class="ag__note">Spaghetti, sardoncini (small oily fish) and wine</p></div><div class="ag__meta"><span>@ Paga Village</span><span>/ DJ Dedevil</span></div></li><li class="ag"><time>21:45–02:00</time><div class="ag__main"><strong>The party goes on</strong></div><div class="ag__meta"><span>@ Main tent</span><span>/ DJ Muna</span></div></li></ul>
+    <ul class="ed-agenda" role="tabpanel" id="day-1" aria-labelledby="dtab-1" hidden><li class="ag"><time>9:00–20:00</time><div class="ag__main"><strong>World Beach Ultimate Cup</strong></div><div class="ag__meta"></div></li><li class="ag"><time>11:30–13:30</time><div class="ag__main"><strong>World Freestyle Challenge</strong></div><div class="ag__meta"><span>@ Sea shore</span></div></li><li class="ag"><time>18:30–20:30</time><div class="ag__main"><strong>Showgame for Galo</strong></div><div class="ag__meta"><span>@ Arena</span><span>/ Cota Bronx vs Cota Viet</span></div></li><li class="ag"><time>18:30–20:30</time><div class="ag__main"><strong>Paga aperitivo</strong></div><div class="ag__meta"><span>@ Paga Village</span><span>/ The Moses, live band</span></div></li></ul>
+    <ul class="ed-agenda" role="tabpanel" id="day-2" aria-labelledby="dtab-2" hidden><li class="ag"><time>9:00–19:00</time><div class="ag__main"><strong>Beach ultimate semi-finals</strong></div><div class="ag__meta"></div></li><li class="ag"><time>11:30–13:30</time><div class="ag__main"><strong>World Freestyle Challenge finals</strong></div><div class="ag__meta"><span>@ Sea shore</span></div></li><li class="ag"><time>15:00–18:00</time><div class="ag__main"><strong>Traditional wooden games for everyone</strong></div><div class="ag__meta"><span>/ Ludobus Scombussolo</span></div></li><li class="ag"><time>18:00–19:30</time><div class="ag__main"><strong>Golden hour</strong></div><div class="ag__meta"><span>/ Blitz, live band</span></div></li><li class="ag"><time>22:30–late</time><div class="ag__main"><strong>Conspiracy party</strong><p class="ag__note">The final party at Paganello means one thing: costume party. The best costume wins a free ticket to next year’s edition.</p></div><div class="ag__meta"><span>@ Coconuts disco, Viale Cristoforo Colombo 7, Rimini</span><span>/ Main room: DJ Pigi · Saletta: player DJs · Garden: DJ Lollo</span></div></li></ul>
+    <ul class="ed-agenda" role="tabpanel" id="day-3" aria-labelledby="dtab-3" hidden><li class="ag"><time>11:00–15:00</time><div class="ag__main"><strong>Traditional wooden games for everyone</strong></div><div class="ag__meta"><span>/ Ludobus Scombussolo</span></div></li><li class="ag"><time>11:30–13:30</time><div class="ag__main"><strong>Freestyle</strong></div><div class="ag__meta"><span>@ Sea shore</span></div></li><li class="ag ag--finals"><time>10:00–16:00</time><div class="ag__main"><strong>Beach ultimate finals</strong><ul class="ag__finals"><li><time>10:00</time> U15</li><li><time>11:00</time> U20</li><li><time>12:00</time> Loose Mixed</li><li><time>13:00</time> Women</li><li><time>14:00</time> Open</li><li><time>15:00</time> Real Mixed</li><li><time>16:00</time> Awards ceremony</li></ul></div><div class="ag__meta"></div></li></ul>
+  </div>
+  <p class="ed-sec__more"><a class="link" href="2027.html#programme">All the information on Paganello 2027 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</section>
+<!-- /PROGRAMMA -->
 
 <!-- 2 · Introduction -->
 <section class="intro" aria-label="About Paganello">
@@ -141,7 +162,7 @@
       <span class="card__text">Rules, format by division, pick-up, junior and freestyle</span>
       <span class="card__go" aria-hidden="true"><img src="img/figma/i-freccia.svg" alt="" width="20" height="20"></span>
     </a></li>
-    <li><a class="card" href="#">
+    <li><a class="card" href="about.html">
       <img class="card__ill" src="img/figma/naive-rana.svg" alt="" width="64" height="55">
       <span class="card__word">About</span>
       <span class="card__text">What we do and, above all, why we do it</span>
@@ -171,7 +192,7 @@
         <p>The project for a 166-team tournament without single-use plastic.</p>
       </div>
     </div>
-    <a class="link" href="#">Discover the project
+    <a class="link" href="about.html#green">Discover the project
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </article>
 </section>
@@ -180,7 +201,7 @@
 <section class="partners" aria-labelledby="partner-title">
   <div class="partners__head">
     <h2 id="partner-title">Supported by</h2>
-    <a class="link" href="#">Become a partner</a>
+    <a class="link" href="about.html#partners">Become a partner</a>
   </div>
   <div class="ribbon" data-ribbon>
     <div class="ribbon__track">
@@ -208,11 +229,11 @@
     <div class="foot__cols">
       <div class="foot__col">
         <h2>The tournament</h2>
-        <ul><li><a href="2027.html">2027</a></li><li><a href="rules.html">Rules &amp; format</a></li><li><a href="#">Teams</a></li><li><a href="#">Schedule</a></li><li><a href="#">About</a></li></ul>
+        <ul><li><a href="2027.html">2027</a></li><li><a href="rules.html">Rules &amp; format</a></li><li><a href="teams.html">Teams</a></li><li><a href="https://schedule.paganello.com/" target="_blank" rel="noopener">Schedule</a></li><li><a href="about.html">About</a></li></ul>
       </div>
       <div class="foot__col">
         <h2>Info</h2>
-        <ul><li><a href="#">FAQ</a></li><li><a href="#">Getting here</a></li><li><a href="#">Food and accommodation</a></li><li><a href="#">Contact</a></li></ul>
+        <ul><li><a href="faq.html">FAQ</a></li><li><a href="#">Getting here</a></li><li><a href="#">Food and accommodation</a></li><li><a href="about.html#contact">Contact</a></li><li><a href="#">Press</a></li></ul>
       </div>
       <div class="foot__col foot__col--wide">
         <h2>Write to us</h2>
@@ -244,11 +265,11 @@
 
 <div class="dock" data-dock>
   <p data-phase="open"><strong>Closes 6 Dec</strong> · no deposit</p>
-  <a class="btn btn--sm" href="https://forms.gle/" data-phase="open" data-cta>Register your team</a>
   <p data-phase="closed"><strong>26–29 March</strong> · Rimini Beach</p>
-  <a class="btn btn--sm" href="#" data-phase="closed">Schedule</a>
+  <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>Register your team</a>
 </div>
 
-<script src="js/main.js?v=20261218c" defer></script>
+<script src="js/main.js?v=20261219c" defer></script>
+<script src="js/edition.js?v=20261219c" defer></script>
 </body>
 </html>
