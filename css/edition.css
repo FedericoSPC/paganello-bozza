@@ -8,6 +8,8 @@
 .ed-head::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("../img/figma/texture-hero.webp") top left / 1440px auto; mix-blend-mode: overlay; opacity: .2; pointer-events: none; }
 .ed-head__in { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--s7); align-items: end; }
 .ed-head__when { position: static; translate: none; justify-content: flex-start; flex-wrap: wrap; white-space: normal; margin-bottom: var(--s6); }
+/* Riga sopra il titolo delle testate (2027, Rules, Teams, About, FAQ) */
+.rf-kicker { margin-bottom: var(--s5); color: var(--blue-ink); font-size: var(--fs-lg); }
 .ed-head h1 { font-size: var(--fs-7xl); line-height: .95; letter-spacing: -.045em; }
 .ed-head__where { margin-top: var(--s5); font-size: var(--fs-xl); line-height: 1.3; }
 .ed-head__theme { margin-top: var(--s2); color: var(--ink-2); }
@@ -202,6 +204,7 @@
   .ed-pay, .ed-pair, .ed-travel { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
+  .rf-kicker { font-size: var(--fs-sm); margin-bottom: var(--s4); }
   :root { --ed-top: 5.5rem; }
   .ed-head { padding: 6.5rem var(--gutter) var(--s7); }
   .ed-head__when { font-size: var(--fs-sm); margin-bottom: var(--s5); }

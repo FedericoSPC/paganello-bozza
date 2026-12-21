@@ -6,7 +6,7 @@
 
 from pathlib import Path
 
-V = "20261219w"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
+V = "20261222c"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
 SCHED = "https://schedule.paganello.com/"
 NEWTAB = ' target="_blank" rel="noopener"'   # i link esterni (Schedule) si aprono in una nuova scheda
 def ext(h): return NEWTAB if h.startswith("http") else ""
@@ -396,7 +396,7 @@ def page(k, kind):
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    {menulinks}
+    {menulinks}<a class="btn menu__cta" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
   </div>
 </header>
 

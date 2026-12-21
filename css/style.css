@@ -100,6 +100,7 @@ figure, dl, dd { margin: 0; }
 .btn:active { transform: scale(.98); }
 .btn.is-off, .btn.is-off:hover { background: var(--line); color: var(--ink-2); cursor: not-allowed; }   /* bottone giallo disabilitato (fase "iscrizioni chiuse") */
 .btn.is-off:active { transform: none; }
+.btn.is-count { font-variant-numeric: tabular-nums; }   /* countdown 52:12:40:22: le cifre non fanno ballare la larghezza */
 .btn--sm { min-height: 3rem; padding: 0 var(--s5); font-size: var(--fs-sm); }
 
 .link { display: inline-flex; align-items: center; gap: var(--s2); font-weight: 600; text-decoration: underline; white-space: nowrap; }
@@ -131,6 +132,10 @@ figure, dl, dd { margin: 0; }
 .menu[hidden] { display: none; }
 .menu a { font: 700 var(--fs-2xl)/1.2 var(--display); letter-spacing: -.03em; text-decoration: none; padding: var(--s2) var(--s3); border-radius: 16px; }
 .menu a:hover { background: var(--mist); }
+/* Bottone giallo della fase in fondo al menu (telefono): stesso testo e link della CTA della nav */
+.menu .menu__cta { justify-self: stretch; justify-content: center; text-align: center; margin-top: var(--s3); font: 700 var(--fs-base)/1 var(--body); letter-spacing: 0; border-radius: 999px; padding: calc((3.5rem - 1cap) / 2) var(--s5); }   /* stessa altezza del bottone grande (56px) */
+.menu .menu__cta:hover { background: var(--orange); }
+.menu .menu__cta.is-off:hover { background: var(--line); }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; isolation: isolate; background: var(--mist); padding: 9rem 0 3.5rem; }
@@ -148,7 +153,7 @@ figure, dl, dd { margin: 0; }
   font: 400 var(--fs-lg)/31px var(--body); color: var(--blue-ink); font-variant-numeric: tabular-nums;
 }
 .hero__when > * { text-box: trim-both cap alphabetic; }
-.hero__date { padding: var(--s2) var(--s4); border: 1px solid var(--blue-ink); border-radius: 999px; background: var(--white); font-weight: 700; }
+.hero__date { padding: var(--s2) var(--s4); border: 1px solid var(--blue-ink); border-radius: 999px; background: transparent; font-weight: 700; }
 .hero__cta { display: none; margin: 0; }   /* solo mobile: il bottone principale scende dalla nav alla hero */
 html[data-registrations="open"] [data-phase="closed"], html[data-registrations="closed"] [data-phase="open"] { display: none; }
 
@@ -353,10 +358,10 @@ html[data-registrations="open"] [data-phase="closed"], html[data-registrations="
   .nav__tools .btn { display: none; }
   .nav { padding: var(--s4) var(--s3); }
   /* Hero da telefono (Figma 153:19): riga date in cima, logo al centro, bottone giallo in fondo;
-     il blocco riempie il primo schermo e il video arriva scorrendo */
-  .hero { padding: 6.5rem 0 var(--s6); }
+     la parte alta del video si vede già nel primo schermo (--peek), per invitare a scorrere (22/12) */
+  .hero { --peek: 9rem; padding: 6.5rem 0 var(--s6); }
   .hero__copy { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: var(--s5);
-    min-height: max(26rem, 100svh - 6.5rem); padding-bottom: var(--s6); }
+    min-height: max(22rem, 100svh - 6.5rem - var(--peek)); padding-bottom: var(--s6); }
   .hero__logo { gap: 4.2%; }
   .hero__cta { display: block; }
   .hero__when { position: static; translate: none; flex-wrap: wrap; justify-content: center; white-space: normal; font-size: var(--fs-sm); gap: var(--s2); }

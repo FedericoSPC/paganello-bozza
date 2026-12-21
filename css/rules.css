@@ -3,7 +3,6 @@
 
 /* ---------- 1 · Testata ---------- */
 .rf-head .ed-head__in { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
-.rf-kicker { margin-bottom: var(--s5); color: var(--blue-ink); font-size: var(--fs-lg); }
 .rf-lead { max-width: 56ch; margin-top: var(--s5); font-size: var(--fs-xl); line-height: 1.35; }
 .rf-head__link { margin-top: var(--s5); }
 .rf-head__ill { width: 160px; margin: 0 var(--s6) var(--s2) 0; }
@@ -71,7 +70,6 @@
 @media (max-width: 680px) {
   .rf-head .ed-head__in { grid-template-columns: 1fr; }
   .rf-head__ill { display: none; }
-  .rf-kicker { font-size: var(--fs-sm); margin-bottom: var(--s4); }
   .rf-lead { font-size: var(--fs-lg); }
   .rf-stat { min-height: 0; padding: var(--s4); }
   .rf-stat strong { font-size: var(--fs-5xl); }

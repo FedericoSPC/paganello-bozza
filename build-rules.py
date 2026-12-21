@@ -4,7 +4,7 @@
 
 from pathlib import Path
 
-V = "20261219w"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
+V = "20261222c"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
 SCHED = "https://schedule.paganello.com/"
 NEWTAB = ' target="_blank" rel="noopener"'   # i link esterni (Schedule) si aprono in una nuova scheda
 def ext(h): return NEWTAB if h.startswith("http") else ""
@@ -19,8 +19,8 @@ T = {
     desc="Paganello plays WFDF 5-on-5 beach ultimate: games to 13, 50-minute cap, one 75-second time-out. Format of each division, pools and brackets, mixed ratio rule.",
     skip="Skip to content", mainnav="Main", menu="Menu",
     nav=["2027", "Rules &amp; format", "Teams", "Schedule", "About"], cta="Register your team", sched="Schedule",
-    kicker="XXXVI Edition · 26–29 March 2027 · Rimini Beach", h1="Rules &amp; format",
-    lead="Paganello plays the WFDF rules of <span class='nowrap'>5-on-5</span> beach ultimate (2025–2028). Every team gets a rules booklet at the tournament; this page sums up what changes here and how each division plays.",
+    kicker="How we play", h1="Rules &amp; format",
+    lead="Paganello plays the WFDF rules of <span class='nowrap'>5-on-5</span> beach ultimate (2025–2028). This page sums up what changes here and how each division plays.",
     wfdf="WFDF beach rules", sections="On this page",
     chips=[("brief","Rules in brief"),("pools","Pools and brackets"),("format","Format by division"),("pickup","Pick-up"),("junior","Junior"),("freestyle","Freestyle"),("details","Rules in detail")],
     brief_h="Rules in brief", brief_p="The numbers that decide every game.",
@@ -93,8 +93,8 @@ T = {
     desc="Al Paganello si gioca beach ultimate WFDF 5 contro 5: partite a 13, limite di 50 minuti, un time-out da 75 secondi. Formato di ogni divisione, gironi e tabelloni, ratio rule del mixed.",
     skip="Vai al contenuto", mainnav="Principale", menu="Menu",
     nav=["2027", "Regole e formato", "Squadre", "Schedule", "Chi siamo"], cta="Iscrivi la squadra", sched="Schedule",
-    kicker="XXXVI edizione · 26–29 marzo 2027 · Rimini Beach", h1="Regole e formato",
-    lead="Al Paganello si gioca con le regole WFDF del beach ultimate <span class='nowrap'>5 contro 5</span> (2025–2028). Ogni squadra riceve il regolamento al torneo; qui trovi cosa cambia da noi e come gioca ogni divisione.",
+    kicker="Come si gioca", h1="Regole e formato",
+    lead="Al Paganello si gioca con le regole WFDF del beach ultimate <span class='nowrap'>5 contro 5</span> (2025–2028). Qui trovi cosa cambia da noi e come gioca ogni divisione.",
     wfdf="Regole beach WFDF", sections="In questa pagina",
     chips=[("brief","Regole in breve"),("pools","Gironi e tabelloni"),("format","Formato per divisione"),("pickup","Pick-up"),("junior","Junior"),("freestyle","Freestyle"),("details","Regole nel dettaglio")],
     brief_h="Regole in breve", brief_p="I numeri che decidono ogni partita.",
@@ -226,7 +226,7 @@ def page(k):
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    {menulinks}
+    {menulinks}<a class="btn menu__cta" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
   </div>
 </header>
 

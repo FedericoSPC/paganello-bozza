@@ -1,7 +1,8 @@
 # Genera teams.html (EN) e it/teams.html (IT): "Teams" / "Squadre".
-# Uso: python3 build-teams.py   (dalla cartella site, o da prototipo/sito per il prototipo)
+# Uso: python3 build-teams.py   (dalla cartella prototipo/sito, la copia di lavoro del prototipo)
 # Layout dal Figma "wireframe-Paga", pagina Teams (nodo 676:431), dicembre 2026.
-# Dati: data/teams-archive.json (anni passati: piazzamento, nazione, premio Spirit, finali in video)
+# Dati: data/teams-archive.json (anni passati: piazzamento, nazione, premio Spirit, finali in video;
+#       classifiche 2017–2026 importate dal file dell'organizzazione con import-classifiche.py)
 #       data/teams-2027-esempio.json (DATI DI ESEMPIO: lista 2027 in ordine di seeding, da sostituire).
 # Anno in corso: lo stato segue le 7 fasi di js/phase.js. La lista compare solo quando è ufficiale
 # (fase "Squadre confermate" a lista pubblicata e dopo), sempre intera e in ordine di seeding.
@@ -11,7 +12,7 @@
 import json, random
 from pathlib import Path
 
-V = "20261219w"
+V = "20261222c"
 SCHED = "https://schedule.paganello.com/"
 FORM = "https://forms.gle/"
 YT = "https://www.youtube.com/@ULTIdotTV"
@@ -22,7 +23,9 @@ FOOTH = ["faq.html", "#", "#", "about.html#contact", "#"]
 ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 SEARCH = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 PLAY = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>'
-DIVS = ["Real Mixed", "Loose Mixed", "Open", "Women", "U20", "U15"]
+DIVS = ["Real Mixed", "Loose Mixed", "Open", "Women", "U20", "U15"]   # divisioni dell'edizione in corso
+# Ordine delle divisioni nell'archivio: negli anni sono cambiate (Mixed unica fino al 2023, U17 e Junior)
+ORDER = ["Real Mixed", "Loose Mixed", "Mixed", "Open", "Women", "U20", "U17", "Junior", "U15"]
 
 here = Path(__file__).parent
 ARCHIVE = json.loads((here / "data" / "teams-archive.json").read_text(encoding="utf-8"))["years"]
@@ -54,6 +57,9 @@ T = {
     finals_h="The finals", finals_more="See all on YouTube", final="final",
     finals_part="The other finals of this edition aren’t on video.", finals_none="No videos for this edition.",
     teams_none="The teams of this edition aren’t in the archive yet.",
+    cancelled="Paganello 2020 was cancelled because of the pandemic.",
+    special="Special autumn edition, two days only: {d}.",
+    tie="tied", sotg_check="Spirit award to be confirmed", sotg_note="Spirit award to be confirmed: {d}.",
     intl="Intl", intl_t="International team", sotg="SOTG", sotg_t="Spirit of the Game award",
     sample="Sample data for the draft: the real list will replace it.",
     sample_sotg="SOTG awards are sample data for the draft.",
@@ -75,7 +81,7 @@ T = {
     ],
     foot_t="The tournament", foot_i="Info", foot_w="Write to us", foot_links=["FAQ","Getting here","Food and accommodation","Contact","Press"],
     foot_s1="Registration, teams and organisation", foot_s2="Partner hotels", privacy="Privacy and cookies", langnav="Language",
-    credits="© Paganello · Design draft, December 2026. Forms and links not yet connected. 2026 teams from schedule.paganello.com; videos: ULTI.TV; photos: Paganello.",
+    credits="© Paganello · Design draft, December 2026. Forms and links not yet connected. Placements 2017–2026 from the organisers’ final standings; videos: ULTI.TV; photos: Paganello.",
     dock_open=("Closes 6 Dec","no deposit"), dock_closed=("26–29 March","Rimini Beach"),
   ),
   "it": dict(
@@ -91,6 +97,9 @@ T = {
     finals_h="Le finali", finals_more="Vedi tutti su YouTube", final="finale",
     finals_part="Le altre finali di questa edizione non sono in video.", finals_none="Nessun video per questa edizione.",
     teams_none="Le squadre di questa edizione non sono ancora nell’archivio.",
+    cancelled="Il Paganello 2020 è stato annullato per la pandemia.",
+    special="Edizione speciale d’autunno, di soli due giorni: {d}.",
+    tie="pari merito", sotg_check="Premio Spirit da confermare", sotg_note="Premio Spirit da confermare: {d}.",
     intl="Int.", intl_t="Squadra internazionale", sotg="SOTG", sotg_t="Premio Spirit of the Game",
     sample="Dati di esempio della bozza: verranno sostituiti dalla lista vera.",
     sample_sotg="I premi SOTG sono dati di esempio della bozza.",
@@ -110,7 +119,7 @@ T = {
     ],
     foot_t="Il torneo", foot_i="Info", foot_w="Scrivici", foot_links=["FAQ","Come arrivare","Cibo e alloggio","Contatti","Stampa"],
     foot_s1="Iscrizioni, squadre e organizzazione", foot_s2="Hotel convenzionati", privacy="Privacy e cookie", langnav="Lingua",
-    credits="© Paganello · Bozza di design, dicembre 2026. Moduli e link non ancora collegati. Squadre 2026 da schedule.paganello.com; video: ULTI.TV; foto: Paganello.",
+    credits="© Paganello · Bozza di design, dicembre 2026. Moduli e link non ancora collegati. Piazzamenti 2017–2026 dalle classifiche finali dell’organizzazione; video: ULTI.TV; foto: Paganello.",
     dock_open=("Chiude il 6 dic","senza caparra"), dock_closed=("26–29 marzo","Rimini Beach"),
   ),
 }
@@ -165,7 +174,10 @@ def page(k):
                 pod = x["pos"] <= 3
                 cls = "tm-row" + (" is-podium" if pod else "") + (" is-sotg" if x.get("sotg") else "")
                 num, lab = x["pos"], t["pos"]
-            sotg = f' <span class="tm-sotg" title="{t["sotg_t"]}">{t["sotg"]}</span>' if (not current and x.get("sotg")) else ""
+                if x.get("tie"): num, lab = f'{x["tie"]}<span class="sr"> ({t["tie"]})</span>', t["pos"]
+            chk = x.get("sotg_check")
+            sotg = (f' <span class="tm-sotg{" tm-sotg--check" if chk else ""}" title="{t["sotg_check"] if chk else t["sotg_t"]}">{t["sotg"]}{"?" if chk else ""}</span>'
+                    if (not current and x.get("sotg")) else "")
             items.append(f'<li class="{cls}" data-row><span class="tm-row__pos"><span class="sr">{lab} </span>{num}</span><span class="tm-row__team">{esc(x["team"])}{sotg}</span>{nation(x["nation"])}</li>')
         title = t["seeding"] if current else t["placement"]
         hidden_rows = sum(1 for x in rows if not current and x["pos"] > 3 and not x.get("sotg"))
@@ -232,14 +244,23 @@ def page(k):
               <span class="tm-final__thumb"><img src="https://i.ytimg.com/vi/{f["video"]}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="tm-final__play">{PLAY}</span></span>
               <span class="tm-final__div">{f["div"]} · {t["final"]}</span>
               <span class="tm-final__match">{esc(f["team1"])} – {esc(f["team2"])}{(" · " + f["score"]) if f.get("score") else ""}</span>
-            </a></li>''' for f in sorted(y["finals"], key=lambda f: DIVS.index(f["div"])))
-        part = f'\n          <p class="tm-note">{t["finals_part"]}</p>' if len(y["finals"]) < len(DIVS) else ""
+            </a></li>''' for f in sorted(y["finals"], key=lambda f: ORDER.index(f["div"])))
+        ndiv = len({x["div"] for x in y["teams"]}) or len(DIVS)
+        part = f'\n          <p class="tm-note">{t["finals_part"]}</p>' if len(y["finals"]) < ndiv else ""
         return f'{head}\n          <ul class="tm-finals">\n{cards}\n          </ul>{part}'
     def past(y):
+        if y.get("cancelled"):
+            return f'''    <div class="tm-year" role="tabpanel" tabindex="0" id="y{y["year"]}" aria-labelledby="yt-{y["year"]}" hidden>
+      <p class="tm-empty">{t["cancelled"]}</p>
+    </div>'''
         if y["teams"]:
-            divs = [d for d in DIVS if any(x["div"] == d for x in y["teams"])]
+            divs = [d for d in ORDER if any(x["div"] == d for x in y["teams"])]
             blocks = "\n".join(block(y, d, sorted([x for x in y["teams"] if x["div"] == d], key=lambda x: x["pos"]), False) for d in divs)
-            sample = f'\n            <p class="tm-sample">{t["sample_sotg"]}</p>' if y.get("_esempio") else ""
+            notes = []
+            if y.get("special") and y.get("dates"): notes.append(t["special"].format(d=y["dates"][k]))
+            chk = [x["div"] for x in y["teams"] if x.get("sotg_check")]
+            if chk: notes.append(t["sotg_note"].format(d=", ".join(f'{x} {y["year"]}' for x in chk)))
+            sample = "".join(f'\n            <p class="tm-sample">{n}</p>' for n in notes)
             main = f'''{tools(y, divs)}
         <div class="tm-cols">
           <div class="tm-main">{sample}
@@ -304,7 +325,7 @@ def page(k):
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    {menulinks}
+    {menulinks}<a class="btn menu__cta" href="{FORM}" data-main-cta>{t["cta"]}</a>
   </div>
 </header>
 

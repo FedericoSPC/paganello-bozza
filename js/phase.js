@@ -56,12 +56,22 @@
   // Bottone giallo principale (nav, dock, hero della home): dà sempre priorità alle squadre.
   // Durante il torneo è l'unico accesso allo Schedule dal menu. [testo EN, testo IT, link] · link null = disabilitato
   const FORM = 'https://forms.gle/', SCHEDULE = 'https://schedule.paganello.com/';
+  // Countdown al primo giorno di torneo (in futuro anche a una data inserita a mano), nel formato
+  // giorni:ore:minuti:secondi (es. 52:12:40:22), che scorre ogni secondo. In anteprima parte dal "oggi" simulato.
+  const CD = '{countdown}';
+  const skew = today - Date.now();
+  const countdown = () => {
+    let t = Math.max(0, Math.floor((day(E.start) - (Date.now() + skew)) / 1000));
+    const d = Math.floor(t / 86400); t %= 86400;
+    const p = (n) => String(n).padStart(2, '0');
+    return { text: `${d}:${p(Math.floor(t / 3600))}:${p(Math.floor(t % 3600 / 60))}:${p(t % 60)}`, days: d };
+  };
   const CTA = {
-    save:   [`Paganello 2027 · in ${days} days`, `Paganello 2027 · tra ${days} giorni`, '2027.html'],
+    save:   [CD, CD, '2027.html'],
     pre:    ['Register your team', 'Iscrivi la squadra', FORM],
     closed: ['Selection in progress', 'Selezione in corso', null],
-    conf:   listOut ? ['See the teams', 'Vedi le squadre', 'teams.html'] : [`Starts in ${days} days`, `Mancano ${days} giorni`, '2027.html'],
-    near:   scheduleOn ? ['Live schedule', 'Schedule live', SCHEDULE] : [`Starts in ${days} days`, `Mancano ${days} giorni`, '2027.html'],
+    conf:   listOut ? ['See the teams', 'Vedi le squadre', 'teams.html'] : [CD, CD, '2027.html'],
+    near:   scheduleOn ? ['Live schedule', 'Schedule live', SCHEDULE] : [CD, CD, '2027.html'],
     live:   ['Live schedule', 'Schedule live', SCHEDULE],
     post:   ['Results & finals', 'Risultati e finali', SCHEDULE],
   };
@@ -75,8 +85,10 @@
         || (el.dataset.rank && el.dataset.rank !== root.dataset.rank);
     });
     const [en, it, href] = CTA[phase];
+    const isCount = en === CD;
     document.querySelectorAll('[data-main-cta]').forEach((a) => {
-      a.textContent = root.lang === 'it' ? it : en;
+      a.classList.toggle('is-count', isCount);
+      if (isCount) tick(a); else { a.textContent = root.lang === 'it' ? it : en; a.removeAttribute('aria-label'); }
       if (!href) {
         a.removeAttribute('href'); a.setAttribute('role', 'link'); a.setAttribute('aria-disabled', 'true');
         a.classList.add('is-off'); return;
@@ -86,6 +98,13 @@
       else { a.removeAttribute('target'); a.removeAttribute('rel'); }
     });
   };
+  // Il numero cambia ogni secondo; chi usa lo screen reader sente una frase stabile, in giorni
+  const tick = (a) => {
+    const c = countdown();
+    a.textContent = c.text;
+    a.setAttribute('aria-label', root.lang === 'it' ? `Paganello 2027 tra ${c.days} giorni` : `Paganello 2027 in ${c.days} days`);
+  };
+  setInterval(() => document.querySelectorAll('[data-main-cta].is-count').forEach(tick), 1000);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply); else apply();
 
   // I link interni portano con sé la fase simulata, così si può navigare l'anteprima

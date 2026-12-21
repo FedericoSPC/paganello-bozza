@@ -10,7 +10,7 @@ T = {
     desc="Paganello 2027, XXXVI edition: 26–29 March 2027 on Rimini Beach. Divisions and team slots, fees, registration deadlines, payment, food and lodging, how to get here and the programme.",
     skip="Skip to content", mainnav="Main", menu="Menu",
     nav=["2027", "Rules &amp; format", "Teams", "Schedule", "About"], cta="Register your team", sched="Schedule",
-    edition="XXXVI Edition", easter="Easter 2027", dates="26–29 March 2027", place="Rimini Beach",
+    kicker="See you on the Beach!", edition="XXXVI Edition", easter="Easter 2027", dates="26–29 March 2027", place="Rimini Beach",
     h1="Paganello 2027", where="Paga Village · Lungomare Murri, Parco del Mare, Rimini",
     theme="Theme of the edition: it’s a secret, for now",
     status_label="Where we are", sections_label="On this page",
@@ -75,7 +75,7 @@ T = {
     desc="Paganello 2027, XXXVI edizione: 26–29 marzo 2027 sulla spiaggia di Rimini. Divisioni e posti, quote, scadenze, pagamento, alloggio e cibo, come arrivare e programma.",
     skip="Vai al contenuto", mainnav="Principale", menu="Menu",
     nav=["2027", "Regole e formato", "Squadre", "Schedule", "Chi siamo"], cta="Iscrivi la squadra", sched="Schedule",
-    edition="XXXVI edizione", easter="Pasqua 2027", dates="26–29 marzo 2027", place="Rimini Beach",
+    kicker="Ci vediamo in spiaggia!", edition="XXXVI edizione", easter="Pasqua 2027", dates="26–29 marzo 2027", place="Rimini Beach",
     h1="Paganello 2027", where="Paga Village · Lungomare Murri, Parco del Mare, Rimini",
     theme="Tema dell’edizione: per ora è un segreto",
     status_label="A che punto siamo", sections_label="In questa pagina",
@@ -197,9 +197,9 @@ def page(k):
 <link rel="preload" href="{r}fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="{r}css/style.css?v=20261219w">
-<link rel="stylesheet" href="{r}css/edition.css?v=20261219w">
-<script src="{r}js/phase.js?v=20261219w"></script>
+<link rel="stylesheet" href="{r}css/style.css?v=20261222c">
+<link rel="stylesheet" href="{r}css/edition.css?v=20261222c">
+<script src="{r}js/phase.js?v=20261222c"></script>
 </head>
 <body>
 <!-- Generato da build-2027.py: modifica i testi lì, non qui -->
@@ -223,7 +223,7 @@ def page(k):
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    {menulinks}
+    {menulinks}<a class="btn menu__cta" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
   </div>
 </header>
 
@@ -233,7 +233,7 @@ def page(k):
 <section class="ed-head" aria-labelledby="ed-title" data-hero>
   <div class="ed-head__in">
     <div class="ed-head__copy">
-      <p class="hero__when ed-head__when"><span>{t["edition"]}</span> <time class="hero__date" datetime="2027-03-26">{t["dates"]}</time> <span>{t["easter"]}</span></p>
+      <p class="rf-kicker">{t["kicker"]}</p>
       <h1 id="ed-title">{t["h1"]}</h1>
       <p class="ed-head__where">{t["where"]}</p>
       <p class="ed-head__theme">{t["theme"]}</p>
@@ -460,8 +460,8 @@ def page(k):
   <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
 </div>
 
-<script src="{r}js/main.js?v=20261219w" defer></script>
-<script src="{r}js/edition.js?v=20261219w" defer></script>
+<script src="{r}js/main.js?v=20261222c" defer></script>
+<script src="{r}js/edition.js?v=20261222c" defer></script>
 </body>
 </html>
 '''
