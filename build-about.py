@@ -6,7 +6,7 @@
 
 from pathlib import Path
 
-V = "20261222d"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
+V = "20261222e"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
 SCHED = "https://schedule.paganello.com/"
 NEWTAB = ' target="_blank" rel="noopener"'   # i link esterni (Schedule) si aprono in una nuova scheda
 def ext(h): return NEWTAB if h.startswith("http") else ""

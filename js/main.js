@@ -65,7 +65,8 @@ lightbox?.addEventListener('close', () => {
   lbOpen.focus();
 });
 
-// Divisioni: la riga in hover si evidenzia e la foto cambia
+// Divisioni: le righe non sono link. Col mouse la riga in hover si evidenzia e la foto cambia;
+// sul telefono (niente hover) foto e riga cambiano da sole, come uno slideshow.
 const divs = document.querySelector('[data-divisions]');
 if (divs) {
   const rows = [...divs.querySelectorAll('[data-dv]')];
@@ -74,15 +75,24 @@ if (divs) {
     rows.forEach((r) => r.classList.toggle('is-on', r.dataset.dv === i));
     photos.forEach((p) => p.classList.toggle('is-on', p.dataset.dvPhoto === (i ?? '0')));
   };
-  rows.forEach((r) => {
-    r.addEventListener('pointerenter', () => show(r.dataset.dv));
-    r.addEventListener('focus', () => show(r.dataset.dv));
-  });
   const list = divs.querySelector('.dvlist');
-  list.addEventListener('pointerleave', () => show(null));
-  list.addEventListener('focusout', (e) => { if (!list.contains(e.relatedTarget)) show(null); });
+  const hover = matchMedia('(hover: hover) and (pointer: fine)');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let timer = null, cur = 0, seen = false;
+  const stop = () => { clearInterval(timer); timer = null; };
+  const play = () => {
+    if (timer || hover.matches || calm.matches || !seen) return;
+    photos.forEach((p) => { p.loading = 'eager'; });
+    show(String(cur));
+    timer = setInterval(() => { cur = (cur + 1) % rows.length; show(String(cur)); }, 3000);
+  };
+  rows.forEach((r) => r.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') show(r.dataset.dv); }));
+  list.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') show(null); });
   // Precarica le foto dopo il primo hover, così il cambio è immediato
   list.addEventListener('pointerenter', () => photos.forEach((p) => { p.loading = 'eager'; }), { once: true });
+  // Lo slideshow gira solo quando la sezione è sullo schermo
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; seen ? play() : stop(); }, { threshold: .25 }).observe(divs);
+  hover.addEventListener('change', () => { if (hover.matches) { stop(); show(null); } else play(); });
 }
 
 // Partner: il nastro scorre da solo; si ferma in hover, al focus e al tocco.
