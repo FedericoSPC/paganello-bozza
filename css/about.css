@@ -12,6 +12,14 @@
 .ab-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); }
 .ab-stats .rf-stat { min-height: 9rem; }
 
+/* Cosa succede in spiaggia: le due discipline e il resto del Paganello */
+.ab-what { margin-top: var(--s8); }
+.ab-what h3 { margin-bottom: var(--s5); font-size: var(--fs-2xl); }
+.ab-what__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s6); }
+.ab-what__list li { padding-top: var(--s4); border-top: 1px solid var(--line); }
+.ab-what__list h4 { margin-bottom: var(--s2); font: 700 var(--fs-xl)/1.2 var(--display); letter-spacing: -.01em; }
+.ab-what__list p { color: var(--ink-2); text-wrap: pretty; }
+
 /* ---------- 3 · Crew: un blocco per squadra di lavoro, card con foto (per ora iniziali), nome e ruolo ---------- */
 .ab-crew__note { display: inline-block; margin-bottom: var(--s6); padding: var(--s2) var(--s4); border-radius: 999px; background: var(--butter); font-size: var(--fs-sm); line-height: 1.55; }
 .ab-team + .ab-team { margin-top: var(--s7); }
@@ -35,6 +43,16 @@
 .ab-green__list li { padding-top: var(--s4); border-top: 1px solid var(--green-line); }
 .ab-green__list h4 { margin-bottom: var(--s2); font: 700 var(--fs-lg)/1.2 var(--display); letter-spacing: -.01em; }
 .ab-green__list p { color: var(--ink-2); font-size: var(--fs-sm); line-height: 1.5; max-width: none; text-wrap: pretty; }
+/* Quale bidone: i tre colori della raccolta in spiaggia */
+.ab-bins { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4) var(--s6); padding-top: var(--s5); border-top: 1px solid var(--green-line); }
+.ab-bins h4 { font: 700 var(--fs-lg)/1.2 var(--display); letter-spacing: -.01em; }
+.ab-bins ul { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s6); }
+.ab-bins li { display: flex; align-items: baseline; gap: var(--s2); font-size: var(--fs-sm); }
+.ab-bins li span:last-child { color: var(--ink-2); }
+.ab-bin { flex: none; align-self: center; width: 16px; height: 16px; border-radius: 50%; }
+.ab-bin--yellow { background: #F2C230; }
+.ab-bin--green { background: #3E9B5B; }
+.ab-bin--brown { background: #8A5A3C; }
 
 /* ---------- Pagina FAQ: filtri, ricerca, fisarmonica ---------- */
 .ab-faqpage { padding-top: var(--s8); }
@@ -88,6 +106,8 @@
   .ab-story { grid-template-columns: 1fr; gap: var(--s6); }
   .ab-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .ab-green__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ab-what__list { grid-template-columns: 1fr; gap: var(--s5); }
+  .ab-what__list p { max-width: 64ch; }
   .ab-contacts { grid-template-columns: 1fr; }
   .ab-logos { grid-template-columns: repeat(3, minmax(0, 1fr)); }   /* 3 × 3 */
 }
@@ -105,6 +125,8 @@
   .ab-faqpage { padding-top: var(--s7); }
   .ab-green { gap: var(--s6); }
   .ab-green__list { grid-template-columns: 1fr; gap: var(--s4); }
+  .ab-what { margin-top: var(--s7); }
+  .ab-bins, .ab-bins ul { display: grid; gap: var(--s3); }
   .ab-faq__filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
   .ab-faq__filters::-webkit-scrollbar { display: none; }
   .ab-faq__filters button { flex: none; }

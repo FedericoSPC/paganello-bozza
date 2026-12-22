@@ -6,7 +6,7 @@
 
 from pathlib import Path
 
-V = "20261222c"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
+V = "20261222d"   # versione di CSS e JS: cambiala quando cambiano, così il browser li ricarica
 SCHED = "https://schedule.paganello.com/"
 NEWTAB = ' target="_blank" rel="noopener"'   # i link esterni (Schedule) si aprono in una nuova scheda
 def ext(h): return NEWTAB if h.startswith("http") else ""
@@ -59,19 +59,25 @@ T = {
     sections="On this page",
     chips=[("story","History"),("crew","Crew"),("green","Green"),("contact","Contact"),("partners","Partners")],
     story_h="Since 1991 on the beach in Rimini", story_p="From a weekend among friends to the best-known beach ultimate tournament.",
-    story=["Paganello started as a weekend among friends on the beach in Rimini. Today it is the most famous tournament in beach ultimate: every Easter teams arrive from all over Europe, the USA and Canada.",
-           "Two disciplines share the sand. Beach ultimate is five against five with no referees: players call their own fouls. Freestyle is acrobatics with the disc, alone or in pairs, judged to music like gymnastics.",
-           "Around the fields there is the rest of Paganello: the welcome party, concerts, games for children and half a kilometre of beach. Entry is free."],
+    story=["Paganello, Paga to its fans, started as a weekend among friends on the beach in Rimini. It grew into the most prestigious tournament in beach ultimate: every Easter teams arrive from all over Europe, the USA, Canada and beyond.",
+           "Paga is a tradition, a bit like Wimbledon for tennis players: if you love this sport, you have to play in Rimini at least once. Games against the best players in the world, half a kilometre of free beach given over to the disc, and parties until morning.",
+           "Entry is free, for players and for anyone who comes to watch."],
+    what_h="What happens on the beach",
+    what=[("Beach ultimate","Five against five on a 75 × 25 metre field with two end zones. As in rugby, you score by catching the disc in the end zone, but you can’t run with it: you have ten seconds to throw, and there is almost no contact. There are no referees either: players call their own fouls, with respect for the rules and for the other team."),
+          ("Freestyle","Acrobatics with the disc, alone, in pairs or in threes. As in gymnastics or figure skating, every routine is performed to music in front of a panel of judges and the crowd. A show, guaranteed."),
+          ("Beyond the fields","The welcome party opens the weekend on Friday night, right on the beach. Then concerts, parties until morning and activities for children: anyone can try throwing a disc.")],
     stats=[("36","edition in 2027"),("6","divisions"),("166","teams"),("20+","nations")],
-    honour="Roll of honour: placements of every edition are in Teams",
+    honour="Roll of honour: the winners of every edition since 1991 are in Teams",
     crew_h="Crew", crew_p="The people who build Paganello every year.",
     crew_note="Hypothetical crew: names, roles and photos to be confirmed.", people="people",
-    green_h="Green Paganello", green_p="Since 2008, a project to make the tournament sustainable, for the environment and for people.",
+    green_h="Green Paganello", green_p="Since 2008, the project to make the tournament fully sustainable, for the environment and for people. It improves every year.",
     green_t="A 166-team tournament without single-use plastic",
     green=[("Clean energy","All the power for Paganello comes from renewable sources, supplied through the Municipality of Rimini."),
-           ("No disposable plastic","No plastic bottles, cups, plates or cutlery. Cutlery, cups and food containers are in Mater-Bi, a compostable bioplastic, and the game discs are made from an organic polymer."),
-           ("Water","Refill your bottle at the drinking fountains of the Rimini lifeguards’ committee: less waste, less water."),
-           ("Separate waste","Yellow bins for plastic and aluminium, green for glass, brown for organic waste, Mater-Bi included.")],
+           ("No disposable plastic","No plastic bottles, cups, plates or cutlery. Cutlery, cups and food containers are in Mater-Bi, a bioplastic made to biodegrade, and the game discs are made from an organic polymer."),
+           ("Water without bottles","Refill your bottle at the drinking fountains of the Rimini lifeguards’ committee: no packaging to throw away, less water wasted."),
+           ("Separate waste","Green Paganello works only if everyone does their part: on the beach, every bin has its colour.")],
+    bins_h="Which bin?",
+    bins=[("yellow","Yellow","plastic and aluminium: bottles, cans, tins"),("green","Green","glass only"),("brown","Brown","organic waste, food and Mater-Bi included")],
     faq_h="FAQ", faq_p="Dates and times refer to the 2027 edition.", faq_title="FAQ · Paganello", faq_desc="Frequently asked questions about Paganello: the event, the games, registration and payments.", faq_lead="Questions about the event, the games, registration and payments.",
     faq_all="All", search_l="Search a question", search_ph="Search a question…", faq_none="No question matches. Write to us: <a href='mailto:info@paganello.com'>info@paganello.com</a>",
     cats=[("general","General"),("event","Event"),("play","Play"),("reg","Registration and payments")],
@@ -120,19 +126,25 @@ T = {
     sections="In questa pagina",
     chips=[("story","Storia"),("crew","Crew"),("green","Green"),("contact","Contatti"),("partners","Partner")],
     story_h="Dal 1991 sulla spiaggia di Rimini", story_p="Da un weekend tra amici al torneo di beach ultimate più conosciuto.",
-    story=["Il Paganello è nato come un weekend tra amici sulla spiaggia di Rimini. Oggi è il torneo più famoso del beach ultimate: ogni Pasqua arrivano squadre da tutta Europa, dagli Stati Uniti e dal Canada.",
-           "Sulla sabbia convivono due discipline. Il beach ultimate si gioca cinque contro cinque senza arbitri: i falli li chiamano i giocatori. Il freestyle è acrobazia con il disco, da soli o in coppia, giudicata a ritmo di musica come la ginnastica.",
-           "Intorno ai campi c’è il resto del Paganello: il welcome party, i concerti, i giochi per i bambini e mezzo chilometro di spiaggia. L’ingresso è gratuito."],
+    story=["Il Paganello, per gli appassionati il Paga, è nato come un weekend tra amici sulla spiaggia di Rimini. È diventato il torneo più prestigioso del beach ultimate: ogni Pasqua arrivano squadre da tutta Europa, dagli Stati Uniti, dal Canada e da più lontano.",
+           "Il Paga è una tradizione, un po’ come Wimbledon per chi gioca a tennis: se ami questo sport, a Rimini devi venirci almeno una volta. Partite contro i giocatori più forti del mondo, mezzo chilometro di spiaggia libera dedicato al disco e feste fino al mattino.",
+           "L’ingresso è gratuito, per chi gioca e per chi viene a guardare."],
+    what_h="Cosa succede in spiaggia",
+    what=[("Beach ultimate","Cinque contro cinque su un campo di 75 × 25 metri con due end zone. Come nel rugby si segna prendendo il disco nella end zone, ma non si può correre con il disco in mano: hai dieci secondi per lanciarlo e il contatto fisico è quasi assente. E non ci sono arbitri: i falli li chiamano i giocatori, nel rispetto delle regole e degli avversari."),
+          ("Freestyle","Acrobazie con il disco, da soli, in coppia o in tre. Come nella ginnastica o nel pattinaggio artistico, ogni esercizio si esegue a ritmo di musica davanti a una giuria e al pubblico. Spettacolo garantito."),
+          ("Oltre i campi","Il welcome party apre il weekend il venerdì sera, direttamente in spiaggia. Poi concerti, feste fino al mattino e attività per i bambini: chiunque può provare a lanciare un disco.")],
     stats=[("36","edizione nel 2027"),("6","divisioni"),("166","squadre"),("20+","nazioni")],
-    honour="Albo d’oro: i piazzamenti di ogni edizione sono in Squadre",
+    honour="Albo d’oro: i vincitori di ogni edizione dal 1991 sono in Squadre",
     crew_h="Crew", crew_p="Le persone che costruiscono il Paganello ogni anno.",
     crew_note="Crew ipotetica: nomi, ruoli e foto da confermare.", people="persone",
-    green_h="Green Paganello", green_p="Dal 2008, il progetto per rendere il torneo sostenibile, per l’ambiente e per le persone.",
+    green_h="Green Paganello", green_p="Dal 2008, il progetto per rendere il torneo del tutto sostenibile, per l’ambiente e per le persone. Migliora ogni anno.",
     green_t="Un torneo da 166 squadre senza plastica monouso",
     green=[("Energia pulita","Tutta l’energia del Paganello viene da fonti rinnovabili, fornita tramite il Comune di Rimini."),
-           ("Niente plastica usa e getta","Niente bottiglie, bicchieri, piatti o posate di plastica. Posate, bicchieri e contenitori sono in Mater-Bi, una bioplastica compostabile, e i dischi da gioco sono in polimero organico."),
-           ("Acqua","Riempi la borraccia alle fontanelle del Comitato bagnini di Rimini: meno rifiuti, meno acqua."),
-           ("Raccolta differenziata","Bidoni gialli per plastica e alluminio, verdi per il vetro, marroni per l’organico, Mater-Bi compreso.")],
+           ("Niente plastica usa e getta","Niente bottiglie, bicchieri, piatti o posate di plastica. Posate, bicchieri e contenitori sono in Mater-Bi, una bioplastica pensata per biodegradarsi, e i dischi da gioco sono in polimero organico."),
+           ("Acqua senza bottiglie","Riempi la borraccia alle fontanelle del Comitato bagnini di Rimini: niente imballaggi da buttare, meno acqua sprecata."),
+           ("Raccolta differenziata","Green Paganello funziona solo se ognuno fa la sua parte: in spiaggia ogni bidone ha il suo colore.")],
+    bins_h="Quale bidone?",
+    bins=[("yellow","Giallo","plastica e alluminio: bottiglie, lattine, barattoli"),("green","Verde","solo vetro"),("brown","Marrone","organico, cibo e Mater-Bi compresi")],
     faq_h="FAQ", faq_p="Date e orari si riferiscono all’edizione 2027.", faq_title="FAQ · Paganello", faq_desc="Domande frequenti sul Paganello: l’evento, il gioco, iscrizioni e pagamenti.", faq_lead="Domande sull’evento, sul gioco, su iscrizioni e pagamenti.",
     faq_all="Tutte", search_l="Cerca una domanda", search_ph="Cerca una domanda…", faq_none="Nessuna domanda trovata. Scrivici: <a href='mailto:info@paganello.com'>info@paganello.com</a>",
     cats=[("general","Generale"),("event","Evento"),("play","Gioco"),("reg","Iscrizioni e pagamenti")],
@@ -204,10 +216,17 @@ ABOUT = r'''<main id="contenuto">
   <div class="ab-story">
     <div class="ab-story__text">
 {story}
-      <p class="ab-story__link"><a class="link" href="#">{t["honour"]} {ARROW}</a></p>
+      <p class="ab-story__link"><a class="link" href="teams.html#yalbo">{t["honour"]} {ARROW}</a></p>
     </div>
     <ul class="ab-stats">
 {stats}
+    </ul>
+  </div>
+  <!-- Le due discipline e il resto del Paganello (testi dalla vecchia pagina "What is Paganello") -->
+  <div class="ab-what">
+    <h3>{t["what_h"]}</h3>
+    <ul class="ab-what__list">
+{what}
     </ul>
   </div>
 </section>
@@ -236,6 +255,12 @@ ABOUT = r'''<main id="contenuto">
     <ul class="ab-green__list">
 {green}
     </ul>
+    <div class="ab-bins">
+      <h4>{t["bins_h"]}</h4>
+      <ul>
+{bins}
+      </ul>
+    </div>
   </article>
 </section>
 
@@ -328,6 +353,8 @@ def page(k, kind):
     story = "\n".join(f"      <p>{p}</p>" for p in t["story"])
     stats = "\n".join(f'      <li class="rf-stat"><strong>{v}</strong><span>{l}</span></li>' for v, l in t["stats"])
     green = "\n".join(f'      <li><h4>{h}</h4><p>{p}</p></li>' for h, p in t["green"])
+    what = "\n".join(f'      <li><h4>{h}</h4><p>{p}</p></li>' for h, p in t["what"])
+    bins = "\n".join(f'        <li><span class="ab-bin ab-bin--{c}" aria-hidden="true"></span><strong>{n}</strong> <span>{d}</span></li>' for c, n, d in t["bins"])
     filters = f'<button type="button" aria-pressed="true" data-cat="all">{t["faq_all"]}</button>' + "".join(
         f'<button type="button" aria-pressed="false" data-cat="{c}">{l}</button>' for c, l in t["cats"])
     faqs = "\n".join(f'    <details class="rf-acc" data-cat="{c}"><summary>{q}</summary><p>{a}</p></details>' for c, q, a in t["faqs"])

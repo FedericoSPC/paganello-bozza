@@ -6154,5 +6154,796 @@
     }
    ]
   }
+ ],
+ "_note_honours": "Albo d'oro 1991–2016: solo vincitori e premi Spirit per divisione, dalla pagina History del vecchio paganello.com (backup WordPress del 7/12/2017, cartella 'Archivio backup'; anche uploads/2016/01/history.xls fino al 2015). Corretti refusi evidenti (Groove Connection, Cake or Death, 98% Funky Stuff, Galloping Goulash, Princess Layout, Willy and de Schelleks). Spirit 2013 e 2014 non registrati. 2016 da confermare (check): divisioni lette dalle colonne della tabella. Middle School: squadra e scuola, nazione non indicata.",
+ "honours": [
+  {
+   "year": 2016,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Cota G'Old",
+     "nation": "IT",
+     "sotg": {
+      "team": "Cota Rica Bestial Boys",
+      "nation": "IT"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Red Shot",
+     "nation": "IT",
+     "sotg": {
+      "team": "Cosmic Manetees",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Red Bulls",
+     "nation": "IT",
+     "sotg": {
+      "team": "Tequila Boom Boom",
+      "nation": "IT"
+     }
+    },
+    {
+     "div": "Middle School",
+     "team": "Greenblack (Dante Alighieri)",
+     "nation": ""
+    }
+   ],
+   "check": true
+  },
+  {
+   "year": 2015,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Revolver",
+     "nation": "US",
+     "sotg": {
+      "team": "Red Bulls 1",
+      "nation": "IT"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Tequila Boom Boom",
+     "nation": "IT",
+     "sotg": {
+      "team": "Helsinki Camels",
+      "nation": "FI"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "sotg": {
+      "team": "Pirates",
+      "nation": "CH"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "WannaBeezzz",
+     "nation": "BE",
+     "sotg": {
+      "team": "FlyDown",
+      "nation": "IT"
+     }
+    },
+    {
+     "div": "Middle School",
+     "team": "U.F. (Dante Alighieri)",
+     "nation": ""
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "UTI",
+     "nation": "GB"
+    },
+    {
+     "div": "Women",
+     "team": "Super Hot Pot",
+     "nation": "INT"
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US"
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "UTI",
+     "nation": "GB"
+    },
+    {
+     "div": "Women",
+     "team": "Super Hot Pot",
+     "nation": "INT"
+    },
+    {
+     "div": "Mixed",
+     "team": "Made in USSR",
+     "nation": "RU"
+    }
+   ]
+  },
+  {
+   "year": 2012,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Scandal",
+     "nation": "US",
+     "sotg": {
+      "team": "DY-NO-MITE",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Super Hot Pot",
+     "nation": "INT",
+     "sotg": {
+      "team": "Yaka",
+      "nation": "FR"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Made in USSR",
+     "nation": "RU",
+     "sotg": {
+      "team": "Not So Brighton",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Catchup",
+     "nation": "AT",
+     "sotg": {
+      "team": "Not So Brighton",
+      "nation": "GB"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2011,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Los Rabbit",
+     "nation": "US",
+     "sotg": {
+      "team": "Reading Dragons",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "The Fembot Ballers",
+     "nation": "US",
+     "sotg": {
+      "team": "Nadeshiko",
+      "nation": "JP"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "O-Pig",
+     "nation": "US",
+     "sotg": {
+      "team": "Laywatch",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Trouble Band",
+     "nation": "CZ",
+     "sotg": {
+      "team": "Not So Brighton",
+      "nation": "GB"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2010,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Los Tiger",
+     "nation": "US",
+     "sotg": {
+      "team": "Ghosts Missing",
+      "nation": "DE"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Super Hot Pot",
+     "nation": "INT",
+     "sotg": {
+      "team": "Copenhagen",
+      "nation": "DK"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "AssaMix",
+     "nation": "FI",
+     "sotg": {
+      "team": "The Clan",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Bollywood Swing Kings",
+     "nation": "BE",
+     "sotg": {
+      "team": "Mighty Hucks",
+      "nation": "GB"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2009,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "UTI",
+     "nation": "GB",
+     "sotg": {
+      "team": "Gigolo",
+      "nation": "UA"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Air",
+     "nation": "US",
+     "sotg": {
+      "team": "Damengesellschaft",
+      "nation": "DE"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Huck Finn",
+     "nation": "US",
+     "sotg": {
+      "team": "Morning Glory",
+      "nation": "BE"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Flugsaurier",
+     "nation": "AT",
+     "sotg": {
+      "team": "Willy and de Schelleks",
+      "nation": "BE"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2008,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Scandal",
+     "nation": "US",
+     "sotg": {
+      "team": "Huck and Sea",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Bliss",
+     "nation": "GB",
+     "sotg": {
+      "team": "Maitotytot",
+      "nation": "FI"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Huck Finn",
+     "nation": "US",
+     "sotg": {
+      "team": "Porca Misera",
+      "nation": "US"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Flugsaurier",
+     "nation": "AT",
+     "sotg": {
+      "team": "Willy and de Schelleks",
+      "nation": "BE"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2007,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "UTI",
+     "nation": "GB",
+     "sotg": {
+      "team": "Freespeed",
+      "nation": "CH"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Cake or Death",
+     "nation": "GB",
+     "sotg": {
+      "team": "Yaka",
+      "nation": "FR"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Huck Finn",
+     "nation": "US",
+     "sotg": {
+      "team": "Mouthful of Sand",
+      "nation": "NL"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Tailspin",
+     "nation": "SE",
+     "sotg": {
+      "team": "Willy and de Schelleks",
+      "nation": "BE"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2006,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "No Tsu Oh",
+     "nation": "US",
+     "sotg": {
+      "team": "Scandal",
+      "nation": "US"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Ayers Frock",
+     "nation": "AU",
+     "sotg": {
+      "team": "Hot Beaches",
+      "nation": "CZ"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "sotg": {
+      "team": "Huck Finn",
+      "nation": "US"
+     }
+    },
+    {
+     "div": "Junior",
+     "team": "Super Mannscheft",
+     "nation": "GB"
+    }
+   ]
+  },
+  {
+   "year": 2005,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Cota Rica",
+     "nation": "IT",
+     "sotg": {
+      "team": "OW!",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Bliss",
+     "nation": "GB",
+     "sotg": {
+      "team": "Crema Catalana",
+      "nation": "ES"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Carbomb!",
+     "nation": "US",
+     "sotg": {
+      "team": "Huck Finn",
+      "nation": "US"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "No Tsu Oh",
+     "nation": "US",
+     "sotg": {
+      "team": "Feldrenner",
+      "nation": "DE"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Bliss",
+     "nation": "GB",
+     "sotg": {
+      "team": "Bayou Babes",
+      "nation": "US"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "sotg": {
+      "team": "Les Tondeuses Volantes",
+      "nation": "CA"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2003,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "No Tsu Oh",
+     "nation": "US",
+     "sotg": {
+      "team": "Pookas",
+      "nation": "IE"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Bliss",
+     "nation": "GB",
+     "sotg": {
+      "team": "Princess Layout",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "sotg": {
+      "team": "Swinger Club",
+      "nation": "DE"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2002,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "No Tsu Oh",
+     "nation": "US",
+     "sotg": {
+      "team": "OW!",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Coastal Tendencies",
+     "nation": "US",
+     "sotg": {
+      "team": "Bliss",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Poughkeepsie",
+     "nation": "GB",
+     "sotg": {
+      "team": "Huck Finn",
+      "nation": "US"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "UTI",
+     "nation": "GB",
+     "sotg": {
+      "team": "Meltdown",
+      "nation": "UA"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Bliss",
+     "nation": "GB",
+     "sotg": {
+      "team": "Villit Venlat",
+      "nation": "FI"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "Thrill Ride",
+     "nation": "US",
+     "sotg": {
+      "team": "Les Tondeuses Volantes",
+      "nation": "CA"
+     }
+    }
+   ]
+  },
+  {
+   "year": 2000,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "No Tsu Oh",
+     "nation": "US",
+     "sotg": {
+      "team": "Patatas Bravas",
+      "nation": "ES"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Bliss",
+     "nation": "GB",
+     "sotg": {
+      "team": "Mavis",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Mixed",
+     "team": "KUPA",
+     "nation": "NZ",
+     "sotg": {
+      "team": "Aged to Perfection",
+      "nation": "CA"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1999,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Feldrenner",
+     "nation": "DE",
+     "sotg": {
+      "team": "Strange Blue",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Maitotytot",
+     "nation": "FI",
+     "sotg": {
+      "team": "Berzerker!",
+      "nation": "US"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1998,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Mir San Mir",
+     "nation": "DE",
+     "sotg": {
+      "team": "Wizards",
+      "nation": "CH"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Bliss",
+     "nation": "GB",
+     "sotg": {
+      "team": "Swiss Chicken",
+      "nation": "CH/DE"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1997,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Mir San Mir",
+     "nation": "DE",
+     "sotg": {
+      "team": "98% Funky Stuff",
+      "nation": "DE"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Mir San Mir",
+     "nation": "DE",
+     "sotg": {
+      "team": "Crazy Mamas",
+      "nation": "INT"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1996,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Wall City",
+     "nation": "DE",
+     "sotg": {
+      "team": "Galloping Goulash",
+      "nation": "HU"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Ping Up",
+     "nation": "DE",
+     "sotg": {
+      "team": "Flying Circus",
+      "nation": "AT"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1995,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Mir San Zamperl",
+     "nation": "DE",
+     "sotg": {
+      "team": "Paprika's",
+      "nation": "HU"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Mir San Mir",
+     "nation": "DE",
+     "sotg": {
+      "team": "DDT",
+      "nation": "IT"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1994,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Groove Connection",
+     "nation": "AT",
+     "sotg": {
+      "team": "Chaos",
+      "nation": "GB"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Mir San Mir",
+     "nation": "DE",
+     "sotg": {
+      "team": "Flying Circus",
+      "nation": "AT"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1993,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Groove Connection",
+     "nation": "AT",
+     "sotg": {
+      "team": "Magyk Magyars",
+      "nation": "HU"
+     }
+    },
+    {
+     "div": "Women",
+     "team": "Tequila Boom Boom",
+     "nation": "IT",
+     "sotg": {
+      "team": "Yawp!",
+      "nation": "IT"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1992,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Mir San Mir",
+     "nation": "DE",
+     "sotg": {
+      "team": "Bernarde",
+      "nation": "CH"
+     }
+    }
+   ]
+  },
+  {
+   "year": 1991,
+   "winners": [
+    {
+     "div": "Open",
+     "team": "Cota Rica",
+     "nation": "IT",
+     "sotg": {
+      "team": "Pig",
+      "nation": "IT"
+     }
+    }
+   ]
+  }
  ]
 }

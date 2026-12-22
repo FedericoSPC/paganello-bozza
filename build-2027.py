@@ -197,9 +197,9 @@ def page(k):
 <link rel="preload" href="{r}fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Bozza: niente indicizzazione. Al lancio togliere robots e rimettere gli hreflang con gli indirizzi veri -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="{r}css/style.css?v=20261222c">
-<link rel="stylesheet" href="{r}css/edition.css?v=20261222c">
-<script src="{r}js/phase.js?v=20261222c"></script>
+<link rel="stylesheet" href="{r}css/style.css?v=20261222d">
+<link rel="stylesheet" href="{r}css/edition.css?v=20261222d">
+<script src="{r}js/phase.js?v=20261222d"></script>
 </head>
 <body>
 <!-- Generato da build-2027.py: modifica i testi lì, non qui -->
@@ -460,8 +460,8 @@ def page(k):
   <a class="btn btn--sm" href="https://forms.gle/" data-main-cta>{t["cta"]}</a>
 </div>
 
-<script src="{r}js/main.js?v=20261222c" defer></script>
-<script src="{r}js/edition.js?v=20261222c" defer></script>
+<script src="{r}js/main.js?v=20261222d" defer></script>
+<script src="{r}js/edition.js?v=20261222d" defer></script>
 </body>
 </html>
 '''

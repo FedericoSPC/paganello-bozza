@@ -90,7 +90,8 @@ def year_of(name, rows):
 def main(path):
     here = Path(__file__).parent
     dest = here / "data" / "teams-archive.json"
-    old = {y["year"]: y for y in json.loads(dest.read_text(encoding="utf-8"))["years"]}
+    prev = json.loads(dest.read_text(encoding="utf-8"))
+    old = {y["year"]: y for y in prev["years"]}
     years = []
     for name, rows in sheets(path).items():
         if not name.isdigit(): continue
@@ -109,6 +110,9 @@ def main(path):
                   "sotg_check = premio Spirit da confermare. 2020: edizione annullata. Video delle finali da youtube.com/@ULTIdotTV."),
         "years": years,
     }
+    # L'albo d'oro 1991–2016 (solo vincitori) non viene dal file Excel: si conserva com'è
+    for k in ("_note_honours", "honours"):
+        if k in prev: data[k] = prev[k]
     dest.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print("ok:", dest)
 

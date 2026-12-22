@@ -12,7 +12,7 @@
 import json, random
 from pathlib import Path
 
-V = "20261222c"
+V = "20261222d"
 SCHED = "https://schedule.paganello.com/"
 FORM = "https://forms.gle/"
 YT = "https://www.youtube.com/@ULTIdotTV"
@@ -28,7 +28,10 @@ DIVS = ["Real Mixed", "Loose Mixed", "Open", "Women", "U20", "U15"]   # division
 ORDER = ["Real Mixed", "Loose Mixed", "Mixed", "Open", "Women", "U20", "U17", "Junior", "U15"]
 
 here = Path(__file__).parent
-ARCHIVE = json.loads((here / "data" / "teams-archive.json").read_text(encoding="utf-8"))["years"]
+_DATA = json.loads((here / "data" / "teams-archive.json").read_text(encoding="utf-8"))
+ARCHIVE = _DATA["years"]
+HONOURS = _DATA.get("honours", [])   # albo d'oro 1991–2016: solo vincitori e premi Spirit (vecchio paganello.com)
+HON_ORDER = ["Open", "Women", "Mixed", "Junior", "Middle School"]
 SAMPLE = json.loads((here / "data" / "teams-2027-esempio.json").read_text(encoding="utf-8"))
 CURRENT = {"year": 2027, "edition": "XXXVI", "teams": SAMPLE["teams"]}
 # Classifica finale 2027 DI ESEMPIO, ricavata dalla lista di esempio: piazzamenti mescolati e un premio Spirit per divisione
@@ -81,7 +84,12 @@ T = {
     ],
     foot_t="The tournament", foot_i="Info", foot_w="Write to us", foot_links=["FAQ","Getting here","Food and accommodation","Contact","Press"],
     foot_s1="Registration, teams and organisation", foot_s2="Partner hotels", privacy="Privacy and cookies", langnav="Language",
-    credits="© Paganello · Design draft, December 2026. Forms and links not yet connected. Placements 2017–2026 from the organisers’ final standings; videos: ULTI.TV; photos: Paganello.",
+    hon_tab="1991–2016", hon_h="Roll of honour 1991–2016",
+    hon_lead="Before 2017 the archive keeps only the winners and the Spirit awards of each division. Divisions changed over the years: Women from 1993, Mixed from 2000, Junior from 2006.",
+    hon_src="From the History page of the old paganello.com.",
+    hon_nosotg="Spirit awards not recorded.", hon_check="To be confirmed: the 2016 divisions are read from the old table.",
+    hon_divs={"Middle School": "Middle school"}, hon_winner="Winner",
+    credits="© Paganello · Design draft, December 2026. Forms and links not yet connected. Placements 2017–2026 from the organisers’ final standings; roll of honour 1991–2016 from the old paganello.com; videos: ULTI.TV; photos: Paganello.",
     dock_open=("Closes 6 Dec","no deposit"), dock_closed=("26–29 March","Rimini Beach"),
   ),
   "it": dict(
@@ -119,7 +127,12 @@ T = {
     ],
     foot_t="Il torneo", foot_i="Info", foot_w="Scrivici", foot_links=["FAQ","Come arrivare","Cibo e alloggio","Contatti","Stampa"],
     foot_s1="Iscrizioni, squadre e organizzazione", foot_s2="Hotel convenzionati", privacy="Privacy e cookie", langnav="Lingua",
-    credits="© Paganello · Bozza di design, dicembre 2026. Moduli e link non ancora collegati. Piazzamenti 2017–2026 dalle classifiche finali dell’organizzazione; video: ULTI.TV; foto: Paganello.",
+    hon_tab="1991–2016", hon_h="Albo d’oro 1991–2016",
+    hon_lead="Prima del 2017 l’archivio conserva solo i vincitori e i premi Spirit di ogni divisione. Le divisioni sono cambiate negli anni: Women dal 1993, Mixed dal 2000, Junior dal 2006.",
+    hon_src="Dalla pagina History del vecchio paganello.com.",
+    hon_nosotg="Premi Spirit non registrati.", hon_check="Da confermare: le divisioni del 2016 sono lette dalla vecchia tabella.",
+    hon_divs={"Middle School": "Scuole medie"}, hon_winner="Vincitore",
+    credits="© Paganello · Bozza di design, dicembre 2026. Moduli e link non ancora collegati. Piazzamenti 2017–2026 dalle classifiche finali dell’organizzazione; albo d’oro 1991–2016 dal vecchio paganello.com; video: ULTI.TV; foto: Paganello.",
     dock_open=("Chiude il 6 dic","senza caparra"), dock_closed=("26–29 marzo","Rimini Beach"),
   ),
 }
@@ -141,6 +154,8 @@ def page(k):
     tabs = "\n".join(
         f'      <button type="button" role="tab" id="yt-{y["year"]}" aria-controls="y{y["year"]}" aria-selected="{"true" if i == 0 else "false"}"{"" if i == 0 else TI}>{y["year"]}</button>'
         for i, y in enumerate(years))
+    if HONOURS:   # una sola scheda per gli anni con i soli vincitori, in fondo alle annate
+        tabs += f'\n      <button type="button" role="tab" id="yt-albo" aria-controls="yalbo" aria-selected="false"{TI}>{t["hon_tab"]}</button>'
 
     def action(kind, label, href):
         # Dentro la pagina niente giallo: l'unico bottone giallo è la CTA principale (data-main-cta)
@@ -281,7 +296,38 @@ def page(k):
         return f'''    <div class="tm-year" role="tabpanel" tabindex="0" id="y{y["year"]}" aria-labelledby="yt-{y["year"]}" data-archive{" data-teamlist" if y["teams"] else ""} hidden>
 {main}
     </div>'''
-    panels = cur + "\n" + "\n".join(past(y) for y in ARCHIVE)
+    # --- albo d'oro (1991–2016): un anno per riga, vincitore e premio Spirit di ogni divisione
+    def honours():
+        if not HONOURS: return ""
+        def cell(w):
+            div = t["hon_divs"].get(w["div"], w["div"])
+            s = w.get("sotg")
+            nat = lambda c: nation(c) if c else ""   # nell'albo d'oro la nazione mancante non si segna
+            spirit = (f'<span class="tm-hon__sotg"><span class="tm-sotg" title="{t["sotg_t"]}">{t["sotg"]}</span>'
+                      f'<span class="tm-hon__name">{esc(s["team"])}</span>{nat(s["nation"])}</span>') if s else ""
+            # Su desktop ogni divisione ha la sua colonna, uguale in tutti gli anni
+            col = HON_ORDER.index(w["div"]) + 1
+            return (f'<li class="tm-hon__cell" style="--col: {col}"><span class="tm-hon__div">{div}</span>'
+                    f'<span class="tm-hon__team"><span class="sr">{t["hon_winner"]}: </span><span class="tm-hon__name">{esc(w["team"])}</span>{nat(w["nation"])}</span>{spirit}</li>')
+        rows = []
+        for y in HONOURS:
+            ws = sorted(y["winners"], key=lambda w: HON_ORDER.index(w["div"]))
+            notes = ([t["hon_check"]] if y.get("check") else []) + ([] if any(w.get("sotg") for w in ws) else [t["hon_nosotg"]])
+            note = "".join(f'<p class="tm-hon__note">{n}</p>' for n in notes)
+            cells = "".join(cell(w) for w in ws)
+            rows.append(f'        <li class="tm-hon__year"><h3 class="tm-hon__y">{y["year"]}</h3><div class="tm-hon__body"><ul class="tm-hon__cells">{cells}</ul>{note}</div></li>')
+        body = "\n".join(rows)
+        return f'''
+    <div class="tm-year tm-hon" role="tabpanel" tabindex="0" id="yalbo" aria-labelledby="yt-albo" hidden>
+      <div class="tm-hon__head">
+        <h2>{t["hon_h"]}</h2>
+        <p>{t["hon_lead"]} {t["hon_src"]}</p>
+      </div>
+      <ol class="tm-hon__list">
+{body}
+      </ol>
+    </div>'''
+    panels = cur + "\n" + "\n".join(past(y) for y in ARCHIVE) + honours()
 
     it_href = "it/teams.html" if k == "en" else "teams.html"
     en_href = "teams.html" if k == "en" else "../teams.html"

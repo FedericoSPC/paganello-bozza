@@ -113,6 +113,27 @@
 .tm-empty { padding: var(--s6); border: 1px dashed #C9D6DC; border-radius: var(--radius); color: var(--ink-2); }
 .tm-note { color: var(--ink-2); font-size: var(--fs-sm); }
 
+/* Albo d'oro 1991–2016: solo vincitori e premi Spirit, un anno per riga */
+.tm-hon { padding-top: var(--s6); }
+.tm-hon__head { display: grid; gap: var(--s4); margin-bottom: var(--s6); }
+.tm-hon__head h2 { font: 700 var(--fs-3xl)/1 var(--display); letter-spacing: -.03em; }
+.tm-hon__head p { max-width: 64ch; color: var(--ink-2); text-wrap: pretty; }
+.tm-hon__year { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: var(--s4) var(--s6); padding: var(--s5) 0; border-top: 1px solid var(--line); }
+.tm-hon__y { font: 700 var(--fs-2xl)/1 var(--display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.tm-hon__body { display: grid; gap: var(--s3); }
+.tm-hon__cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: var(--s5); }
+.tm-hon__cell { display: grid; align-content: start; gap: var(--s2); }
+.tm-hon__div { color: var(--ink-2); font-size: var(--fs-xs); font-weight: 500; }
+.tm-hon__team, .tm-hon__sotg { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.tm-hon__team { font: 700 var(--fs-lg)/1.25 var(--display); letter-spacing: -.01em; }
+.tm-hon__sotg { color: var(--ink-2); font-size: var(--fs-sm); }
+.tm-hon .tm-nat { margin-left: 0; font-family: var(--body); letter-spacing: 0; }
+.tm-hon__note { color: var(--ink-2); font-size: var(--fs-xs); }
+@media (min-width: 1081px) {
+  .tm-hon__cells { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .tm-hon__cell { grid-column: var(--col); grid-row: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) { .tm-final:hover .tm-final__thumb img { transform: none; } }
 
 /* ---------- Responsive ---------- */
@@ -150,4 +171,8 @@
   .tm-finals { display: flex; gap: var(--s4); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
   .tm-finals::-webkit-scrollbar { display: none; }
   .tm-finals li { flex: none; width: 86%; scroll-snap-align: start; }
+  /* Albo d'oro: l'anno sopra, le divisioni in colonna */
+  .tm-hon { padding-top: var(--s5); }
+  .tm-hon__year { grid-template-columns: 1fr; gap: var(--s4); }
+  .tm-hon__cells { grid-template-columns: 1fr; gap: var(--s4); }
 }
