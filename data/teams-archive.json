@@ -68,7 +68,7 @@
     },
     {
      "div": "Open",
-     "team": "Zamperl",
+     "team": "Zamperl Open",
      "nation": "DE",
      "pos": 3
     },
@@ -177,7 +177,7 @@
     },
     {
      "div": "Open",
-     "team": "UFO",
+     "team": "UFO Open",
      "nation": "IT",
      "pos": 21
     },
@@ -279,7 +279,7 @@
     },
     {
      "div": "Women",
-     "team": "Zamperl",
+     "team": "Zamperl Women",
      "nation": "DE",
      "pos": 6
     },
@@ -557,7 +557,7 @@
     },
     {
      "div": "Real Mixed",
-     "team": "Jet Set",
+     "team": "Jet Set Mixed",
      "nation": "BE",
      "pos": 38
     },
@@ -569,7 +569,7 @@
     },
     {
      "div": "Real Mixed",
-     "team": "Solklar",
+     "team": "Solklar Mixed",
      "nation": "SE",
      "pos": 40
     },
@@ -714,7 +714,7 @@
     {
      "div": "Loose Mixed",
      "team": "Gremila",
-     "nation": "INT",
+     "nation": "IT",
      "pos": 16
     },
     {
@@ -973,7 +973,7 @@
     },
     {
      "div": "U15",
-     "team": "BFD IronBeater",
+     "team": "BFD IronBeater U15",
      "nation": "IT",
      "pos": 17,
      "tie": "17–18"
@@ -1010,11 +1010,40 @@
    "channel": "https://www.youtube.com/@ULTIdotTV",
    "finals": [
     {
+     "div": "Real Mixed",
+     "video": "razZLB0rLhw",
+     "team1": "Bling!",
+     "team2": "Italia"
+    },
+    {
+     "div": "Loose Mixed",
+     "video": "4jDHQ1GO5V8",
+     "team1": "Vecchia Romagna",
+     "team2": "ZamZam"
+    },
+    {
+     "div": "Open",
+     "video": "-pFoRzD3lxw",
+     "team1": "Cota Bronx",
+     "team2": "Beach Bound Knights"
+    },
+    {
+     "div": "Women",
+     "video": "euJdinLiqGk",
+     "team1": "Furie",
+     "team2": "WOOP"
+    },
+    {
+     "div": "U20",
+     "video": "zeLZHqDXOVg",
+     "team1": "IntimImTeam",
+     "team2": "One Tribe Next Gen"
+    },
+    {
      "div": "U15",
      "video": "lu-6z6XvGVM",
      "team1": "Cota King",
-     "team2": "Padova White",
-     "score": null
+     "team2": "Padova White"
     }
    ],
    "teams": [
@@ -1116,7 +1145,7 @@
     },
     {
      "div": "Open",
-     "team": "Ukraine",
+     "team": "Ukraine Open",
      "nation": "UA",
      "pos": 17
     },
@@ -1268,7 +1297,7 @@
     },
     {
      "div": "Women",
-     "team": "Freespeed",
+     "team": "Freespeed Women",
      "nation": "CH",
      "pos": 18
     },
@@ -1287,7 +1316,7 @@
     {
      "div": "Real Mixed",
      "team": "Bling!",
-     "nation": "US",
+     "nation": "INT",
      "pos": 1
     },
     {
@@ -1484,7 +1513,7 @@
     },
     {
      "div": "Real Mixed",
-     "team": "Solklar",
+     "team": "Solklar FF",
      "nation": "SE",
      "pos": 34
     },
@@ -1642,7 +1671,7 @@
     {
      "div": "Loose Mixed",
      "team": "Gremila",
-     "nation": "INT",
+     "nation": "IT",
      "pos": 14
     },
     {
@@ -1942,17 +1971,46 @@
    "channel": "https://www.youtube.com/@ULTIdotTV",
    "finals": [
     {
+     "div": "Real Mixed",
+     "video": "ZrpGFnLN9eM",
+     "team1": "Golden Buffalo",
+     "team2": "Chimera"
+    },
+    {
+     "div": "Loose Mixed",
+     "video": "U0a8AWq2sK0",
+     "team1": "Rangers",
+     "team2": "ZamZam"
+    },
+    {
+     "div": "Open",
+     "video": "LnynyE7vzhs",
+     "team1": "Jet Set Open",
+     "team2": "ultimate pero feo"
+    },
+    {
+     "div": "Women",
+     "video": "jd1jGqE5Pco",
+     "team1": "WOOP",
+     "team2": "Trenila Ciuf Ciuf"
+    },
+    {
      "div": "U20",
      "video": "IjZ0B_OO4Oo",
-     "team1": "Cotaring",
-     "team2": "Intimlm Team",
-     "score": null
+     "team1": "IntimImTeam",
+     "team2": "Cotaring"
+    },
+    {
+     "div": "U15",
+     "video": "yrnZ-rq9xas",
+     "team1": "Cota King U15",
+     "team2": "CUS Bergamo"
     }
    ],
    "teams": [
     {
      "div": "Open",
-     "team": "Jet Set",
+     "team": "Jet Set Open",
      "nation": "BE",
      "pos": 1
     },
@@ -2550,7 +2608,7 @@
     {
      "div": "Loose Mixed",
      "team": "The Basilisk",
-     "nation": "",
+     "nation": "IT",
      "pos": 16
     },
     {
@@ -2593,7 +2651,7 @@
     {
      "div": "Loose Mixed",
      "team": "Gremila",
-     "nation": "INT",
+     "nation": "IT",
      "pos": 23
     },
     {
@@ -2927,7 +2985,7 @@
     {
      "div": "Open",
      "team": "Petanelle",
-     "nation": "",
+     "nation": "IT",
      "pos": 16
     },
     {
@@ -3139,7 +3197,7 @@
     {
      "div": "Mixed",
      "team": "Jagos",
-     "nation": "",
+     "nation": "IT",
      "pos": 25
     },
     {
@@ -3347,7 +3405,7 @@
     {
      "div": "Mixed",
      "team": "The Basilisk",
-     "nation": "",
+     "nation": "IT",
      "pos": 59
     },
     {
@@ -3624,7 +3682,7 @@
     {
      "div": "Open",
      "team": "Kimera",
-     "nation": "",
+     "nation": "INT",
      "pos": 2
     },
     {
@@ -3647,7 +3705,7 @@
     },
     {
      "div": "Open",
-     "team": "CUS Bergamo",
+     "team": "CUS Bergamo Open",
      "nation": "IT",
      "pos": 6
     },
@@ -3727,7 +3785,7 @@
     {
      "div": "Open",
      "team": "Petanelle",
-     "nation": "",
+     "nation": "IT",
      "pos": 19
     },
     {
@@ -3763,7 +3821,7 @@
     {
      "div": "Mixed",
      "team": "Jagos",
-     "nation": "",
+     "nation": "IT",
      "pos": 6
     },
     {
@@ -4057,7 +4115,7 @@
     },
     {
      "div": "Mixed",
-     "team": "Sussex Hawks",
+     "team": "Sussex Hawks Mixed",
      "nation": "GB",
      "pos": 55
     },
@@ -4082,7 +4140,7 @@
     {
      "div": "Mixed",
      "team": "Kiss My Disc",
-     "nation": "",
+     "nation": "IT",
      "pos": 59
     },
     {
@@ -4136,7 +4194,7 @@
     {
      "div": "U20",
      "team": "Double D",
-     "nation": "",
+     "nation": "IT",
      "pos": 4
     },
     {
@@ -4323,7 +4381,7 @@
     {
      "div": "Mixed",
      "team": "Jagos",
-     "nation": "",
+     "nation": "IT",
      "pos": 9
     },
     {
@@ -4401,7 +4459,7 @@
     {
      "div": "Mixed",
      "team": "Gentle Rockets",
-     "nation": "",
+     "nation": "BE",
      "pos": 22
     },
     {
@@ -4443,7 +4501,7 @@
     {
      "div": "Mixed",
      "team": "Gremila",
-     "nation": "INT",
+     "nation": "IT",
      "pos": 29
     },
     {
@@ -4461,7 +4519,7 @@
     {
      "div": "Mixed",
      "team": "Pgs Rams",
-     "nation": "",
+     "nation": "IT",
      "pos": 32
     },
     {
@@ -4478,8 +4536,8 @@
     },
     {
      "div": "Mixed",
-     "team": "Gentle",
-     "nation": "",
+     "team": "Gentle Mixed",
+     "nation": "BE",
      "pos": 35
     },
     {
@@ -4552,7 +4610,7 @@
     {
      "div": "U17",
      "team": "Double D",
-     "nation": "",
+     "nation": "IT",
      "pos": 7
     },
     {
@@ -4804,7 +4862,7 @@
     {
      "div": "Mixed",
      "team": "7 Nanech",
-     "nation": "",
+     "nation": "IT",
      "pos": 5
     },
     {
@@ -5015,7 +5073,7 @@
     {
      "div": "Mixed",
      "team": "Kiss My Discomix",
-     "nation": "",
+     "nation": "IT",
      "pos": 40
     },
     {
@@ -5033,7 +5091,7 @@
     {
      "div": "Mixed",
      "team": "Gremila",
-     "nation": "INT",
+     "nation": "IT",
      "pos": 43
     },
     {
@@ -5123,7 +5181,7 @@
     {
      "div": "Mixed",
      "team": "The Basilisk",
-     "nation": "",
+     "nation": "IT",
      "pos": 58
     },
     {
@@ -5134,7 +5192,7 @@
     },
     {
      "div": "Mixed",
-     "team": "FAB",
+     "team": "FAB Mixed",
      "nation": "CH",
      "pos": 60
     },
@@ -5147,13 +5205,13 @@
     {
      "div": "Mixed",
      "team": "Gentle",
-     "nation": "",
+     "nation": "BE",
      "pos": 62
     },
     {
      "div": "Mixed",
      "team": "Ultimate Square",
-     "nation": "",
+     "nation": "IT",
      "pos": 63
     },
     {
@@ -5262,7 +5320,7 @@
     {
      "div": "U17",
      "team": "Kiss My Disc U17",
-     "nation": "",
+     "nation": "IT",
      "pos": 13
     },
     {
@@ -5353,7 +5411,14 @@
     "en": "31 March–2 April 2018"
    },
    "special": false,
-   "finals": [],
+   "finals": [
+    {
+     "div": "U20",
+     "video": "8-dO6kku74c",
+     "team1": "45 Girini",
+     "team2": "God Of Bronx"
+    }
+   ],
    "teams": [
     {
      "div": "Mixed",
@@ -5364,7 +5429,7 @@
     {
      "div": "Mixed",
      "team": "7 Nanech",
-     "nation": "",
+     "nation": "IT",
      "pos": 2
     },
     {
@@ -5453,8 +5518,8 @@
     },
     {
      "div": "Mixed",
-     "team": "LSD",
-     "nation": "",
+     "team": "Lemon Soda Drinkers",
+     "nation": "IT",
      "pos": 17
     },
     {
@@ -5637,7 +5702,7 @@
     {
      "div": "Mixed",
      "team": "PGS",
-     "nation": "",
+     "nation": "IT",
      "pos": 47
     },
     {
@@ -5679,13 +5744,13 @@
     {
      "div": "Mixed",
      "team": "The Basilisk",
-     "nation": "",
+     "nation": "IT",
      "pos": 54
     },
     {
      "div": "Mixed",
      "team": "Ultimate Square",
-     "nation": "",
+     "nation": "IT",
      "pos": 55
     },
     {
@@ -5793,14 +5858,14 @@
     },
     {
      "div": "U20",
-     "team": "Donkey Divers",
+     "team": "Donkey Divers U20",
      "nation": "IT",
      "pos": 17
     },
     {
      "div": "U20",
-     "team": "Double D",
-     "nation": "",
+     "team": "Double D U20",
+     "nation": "IT",
      "pos": 18
     },
     {
@@ -5871,7 +5936,7 @@
     },
     {
      "div": "Open",
-     "team": "Italia",
+     "team": "Italia Open",
      "nation": "IT",
      "pos": 2
     },
@@ -5932,7 +5997,7 @@
     },
     {
      "div": "Mixed",
-     "team": "Italia",
+     "team": "Italia Mixed",
      "nation": "IT",
      "pos": 2
     },
@@ -5951,7 +6016,7 @@
     {
      "div": "Mixed",
      "team": "7 Nanech",
-     "nation": "",
+     "nation": "IT",
      "pos": 5
     },
     {
@@ -5981,7 +6046,7 @@
     {
      "div": "Mixed",
      "team": "Kiss My Disc",
-     "nation": "",
+     "nation": "IT",
      "pos": 10
     },
     {
@@ -6036,7 +6101,7 @@
     {
      "div": "Mixed",
      "team": "Gremila",
-     "nation": "INT",
+     "nation": "IT",
      "pos": 19
     },
     {
@@ -6103,7 +6168,7 @@
     {
      "div": "Junior",
      "team": "Viet Angry",
-     "nation": "",
+     "nation": "IT",
      "pos": 4
     },
     {
@@ -6115,7 +6180,7 @@
     {
      "div": "Junior",
      "team": "Viet Warriors",
-     "nation": "",
+     "nation": "IT",
      "pos": 6
     },
     {
@@ -6133,7 +6198,7 @@
     {
      "div": "Junior",
      "team": "Liceo Righi",
-     "nation": "",
+     "nation": "IT",
      "pos": 9
     },
     {
@@ -6149,7 +6214,8 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Solo vincitori e premio Spirit (albo d’oro, niente classifica completa). Divisioni da confermare."
+    "Classifica finale dal database del torneo.",
+    "Middle School: nota solo la vincitrice, dall’archivio precedente."
    ],
    "teams": [
     {
@@ -6160,9 +6226,46 @@
     },
     {
      "div": "Open",
+     "team": "Zamperl",
+     "nation": "DE",
+     "pos": 2
+    },
+    {
+     "div": "Open",
      "team": "Cota Rica Bestial Boys",
      "nation": "IT",
+     "pos": 3,
      "sotg": true
+    },
+    {
+     "div": "Open",
+     "team": "Inox (Ghisa) Mare",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Open",
+     "team": "Gremlins",
+     "nation": "IT",
+     "pos": 5
+    },
+    {
+     "div": "Open",
+     "team": "VolaBàs",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Open",
+     "team": "Black Sheep",
+     "nation": "GB",
+     "pos": 7
+    },
+    {
+     "div": "Open",
+     "team": "DiscoBolo",
+     "nation": "IT",
+     "pos": 8
     },
     {
      "div": "Mixed",
@@ -6172,9 +6275,94 @@
     },
     {
      "div": "Mixed",
+     "team": "3Sb",
+     "nation": "",
+     "pos": 2
+    },
+    {
+     "div": "Mixed",
+     "team": "Bear Sharks",
+     "nation": "",
+     "pos": 3
+    },
+    {
+     "div": "Mixed",
+     "team": "Bubba",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Mixed",
+     "team": "Gremila",
+     "nation": "IT",
+     "pos": 5
+    },
+    {
+     "div": "Mixed",
+     "team": "iGuano",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Mixed",
+     "team": "Fata Morgana",
+     "nation": "",
+     "pos": 7
+    },
+    {
+     "div": "Mixed",
      "team": "Cosmic Manetees",
      "nation": "GB",
+     "pos": 8,
      "sotg": true
+    },
+    {
+     "div": "Mixed",
+     "team": "Pagayellow",
+     "nation": "",
+     "pos": 9
+    },
+    {
+     "div": "Mixed",
+     "team": "York Sheep",
+     "nation": "GB",
+     "pos": 10
+    },
+    {
+     "div": "Mixed",
+     "team": "Hundflachwerfen",
+     "nation": "DE",
+     "pos": 11
+    },
+    {
+     "div": "Mixed",
+     "team": "Pft",
+     "nation": "",
+     "pos": 12
+    },
+    {
+     "div": "Mixed",
+     "team": "Swaganello All Star",
+     "nation": "",
+     "pos": 13
+    },
+    {
+     "div": "Mixed",
+     "team": "Canieporci",
+     "nation": "IT",
+     "pos": 14
+    },
+    {
+     "div": "Mixed",
+     "team": "Black Hawks Down",
+     "nation": "",
+     "pos": 15
+    },
+    {
+     "div": "Mixed",
+     "team": "White Sheep",
+     "nation": "",
+     "pos": 16
     },
     {
      "div": "Junior",
@@ -6184,8 +6372,57 @@
     },
     {
      "div": "Junior",
+     "team": "45 Giri",
+     "nation": "IT",
+     "pos": 2
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Viet",
+     "nation": "IT",
+     "pos": 3
+    },
+    {
+     "div": "Junior",
+     "team": "Hakuna Matata",
+     "nation": "",
+     "pos": 4
+    },
+    {
+     "div": "Junior",
+     "team": "Fly Down",
+     "nation": "IT",
+     "pos": 5
+    },
+    {
+     "div": "Junior",
+     "team": "Beached Hawks",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Junior",
+     "team": "Kiss My Disc",
+     "nation": "IT",
+     "pos": 7
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Cono",
+     "nation": "IT",
+     "pos": 8
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Street",
+     "nation": "IT",
+     "pos": 9
+    },
+    {
+     "div": "Junior",
      "team": "Tequila Boom Boom",
      "nation": "IT",
+     "pos": 10,
      "sotg": true
     },
     {
@@ -6205,8 +6442,9 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Squadre dal programma del venerdì (Talking Fish n. 0); vincitori e premi Spirit dall’archivio precedente; 2ª e 3ª Open comunicate da Federico. Le altre posizioni non sono note.",
-    "Middle School: nota solo la vincitrice."
+    "Classifica finale dal database del torneo.",
+    "Open: il programma del venerdì riportava A-Team al posto di Huck to the Future. Women: il ritiro delle Swisses è dedotto dal posto “Withdrawed” nel database.",
+    "Middle School: nota solo la vincitrice, dall’archivio precedente."
    ],
    "teams": [
     {
@@ -6231,87 +6469,104 @@
      "div": "Open",
      "team": "Red Bulls 1",
      "nation": "IT",
+     "pos": 4,
      "sotg": true
     },
     {
      "div": "Open",
-     "team": "ZUF",
-     "nation": "CH"
-    },
-    {
-     "div": "Open",
-     "team": "A-Team",
-     "nation": ""
-    },
-    {
-     "div": "Open",
-     "team": "Gremlins",
-     "nation": "IT"
-    },
-    {
-     "div": "Open",
-     "team": "CUSB La Fotta",
-     "nation": "IT"
-    },
-    {
-     "div": "Open",
-     "team": "White Sheep",
-     "nation": ""
-    },
-    {
-     "div": "Open",
-     "team": "Cota G'Old",
-     "nation": "IT"
-    },
-    {
-     "div": "Open",
-     "team": "Discover",
-     "nation": "IT"
-    },
-    {
-     "div": "Open",
      "team": "Cota Rica",
-     "nation": "IT"
-    },
-    {
-     "div": "Open",
-     "team": "Zero51",
-     "nation": "IT"
+     "nation": "IT",
+     "pos": 5
     },
     {
      "div": "Open",
      "team": "Multiple Scoregasms",
-     "nation": ""
+     "nation": "",
+     "pos": 6
     },
     {
      "div": "Open",
-     "team": "Red Bulls 2",
-     "nation": "IT"
+     "team": "CUSB La Fotta",
+     "nation": "IT",
+     "pos": 7
     },
     {
      "div": "Open",
      "team": "Gung-Ho",
-     "nation": ""
+     "nation": "",
+     "pos": 8
     },
     {
      "div": "Open",
      "team": "Zamperl",
-     "nation": "DE"
+     "nation": "DE",
+     "pos": 9
+    },
+    {
+     "div": "Open",
+     "team": "ZUF",
+     "nation": "CH",
+     "pos": 10
+    },
+    {
+     "div": "Open",
+     "team": "Huck to the Future",
+     "nation": "",
+     "pos": 11
+    },
+    {
+     "div": "Open",
+     "team": "CUSB Zero51",
+     "nation": "IT",
+     "pos": 12
+    },
+    {
+     "div": "Open",
+     "team": "Cota G'Old",
+     "nation": "IT",
+     "pos": 13
     },
     {
      "div": "Open",
      "team": "Mad Scientists",
-     "nation": ""
-    },
-    {
-     "div": "Open",
-     "team": "Black Sheep",
-     "nation": "GB"
+     "nation": "",
+     "pos": 14
     },
     {
      "div": "Open",
      "team": "Cota Fever",
-     "nation": "IT"
+     "nation": "IT",
+     "pos": 15
+    },
+    {
+     "div": "Open",
+     "team": "White Sheep",
+     "nation": "",
+     "pos": 16
+    },
+    {
+     "div": "Open",
+     "team": "Red Bulls 2",
+     "nation": "IT",
+     "pos": 17
+    },
+    {
+     "div": "Open",
+     "team": "Gremlins",
+     "nation": "IT",
+     "pos": 18
+    },
+    {
+     "div": "Open",
+     "team": "Black Sheep",
+     "nation": "GB",
+     "pos": 19
+    },
+    {
+     "div": "Open",
+     "team": "Discover",
+     "nation": "IT",
+     "pos": 20
     },
     {
      "div": "Women",
@@ -6321,24 +6576,27 @@
     },
     {
      "div": "Women",
-     "team": "Innsisters",
-     "nation": "AT"
-    },
-    {
-     "div": "Women",
-     "team": "Swisses",
-     "nation": "CH"
-    },
-    {
-     "div": "Women",
      "team": "H.E.U.",
-     "nation": ""
+     "nation": "",
+     "pos": 2
     },
     {
      "div": "Women",
      "team": "Helsinki Camels",
      "nation": "FI",
+     "pos": 3,
      "sotg": true
+    },
+    {
+     "div": "Women",
+     "team": "Innsisters",
+     "nation": "AT",
+     "pos": 4
+    },
+    {
+     "div": "Women",
+     "team": "Swisses",
+     "nation": "CH"
     },
     {
      "div": "Mixed",
@@ -6348,89 +6606,106 @@
     },
     {
      "div": "Mixed",
-     "team": "Powerade Superscrote",
-     "nation": ""
+     "team": "Randale",
+     "nation": "",
+     "pos": 2
     },
     {
      "div": "Mixed",
-     "team": "Hollywood Time Jumpers",
-     "nation": ""
+     "team": "Powerade Superscrote",
+     "nation": "",
+     "pos": 3
+    },
+    {
+     "div": "Mixed",
+     "team": "Shocker",
+     "nation": "GB",
+     "pos": 4
+    },
+    {
+     "div": "Mixed",
+     "team": "Homegrown",
+     "nation": "",
+     "pos": 5
+    },
+    {
+     "div": "Mixed",
+     "team": "Blacklist",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Mixed",
+     "team": "Durhamazing",
+     "nation": "",
+     "pos": 7
+    },
+    {
+     "div": "Mixed",
+     "team": "Enzo to Endzone",
+     "nation": "",
+     "pos": 8
+    },
+    {
+     "div": "Mixed",
+     "team": "Wombats",
+     "nation": "",
+     "pos": 9
+    },
+    {
+     "div": "Mixed",
+     "team": "DiscoBolo",
+     "nation": "IT",
+     "pos": 10
+    },
+    {
+     "div": "Mixed",
+     "team": "Jet Set",
+     "nation": "BE",
+     "pos": 11
+    },
+    {
+     "div": "Mixed",
+     "team": "Haschee",
+     "nation": "",
+     "pos": 12
     },
     {
      "div": "Mixed",
      "team": "Pirates",
      "nation": "CH",
+     "pos": 13,
      "sotg": true
     },
     {
      "div": "Mixed",
-     "team": "Enzo to Endzone",
-     "nation": ""
-    },
-    {
-     "div": "Mixed",
-     "team": "Blacklist",
-     "nation": ""
-    },
-    {
-     "div": "Mixed",
-     "team": "Homegrown",
-     "nation": ""
-    },
-    {
-     "div": "Mixed",
-     "team": "iGuano",
-     "nation": ""
-    },
-    {
-     "div": "Mixed",
-     "team": "DiscoBolo",
-     "nation": "IT"
-    },
-    {
-     "div": "Mixed",
-     "team": "Randale",
-     "nation": ""
-    },
-    {
-     "div": "Mixed",
-     "team": "Shocker",
-     "nation": "GB"
-    },
-    {
-     "div": "Mixed",
-     "team": "Haschee",
-     "nation": ""
-    },
-    {
-     "div": "Mixed",
-     "team": "Jet Set",
-     "nation": "BE"
-    },
-    {
-     "div": "Mixed",
-     "team": "Durhamazing",
-     "nation": ""
+     "team": "Canadian People's Democratic Republic of Banana Hammocks",
+     "nation": "CA",
+     "pos": 14
     },
     {
      "div": "Mixed",
      "team": "Beaches and cream",
-     "nation": ""
+     "nation": "",
+     "pos": 15
     },
     {
      "div": "Mixed",
-     "team": "Wombats",
-     "nation": ""
-    },
-    {
-     "div": "Mixed",
-     "team": "Banana Hammocks",
-     "nation": ""
+     "team": "iGuano",
+     "nation": "",
+     "pos": 16
     },
     {
      "div": "Mixed",
      "team": "Team Rehab",
-     "nation": ""
+     "nation": "",
+     "pos": 17
+    },
+    {
+     "div": "Mixed",
+     "team": "Hollywood Time Jumpers",
+     "nation": "",
+     "pos": 18
     },
     {
      "div": "Junior",
@@ -6440,49 +6715,58 @@
     },
     {
      "div": "Junior",
-     "team": "Gremlins",
-     "nation": "IT"
-    },
-    {
-     "div": "Junior",
-     "team": "Cota Fever",
-     "nation": "IT"
-    },
-    {
-     "div": "Junior",
-     "team": "Red Bulls",
-     "nation": "IT"
+     "team": "Canieporci",
+     "nation": "IT",
+     "pos": 2
     },
     {
      "div": "Junior",
      "team": "45 Giri",
-     "nation": "IT"
+     "nation": "IT",
+     "pos": 3
     },
     {
      "div": "Junior",
-     "team": "Sherwood 1",
-     "nation": ""
+     "team": "Gremlins",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Fever",
+     "nation": "IT",
+     "pos": 5
     },
     {
      "div": "Junior",
      "team": "Sherwood 2",
-     "nation": ""
+     "nation": "",
+     "pos": 6
     },
     {
      "div": "Junior",
-     "team": "Canieporci",
-     "nation": "IT"
+     "team": "Bologna Hornez",
+     "nation": "IT",
+     "pos": 7
+    },
+    {
+     "div": "Junior",
+     "team": "Red Bulls",
+     "nation": "IT",
+     "pos": 8
+    },
+    {
+     "div": "Junior",
+     "team": "Sherwood 1",
+     "nation": "",
+     "pos": 9
     },
     {
      "div": "Junior",
      "team": "Fly Down",
      "nation": "IT",
+     "pos": 10,
      "sotg": true
-    },
-    {
-     "div": "Junior",
-     "team": "Bologna Hornez",
-     "nation": "IT"
     },
     {
      "div": "Middle School",
@@ -6497,7 +6781,8 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Solo vincitori e premio Spirit (albo d’oro, niente classifica completa)."
+    "Classifica finale dal database del torneo.",
+    "Premi Spirit non noti."
    ],
    "teams": [
     {
@@ -6507,16 +6792,340 @@
      "pos": 1
     },
     {
+     "div": "Open",
+     "team": "Gung-Ho",
+     "nation": "",
+     "pos": 2
+    },
+    {
+     "div": "Open",
+     "team": "CUSB La Fotta",
+     "nation": "IT",
+     "pos": 3
+    },
+    {
+     "div": "Open",
+     "team": "SeXXXpensive",
+     "nation": "INT",
+     "pos": 4
+    },
+    {
+     "div": "Open",
+     "team": "Sokol",
+     "nation": "",
+     "pos": 5
+    },
+    {
+     "div": "Open",
+     "team": "Cota Rica",
+     "nation": "IT",
+     "pos": 6
+    },
+    {
+     "div": "Open",
+     "team": "Big Bang",
+     "nation": "INT",
+     "pos": 7
+    },
+    {
+     "div": "Open",
+     "team": "Mohawks",
+     "nation": "GB",
+     "pos": 8
+    },
+    {
+     "div": "Open",
+     "team": "Zamperl",
+     "nation": "DE",
+     "pos": 9
+    },
+    {
+     "div": "Open",
+     "team": "Midnight Cobras",
+     "nation": "RU",
+     "pos": 10
+    },
+    {
+     "div": "Open",
+     "team": "Dancing Queen",
+     "nation": "",
+     "pos": 11
+    },
+    {
+     "div": "Open",
+     "team": "Red Bulls 2",
+     "nation": "IT",
+     "pos": 12
+    },
+    {
+     "div": "Open",
+     "team": "Mighty Hucks",
+     "nation": "GB",
+     "pos": 13
+    },
+    {
+     "div": "Open",
+     "team": "Hulk",
+     "nation": "",
+     "pos": 14
+    },
+    {
+     "div": "Open",
+     "team": "Cota G'Old",
+     "nation": "IT",
+     "pos": 15
+    },
+    {
+     "div": "Open",
+     "team": "Coathangers",
+     "nation": "",
+     "pos": 16
+    },
+    {
+     "div": "Open",
+     "team": "Cota Fever",
+     "nation": "IT",
+     "pos": 17
+    },
+    {
+     "div": "Open",
+     "team": "Wizards",
+     "nation": "CH",
+     "pos": 18
+    },
+    {
+     "div": "Open",
+     "team": "CUSB Zero51",
+     "nation": "IT",
+     "pos": 19
+    },
+    {
+     "div": "Open",
+     "team": "Red Bulls 1",
+     "nation": "IT",
+     "pos": 20
+    },
+    {
+     "div": "Open",
+     "team": "45Grem",
+     "nation": "IT",
+     "pos": 21
+    },
+    {
+     "div": "Open",
+     "team": "Black Sheep",
+     "nation": "GB",
+     "pos": 22
+    },
+    {
      "div": "Women",
      "team": "Super Hot Pot",
      "nation": "INT",
      "pos": 1
     },
     {
+     "div": "Women",
+     "team": "Lemon Grass",
+     "nation": "",
+     "pos": 2
+    },
+    {
+     "div": "Women",
+     "team": "H.E.U.",
+     "nation": "",
+     "pos": 3
+    },
+    {
+     "div": "Women",
+     "team": "Tequila Boom Boom",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Women",
+     "team": "Shout",
+     "nation": "IT",
+     "pos": 5
+    },
+    {
+     "div": "Women",
+     "team": "Tabasco",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Women",
+     "team": "FABulous",
+     "nation": "CH",
+     "pos": 7
+    },
+    {
+     "div": "Women",
+     "team": "Sandschland",
+     "nation": "DE",
+     "pos": 8
+    },
+    {
+     "div": "Women",
+     "team": "Voulez vous",
+     "nation": "",
+     "pos": 9
+    },
+    {
+     "div": "Women",
+     "team": "Midnight Dressage",
+     "nation": "",
+     "pos": 10
+    },
+    {
      "div": "Mixed",
      "team": "Horned Melons",
      "nation": "US",
      "pos": 1
+    },
+    {
+     "div": "Mixed",
+     "team": "Poughkeepsie",
+     "nation": "GB",
+     "pos": 2
+    },
+    {
+     "div": "Mixed",
+     "team": "Shocker",
+     "nation": "GB",
+     "pos": 3
+    },
+    {
+     "div": "Mixed",
+     "team": "Mainzelrenner",
+     "nation": "DE",
+     "pos": 4
+    },
+    {
+     "div": "Mixed",
+     "team": "Texas Mustache Rides",
+     "nation": "",
+     "pos": 5
+    },
+    {
+     "div": "Mixed",
+     "team": "Powerade Superscrote",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Mixed",
+     "team": "Morrell's True-Life Taxidermy",
+     "nation": "",
+     "pos": 7
+    },
+    {
+     "div": "Mixed",
+     "team": "Wombat Ultimate",
+     "nation": "CH",
+     "pos": 8
+    },
+    {
+     "div": "Mixed",
+     "team": "DiscoBolo",
+     "nation": "IT",
+     "pos": 9
+    },
+    {
+     "div": "Mixed",
+     "team": "CTA",
+     "nation": "",
+     "pos": 10
+    },
+    {
+     "div": "Mixed",
+     "team": "The Package",
+     "nation": "",
+     "pos": 11
+    },
+    {
+     "div": "Mixed",
+     "team": "Durhamazing",
+     "nation": "",
+     "pos": 12
+    },
+    {
+     "div": "Mixed",
+     "team": "Gotta Catch 'Em All",
+     "nation": "",
+     "pos": 13
+    },
+    {
+     "div": "Mixed",
+     "team": "Fireball",
+     "nation": "",
+     "pos": 14
+    },
+    {
+     "div": "Mixed",
+     "team": "Ostrish",
+     "nation": "",
+     "pos": 15
+    },
+    {
+     "div": "Mixed",
+     "team": "Thundering Herd",
+     "nation": "GB",
+     "pos": 16
+    },
+    {
+     "div": "Mixed",
+     "team": "Southern Discomfort",
+     "nation": "",
+     "pos": 17
+    },
+    {
+     "div": "Junior",
+     "team": "Lizards",
+     "nation": "",
+     "pos": 1
+    },
+    {
+     "div": "Junior",
+     "team": "45 Giri",
+     "nation": "IT",
+     "pos": 2
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Fever 2",
+     "nation": "IT",
+     "pos": 3
+    },
+    {
+     "div": "Junior",
+     "team": "Kiss My Disc",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Junior",
+     "team": "Hard Disk",
+     "nation": "",
+     "pos": 5
+    },
+    {
+     "div": "Junior",
+     "team": "Tropical Grem",
+     "nation": "IT",
+     "pos": 6
+    },
+    {
+     "div": "Junior",
+     "team": "Black Hawks Down",
+     "nation": "",
+     "pos": 7
+    },
+    {
+     "div": "Junior",
+     "team": "Lions",
+     "nation": "",
+     "pos": 8
     }
    ]
   },
@@ -6525,7 +7134,8 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Solo vincitori e premio Spirit (albo d’oro, niente classifica completa)."
+    "Classifica finale dal database del torneo.",
+    "Premi Spirit non noti."
    ],
    "teams": [
     {
@@ -6535,16 +7145,382 @@
      "pos": 1
     },
     {
+     "div": "Open",
+     "team": "SeXXXpensive",
+     "nation": "INT",
+     "pos": 2
+    },
+    {
+     "div": "Open",
+     "team": "CUSB La Fotta",
+     "nation": "IT",
+     "pos": 3
+    },
+    {
+     "div": "Open",
+     "team": "Scandal",
+     "nation": "US",
+     "pos": 4
+    },
+    {
+     "div": "Open",
+     "team": "Big Bang",
+     "nation": "INT",
+     "pos": 5
+    },
+    {
+     "div": "Open",
+     "team": "Cota Rica",
+     "nation": "IT",
+     "pos": 6
+    },
+    {
+     "div": "Open",
+     "team": "Jurassic 5",
+     "nation": "",
+     "pos": 7
+    },
+    {
+     "div": "Open",
+     "team": "Gigolo",
+     "nation": "UA",
+     "pos": 8
+    },
+    {
+     "div": "Open",
+     "team": "Cota G'Old",
+     "nation": "IT",
+     "pos": 9
+    },
+    {
+     "div": "Open",
+     "team": "Zamperl",
+     "nation": "DE",
+     "pos": 10
+    },
+    {
+     "div": "Open",
+     "team": "French Open",
+     "nation": "FR",
+     "pos": 11
+    },
+    {
+     "div": "Open",
+     "team": "Adult Daycare",
+     "nation": "",
+     "pos": 12
+    },
+    {
+     "div": "Open",
+     "team": "Matanga",
+     "nation": "CO",
+     "pos": 13
+    },
+    {
+     "div": "Open",
+     "team": "Russo Turisto",
+     "nation": "RU",
+     "pos": 14
+    },
+    {
+     "div": "Open",
+     "team": "Midnight Cobras",
+     "nation": "RU",
+     "pos": 15
+    },
+    {
+     "div": "Open",
+     "team": "Mohawks",
+     "nation": "GB",
+     "pos": 16
+    },
+    {
+     "div": "Open",
+     "team": "Hardfisch",
+     "nation": "DE",
+     "pos": 17
+    },
+    {
+     "div": "Open",
+     "team": "Canieporci",
+     "nation": "IT",
+     "pos": 18
+    },
+    {
+     "div": "Open",
+     "team": "BIIIM TEAM",
+     "nation": "FR",
+     "pos": 19
+    },
+    {
+     "div": "Open",
+     "team": "CUSB Red Bulls",
+     "nation": "IT",
+     "pos": 20
+    },
+    {
+     "div": "Open",
+     "team": "German Masters",
+     "nation": "DE",
+     "pos": 21
+    },
+    {
+     "div": "Open",
+     "team": "Cota Rica U19",
+     "nation": "IT",
+     "pos": 22
+    },
+    {
+     "div": "Open",
+     "team": "Ultimate Milano",
+     "nation": "IT",
+     "pos": 23
+    },
+    {
+     "div": "Open",
+     "team": "Hot Sweaty Beavers",
+     "nation": "INT",
+     "pos": 24
+    },
+    {
      "div": "Women",
      "team": "Super Hot Pot",
      "nation": "INT",
      "pos": 1
     },
     {
+     "div": "Women",
+     "team": "Cosmic Girls",
+     "nation": "RU",
+     "pos": 2
+    },
+    {
+     "div": "Women",
+     "team": "Bullseye",
+     "nation": "",
+     "pos": 3
+    },
+    {
+     "div": "Women",
+     "team": "Sandschland",
+     "nation": "DE",
+     "pos": 4
+    },
+    {
+     "div": "Women",
+     "team": "Tequila Boom Boom",
+     "nation": "IT",
+     "pos": 5
+    },
+    {
+     "div": "Women",
+     "team": "H.E.U.",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Women",
+     "team": "Swiss women's team",
+     "nation": "CH",
+     "pos": 7
+    },
+    {
+     "div": "Women",
+     "team": "Chupaga",
+     "nation": "FR",
+     "pos": 8
+    },
+    {
+     "div": "Women",
+     "team": "AUT women",
+     "nation": "AT",
+     "pos": 9
+    },
+    {
+     "div": "Women",
+     "team": "GB Masters",
+     "nation": "GB",
+     "pos": 10
+    },
+    {
+     "div": "Women",
+     "team": "Dyki Krali",
+     "nation": "UA",
+     "pos": 11
+    },
+    {
      "div": "Mixed",
      "team": "Made in USSR",
      "nation": "RU",
      "pos": 1
+    },
+    {
+     "div": "Mixed",
+     "team": "Steve French",
+     "nation": "",
+     "pos": 2
+    },
+    {
+     "div": "Mixed",
+     "team": "Corocotta",
+     "nation": "ES",
+     "pos": 3
+    },
+    {
+     "div": "Mixed",
+     "team": "Irish Mixed",
+     "nation": "IE",
+     "pos": 4
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "pos": 5
+    },
+    {
+     "div": "Mixed",
+     "team": "Sandsturm",
+     "nation": "DE",
+     "pos": 6
+    },
+    {
+     "div": "Mixed",
+     "team": "Shocker",
+     "nation": "GB",
+     "pos": 7
+    },
+    {
+     "div": "Mixed",
+     "team": "Jet Set",
+     "nation": "BE",
+     "pos": 8
+    },
+    {
+     "div": "Mixed",
+     "team": "Gold Blend",
+     "nation": "",
+     "pos": 9
+    },
+    {
+     "div": "Mixed",
+     "team": "Team Belgium",
+     "nation": "BE",
+     "pos": 10
+    },
+    {
+     "div": "Mixed",
+     "team": "Crunkzilla",
+     "nation": "",
+     "pos": 11
+    },
+    {
+     "div": "Mixed",
+     "team": "ÄssäMix",
+     "nation": "FI",
+     "pos": 12
+    },
+    {
+     "div": "Mixed",
+     "team": "INNsiders",
+     "nation": "AT",
+     "pos": 13
+    },
+    {
+     "div": "Mixed",
+     "team": "CTA",
+     "nation": "",
+     "pos": 14
+    },
+    {
+     "div": "Mixed",
+     "team": "French Mixed",
+     "nation": "FR",
+     "pos": 15
+    },
+    {
+     "div": "Mixed",
+     "team": "Big Brother",
+     "nation": "",
+     "pos": 16
+    },
+    {
+     "div": "Mixed",
+     "team": "Free Smile Island",
+     "nation": "US",
+     "pos": 17
+    },
+    {
+     "div": "Mixed",
+     "team": "Swiss Mixed",
+     "nation": "CH",
+     "pos": 18
+    },
+    {
+     "div": "Mixed",
+     "team": "AUT Mixed",
+     "nation": "AT",
+     "pos": 19
+    },
+    {
+     "div": "Mixed",
+     "team": "Durhamazing",
+     "nation": "",
+     "pos": 20
+    },
+    {
+     "div": "Mixed",
+     "team": "Not So Brighton",
+     "nation": "GB",
+     "pos": 21
+    },
+    {
+     "div": "Mixed",
+     "team": "HED",
+     "nation": "",
+     "pos": 22
+    },
+    {
+     "div": "Mixed",
+     "team": "Alligators",
+     "nation": "IT",
+     "pos": 23
+    },
+    {
+     "div": "Mixed",
+     "team": "BID",
+     "nation": "IT",
+     "pos": 24
+    },
+    {
+     "div": "Mixed",
+     "team": "DiscoBolo",
+     "nation": "IT",
+     "pos": 25
+    },
+    {
+     "div": "Mixed",
+     "team": "DiscoBolo Juniors",
+     "nation": "IT",
+     "pos": 26
+    },
+    {
+     "div": "Mixed",
+     "team": "Cutting Edge",
+     "nation": "",
+     "pos": 27
+    },
+    {
+     "div": "Mixed",
+     "team": "Brighton Sparks",
+     "nation": "GB",
+     "pos": 28
+    },
+    {
+     "div": "Mixed",
+     "team": "Fermidisc",
+     "nation": "",
+     "pos": 29
     }
    ]
   },
@@ -6553,7 +7529,7 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Solo vincitori e premio Spirit (albo d’oro, niente classifica completa)."
+    "Classifica finale dal database del torneo."
    ],
    "teams": [
     {
@@ -6564,9 +7540,160 @@
     },
     {
      "div": "Open",
+     "team": "SeXXXpensive",
+     "nation": "INT",
+     "pos": 2
+    },
+    {
+     "div": "Open",
+     "team": "UTI",
+     "nation": "GB",
+     "pos": 3
+    },
+    {
+     "div": "Open",
+     "team": "Stinks",
+     "nation": "SE",
+     "pos": 4
+    },
+    {
+     "div": "Open",
+     "team": "Big Bang",
+     "nation": "INT",
+     "pos": 5
+    },
+    {
+     "div": "Open",
+     "team": "Los Dragon",
+     "nation": "US",
+     "pos": 6
+    },
+    {
+     "div": "Open",
+     "team": "Cota G'Old",
+     "nation": "IT",
+     "pos": 7
+    },
+    {
+     "div": "Open",
+     "team": "Pirata Popo",
+     "nation": "FR",
+     "pos": 8
+    },
+    {
+     "div": "Open",
+     "team": "Cota Rica",
+     "nation": "IT",
+     "pos": 9
+    },
+    {
+     "div": "Open",
+     "team": "INNsiders",
+     "nation": "AT",
+     "pos": 10
+    },
+    {
+     "div": "Open",
+     "team": "Zamperl",
+     "nation": "DE",
+     "pos": 11
+    },
+    {
+     "div": "Open",
+     "team": "CUSB La Fotta",
+     "nation": "IT",
+     "pos": 12
+    },
+    {
+     "div": "Open",
+     "team": "Ju-Piter",
+     "nation": "RU",
+     "pos": 13
+    },
+    {
+     "div": "Open",
+     "team": "Mohawks",
+     "nation": "GB",
+     "pos": 14
+    },
+    {
+     "div": "Open",
+     "team": "Canieporci",
+     "nation": "IT",
+     "pos": 15
+    },
+    {
+     "div": "Open",
+     "team": "I Ansiktet",
+     "nation": "SE",
+     "pos": 16
+    },
+    {
+     "div": "Open",
+     "team": "Midnight Cobras",
+     "nation": "RU",
+     "pos": 17
+    },
+    {
+     "div": "Open",
+     "team": "Hardfisch",
+     "nation": "DE",
+     "pos": 18
+    },
+    {
+     "div": "Open",
+     "team": "BIIIM TEAM",
+     "nation": "FR",
+     "pos": 19
+    },
+    {
+     "div": "Open",
      "team": "DY-NO-MITE",
      "nation": "GB",
+     "pos": 20,
      "sotg": true
+    },
+    {
+     "div": "Open",
+     "team": "Cota Rica 2",
+     "nation": "IT",
+     "pos": 21
+    },
+    {
+     "div": "Open",
+     "team": "Ungehobelte Flegel",
+     "nation": "DE",
+     "pos": 22
+    },
+    {
+     "div": "Open",
+     "team": "Mighty Hucks",
+     "nation": "GB",
+     "pos": 23
+    },
+    {
+     "div": "Open",
+     "team": "Johnny Chimpo",
+     "nation": "US",
+     "pos": 24
+    },
+    {
+     "div": "Open",
+     "team": "Team 42",
+     "nation": "DE",
+     "pos": 25
+    },
+    {
+     "div": "Open",
+     "team": "Ultimate Bremen",
+     "nation": "DE",
+     "pos": 26
+    },
+    {
+     "div": "Open",
+     "team": "Hot Sweaty Beavers",
+     "nation": "INT",
+     "pos": 27
     },
     {
      "div": "Women",
@@ -6576,9 +7703,70 @@
     },
     {
      "div": "Women",
+     "team": "Sandschland",
+     "nation": "DE",
+     "pos": 2
+    },
+    {
+     "div": "Women",
+     "team": "E6",
+     "nation": "SE",
+     "pos": 3
+    },
+    {
+     "div": "Women",
+     "team": "Tequila Boom Boom",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Women",
+     "team": "FAB",
+     "nation": "CH",
+     "pos": 5
+    },
+    {
+     "div": "Women",
+     "team": "Glitter Bomb",
+     "nation": "US",
+     "pos": 6
+    },
+    {
+     "div": "Women",
+     "team": "Cosmic Girls",
+     "nation": "RU",
+     "pos": 7
+    },
+    {
+     "div": "Women",
+     "team": "Chupaga",
+     "nation": "FR",
+     "pos": 8
+    },
+    {
+     "div": "Women",
      "team": "Yaka",
      "nation": "FR",
+     "pos": 9,
      "sotg": true
+    },
+    {
+     "div": "Women",
+     "team": "Dyki Krali",
+     "nation": "UA",
+     "pos": 10
+    },
+    {
+     "div": "Women",
+     "team": "Freespeed Ladies",
+     "nation": "CH",
+     "pos": 11
+    },
+    {
+     "div": "Women",
+     "team": "U.G. Army",
+     "nation": "IT",
+     "pos": 12
     },
     {
      "div": "Mixed",
@@ -6588,9 +7776,190 @@
     },
     {
      "div": "Mixed",
+     "team": "Corocotta",
+     "nation": "ES",
+     "pos": 2
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "pos": 3
+    },
+    {
+     "div": "Mixed",
+     "team": "High Five",
+     "nation": "DE",
+     "pos": 4
+    },
+    {
+     "div": "Mixed",
+     "team": "Tornado Lou",
+     "nation": "CZ",
+     "pos": 5
+    },
+    {
+     "div": "Mixed",
+     "team": "Venezuela Mix",
+     "nation": "VE",
+     "pos": 6
+    },
+    {
+     "div": "Mixed",
+     "team": "Outsiterz",
+     "nation": "SK",
+     "pos": 7
+    },
+    {
+     "div": "Mixed",
+     "team": "Jet Set",
+     "nation": "BE",
+     "pos": 8
+    },
+    {
+     "div": "Mixed",
+     "team": "Bittersweet",
+     "nation": "INT",
+     "pos": 9
+    },
+    {
+     "div": "Mixed",
+     "team": "Shocker",
+     "nation": "GB",
+     "pos": 10
+    },
+    {
+     "div": "Mixed",
+     "team": "ZUF",
+     "nation": "CH",
+     "pos": 11
+    },
+    {
+     "div": "Mixed",
+     "team": "Frizzly Bears",
+     "nation": "DE",
+     "pos": 12
+    },
+    {
+     "div": "Mixed",
+     "team": "Sexy Legs",
+     "nation": "EE",
+     "pos": 13
+    },
+    {
+     "div": "Mixed",
+     "team": "Free Smile Island",
+     "nation": "US",
+     "pos": 14
+    },
+    {
+     "div": "Mixed",
+     "team": "Disc-O-Fever",
+     "nation": "DE",
+     "pos": 15
+    },
+    {
+     "div": "Mixed",
+     "team": "Flan Thaï",
+     "nation": "FR",
+     "pos": 16
+    },
+    {
+     "div": "Mixed",
+     "team": "Don't Mess With Tex",
+     "nation": "US",
+     "pos": 17
+    },
+    {
+     "div": "Mixed",
+     "team": "Soul Gringos",
+     "nation": "AT",
+     "pos": 18
+    },
+    {
+     "div": "Mixed",
+     "team": "Ah Ouh Puc",
+     "nation": "FR",
+     "pos": 19
+    },
+    {
+     "div": "Mixed",
+     "team": "Thundering Herd",
+     "nation": "GB",
+     "pos": 20
+    },
+    {
+     "div": "Mixed",
+     "team": "Stockholm Syndromes",
+     "nation": "SE",
+     "pos": 21
+    },
+    {
+     "div": "Mixed",
+     "team": "Boston Tea Party",
+     "nation": "US",
+     "pos": 22
+    },
+    {
+     "div": "Mixed",
+     "team": "Frühmix",
+     "nation": "DE",
+     "pos": 23
+    },
+    {
+     "div": "Mixed",
+     "team": "Morning Glory",
+     "nation": "BE",
+     "pos": 24
+    },
+    {
+     "div": "Mixed",
+     "team": "Battello a Vapore",
+     "nation": "US",
+     "pos": 25
+    },
+    {
+     "div": "Mixed",
+     "team": "S.I.N.D.",
+     "nation": "INT",
+     "pos": 26
+    },
+    {
+     "div": "Mixed",
+     "team": "Laywatch",
+     "nation": "GB",
+     "pos": 27
+    },
+    {
+     "div": "Mixed",
+     "team": "WizMix",
+     "nation": "CH",
+     "pos": 28
+    },
+    {
+     "div": "Mixed",
      "team": "Not So Brighton",
      "nation": "GB",
+     "pos": 29,
      "sotg": true
+    },
+    {
+     "div": "Mixed",
+     "team": "Mwnci See",
+     "nation": "GB",
+     "pos": 30
+    },
+    {
+     "div": "Mixed",
+     "team": "Shemagh",
+     "nation": "AE",
+     "pos": 31
+    },
+    {
+     "div": "Mixed",
+     "team": "Hot Sweaty Beavers",
+     "nation": "INT",
+     "pos": 32
     },
     {
      "div": "Junior",
@@ -6600,9 +7969,46 @@
     },
     {
      "div": "Junior",
+     "team": "Triple T",
+     "nation": "BE",
+     "pos": 2
+    },
+    {
+     "div": "Junior",
+     "team": "CUSB Red Bulls",
+     "nation": "IT",
+     "pos": 3
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Rica Juniors 1",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Junior",
+     "team": "Faccia da Gialli",
+     "nation": "IT",
+     "pos": 5
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Rica Juniors 2",
+     "nation": "IT",
+     "pos": 6
+    },
+    {
+     "div": "Junior",
      "team": "Not So Brighton",
      "nation": "GB",
+     "pos": 7,
      "sotg": true
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Rica Juniors 3",
+     "nation": "IT",
+     "pos": 8
     }
    ]
   },
@@ -6611,7 +8017,8 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Solo vincitori e premio Spirit (albo d’oro, niente classifica completa)."
+    "Classifica finale dal database del torneo.",
+    "“ritirata”: squadra iscritta ma ritirata. Altri due posti ritirati non hanno nome."
    ],
    "teams": [
     {
@@ -6622,9 +8029,237 @@
     },
     {
      "div": "Open",
+     "team": "Cota Rica",
+     "nation": "IT",
+     "pos": 2
+    },
+    {
+     "div": "Open",
+     "team": "SeXXXpensive",
+     "nation": "INT",
+     "pos": 3
+    },
+    {
+     "div": "Open",
+     "team": "CUSB",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Open",
+     "team": "UTI",
+     "nation": "GB",
+     "pos": 5
+    },
+    {
+     "div": "Open",
+     "team": "Scandal",
+     "nation": "US",
+     "pos": 6
+    },
+    {
+     "div": "Open",
+     "team": "Inside Rakete",
+     "nation": "",
+     "pos": 7
+    },
+    {
+     "div": "Open",
+     "team": "Gigolo",
+     "nation": "UA",
+     "pos": 8
+    },
+    {
+     "div": "Open",
+     "team": "Pirata Popo",
+     "nation": "FR",
+     "pos": 9
+    },
+    {
+     "div": "Open",
+     "team": "Clockwork",
+     "nation": "",
+     "pos": 10
+    },
+    {
+     "div": "Open",
+     "team": "Zamperl",
+     "nation": "DE",
+     "pos": 11
+    },
+    {
+     "div": "Open",
+     "team": "Tailspin",
+     "nation": "SE",
+     "pos": 12
+    },
+    {
+     "div": "Open",
+     "team": "Cambo Cakes",
+     "nation": "NL",
+     "pos": 13
+    },
+    {
+     "div": "Open",
+     "team": "Atletico Cota Rica",
+     "nation": "IT",
+     "pos": 14
+    },
+    {
+     "div": "Open",
+     "team": "Sublime",
+     "nation": "GB",
+     "pos": 15
+    },
+    {
+     "div": "Open",
+     "team": "Hardfisch",
+     "nation": "DE",
+     "pos": 16
+    },
+    {
+     "div": "Open",
+     "team": "Ju-Piter",
+     "nation": "RU",
+     "pos": 17
+    },
+    {
+     "div": "Open",
+     "team": "Patatas Bravas",
+     "nation": "ES",
+     "pos": 18
+    },
+    {
+     "div": "Open",
+     "team": "Mohawks",
+     "nation": "GB",
+     "pos": 19
+    },
+    {
+     "div": "Open",
+     "team": "Ungehobelte Flegel",
+     "nation": "DE",
+     "pos": 20
+    },
+    {
+     "div": "Open",
+     "team": "España",
+     "nation": "ES",
+     "pos": 21
+    },
+    {
+     "div": "Open",
+     "team": "FSL",
+     "nation": "CH",
+     "pos": 22
+    },
+    {
+     "div": "Open",
+     "team": "Zoccoli Misti",
+     "nation": "NL",
+     "pos": 23
+    },
+    {
+     "div": "Open",
+     "team": "Good Old Boys",
+     "nation": "DE",
+     "pos": 24
+    },
+    {
+     "div": "Open",
+     "team": "Team 42",
+     "nation": "DE",
+     "pos": 25
+    },
+    {
+     "div": "Open",
+     "team": "BID",
+     "nation": "IT",
+     "pos": 26
+    },
+    {
+     "div": "Open",
+     "team": "Midnight Cobras",
+     "nation": "RU",
+     "pos": 27
+    },
+    {
+     "div": "Open",
+     "team": "Ah Ouh Puc",
+     "nation": "FR",
+     "pos": 28
+    },
+    {
+     "div": "Open",
+     "team": "S.I.N.D.",
+     "nation": "INT",
+     "pos": 29
+    },
+    {
+     "div": "Open",
+     "team": "Kent",
+     "nation": "GB",
+     "pos": 30
+    },
+    {
+     "div": "Open",
+     "team": "Frasba dal Lac",
+     "nation": "IT",
+     "pos": 31
+    },
+    {
+     "div": "Open",
      "team": "Reading Dragons",
      "nation": "GB",
+     "pos": 32,
      "sotg": true
+    },
+    {
+     "div": "Open",
+     "team": "Mighty Hucks",
+     "nation": "GB",
+     "pos": 33
+    },
+    {
+     "div": "Open",
+     "team": "Black Mamba",
+     "nation": "",
+     "pos": 34
+    },
+    {
+     "div": "Open",
+     "team": "High School Girls",
+     "nation": "",
+     "pos": 35
+    },
+    {
+     "div": "Open",
+     "team": "Hot Sweaty Beavers",
+     "nation": "INT",
+     "pos": 36
+    },
+    {
+     "div": "Open",
+     "team": "Some Team",
+     "nation": "",
+     "pos": 37
+    },
+    {
+     "div": "Open",
+     "team": "John Doe",
+     "nation": "",
+     "pos": 38
+    },
+    {
+     "div": "Open",
+     "team": "Ghosts Missing",
+     "nation": "DE",
+     "pos": 39
+    },
+    {
+     "div": "Open",
+     "team": "Salutami 'ntonio",
+     "nation": "IT"
     },
     {
      "div": "Women",
@@ -6634,9 +8269,112 @@
     },
     {
      "div": "Women",
+     "team": "Super Hot Pot",
+     "nation": "INT",
+     "pos": 2
+    },
+    {
+     "div": "Women",
+     "team": "Cosmic Girls",
+     "nation": "RU",
+     "pos": 3
+    },
+    {
+     "div": "Women",
+     "team": "Tequila Boom Boom",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Women",
      "team": "Nadeshiko",
      "nation": "JP",
+     "pos": 5,
      "sotg": true
+    },
+    {
+     "div": "Women",
+     "team": "Woodchicas",
+     "nation": "DE",
+     "pos": 6
+    },
+    {
+     "div": "Women",
+     "team": "Alice who the f*@k is Alice",
+     "nation": "",
+     "pos": 7
+    },
+    {
+     "div": "Women",
+     "team": "CUSB DDT",
+     "nation": "IT",
+     "pos": 8
+    },
+    {
+     "div": "Women",
+     "team": "E6",
+     "nation": "SE",
+     "pos": 9
+    },
+    {
+     "div": "Women",
+     "team": "Miss B",
+     "nation": "",
+     "pos": 10
+    },
+    {
+     "div": "Women",
+     "team": "Hot Beaches",
+     "nation": "CZ",
+     "pos": 11
+    },
+    {
+     "div": "Women",
+     "team": "Freespeed Ladies",
+     "nation": "CH",
+     "pos": 12
+    },
+    {
+     "div": "Women",
+     "team": "Chupaga",
+     "nation": "FR",
+     "pos": 13
+    },
+    {
+     "div": "Women",
+     "team": "España",
+     "nation": "ES",
+     "pos": 14
+    },
+    {
+     "div": "Women",
+     "team": "CUSB Dumps",
+     "nation": "IT",
+     "pos": 15
+    },
+    {
+     "div": "Women",
+     "team": "Strandperlen",
+     "nation": "DE",
+     "pos": 16
+    },
+    {
+     "div": "Women",
+     "team": "HelvetiCut",
+     "nation": "CH",
+     "pos": 17
+    },
+    {
+     "div": "Women",
+     "team": "Tequila Broom Broom",
+     "nation": "IT",
+     "pos": 18
+    },
+    {
+     "div": "Women",
+     "team": "Dyki Krali",
+     "nation": "UA",
+     "pos": 19
     },
     {
      "div": "Mixed",
@@ -6646,9 +8384,237 @@
     },
     {
      "div": "Mixed",
+     "team": "Made in USSR",
+     "nation": "RU",
+     "pos": 2
+    },
+    {
+     "div": "Mixed",
+     "team": "Sandsturm",
+     "nation": "DE",
+     "pos": 3
+    },
+    {
+     "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "pos": 4
+    },
+    {
+     "div": "Mixed",
+     "team": "Magic Toast",
+     "nation": "",
+     "pos": 5
+    },
+    {
+     "div": "Mixed",
+     "team": "Corocotta",
+     "nation": "ES",
+     "pos": 6
+    },
+    {
+     "div": "Mixed",
+     "team": "Team Canada U30",
+     "nation": "CA",
+     "pos": 7
+    },
+    {
+     "div": "Mixed",
+     "team": "Strandgut",
+     "nation": "",
+     "pos": 8
+    },
+    {
+     "div": "Mixed",
+     "team": "Battello a Vapore",
+     "nation": "US",
+     "pos": 9
+    },
+    {
+     "div": "Mixed",
+     "team": "ÄssäMix",
+     "nation": "FI",
+     "pos": 10
+    },
+    {
+     "div": "Mixed",
+     "team": "Frizzly Bears",
+     "nation": "DE",
+     "pos": 11
+    },
+    {
+     "div": "Mixed",
+     "team": "WizMix",
+     "nation": "CH",
+     "pos": 12
+    },
+    {
+     "div": "Mixed",
+     "team": "ZUF",
+     "nation": "CH",
+     "pos": 13
+    },
+    {
+     "div": "Mixed",
+     "team": "Morning Glory",
+     "nation": "BE",
+     "pos": 14
+    },
+    {
+     "div": "Mixed",
+     "team": "Shocker",
+     "nation": "GB",
+     "pos": 15
+    },
+    {
+     "div": "Mixed",
+     "team": "Downtown Brown",
+     "nation": "",
+     "pos": 16
+    },
+    {
+     "div": "Mixed",
+     "team": "Gert Lush",
+     "nation": "",
+     "pos": 17
+    },
+    {
+     "div": "Mixed",
+     "team": "The Infamous Hip-Huck-Apotomous",
+     "nation": "",
+     "pos": 18
+    },
+    {
+     "div": "Mixed",
+     "team": "Thundering Herd",
+     "nation": "GB",
+     "pos": 19
+    },
+    {
+     "div": "Mixed",
+     "team": "Disc-O-Fever",
+     "nation": "DE",
+     "pos": 20
+    },
+    {
+     "div": "Mixed",
+     "team": "2600",
+     "nation": "CO",
+     "pos": 21
+    },
+    {
+     "div": "Mixed",
+     "team": "IzSoGood",
+     "nation": "FR",
+     "pos": 22
+    },
+    {
+     "div": "Mixed",
+     "team": "Ultimus Prime",
+     "nation": "NL",
+     "pos": 23
+    },
+    {
+     "div": "Mixed",
+     "team": "Eurotrash",
+     "nation": "",
+     "pos": 24
+    },
+    {
+     "div": "Mixed",
+     "team": "Polish National Team",
+     "nation": "PL",
+     "pos": 25
+    },
+    {
+     "div": "Mixed",
+     "team": "Big Brother",
+     "nation": "",
+     "pos": 26
+    },
+    {
+     "div": "Mixed",
+     "team": "Golden Ants",
+     "nation": "",
+     "pos": 27
+    },
+    {
+     "div": "Mixed",
+     "team": "The Clan",
+     "nation": "GB",
+     "pos": 28
+    },
+    {
+     "div": "Mixed",
+     "team": "STD",
+     "nation": "",
+     "pos": 29
+    },
+    {
+     "div": "Mixed",
      "team": "Laywatch",
      "nation": "GB",
+     "pos": 30,
      "sotg": true
+    },
+    {
+     "div": "Mixed",
+     "team": "Gobbledygook",
+     "nation": "",
+     "pos": 31
+    },
+    {
+     "div": "Mixed",
+     "team": "CTA",
+     "nation": "",
+     "pos": 32
+    },
+    {
+     "div": "Mixed",
+     "team": "Liquor & Cleats",
+     "nation": "",
+     "pos": 33
+    },
+    {
+     "div": "Mixed",
+     "team": "Jika-MaJika",
+     "nation": "ZA",
+     "pos": 34
+    },
+    {
+     "div": "Mixed",
+     "team": "BeeFree",
+     "nation": "IT",
+     "pos": 35
+    },
+    {
+     "div": "Mixed",
+     "team": "Strandmixer",
+     "nation": "",
+     "pos": 36
+    },
+    {
+     "div": "Mixed",
+     "team": "In Ulm, um Ulm und um Ulm herum",
+     "nation": "DE",
+     "pos": 37
+    },
+    {
+     "div": "Mixed",
+     "team": "Fucktoria",
+     "nation": "",
+     "pos": 38
+    },
+    {
+     "div": "Mixed",
+     "team": "Alligators",
+     "nation": "IT",
+     "pos": 39
+    },
+    {
+     "div": "Mixed",
+     "team": "MXU",
+     "nation": ""
     },
     {
      "div": "Junior",
@@ -6658,9 +8624,58 @@
     },
     {
      "div": "Junior",
+     "team": "Lemon Soda Drinkers",
+     "nation": "IT",
+     "pos": 2
+    },
+    {
+     "div": "Junior",
+     "team": "CUSB Junior",
+     "nation": "IT",
+     "pos": 3
+    },
+    {
+     "div": "Junior",
+     "team": "Canieporci",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Junior",
+     "team": "Phuel",
+     "nation": "",
+     "pos": 5
+    },
+    {
+     "div": "Junior",
+     "team": "Faccia da Gialli",
+     "nation": "IT",
+     "pos": 6
+    },
+    {
+     "div": "Junior",
      "team": "Not So Brighton",
      "nation": "GB",
+     "pos": 7,
      "sotg": true
+    },
+    {
+     "div": "Junior",
+     "team": "VolaBàs",
+     "nation": "",
+     "pos": 8
+    },
+    {
+     "div": "Junior",
+     "team": "Cota Fever",
+     "nation": "IT",
+     "pos": 9
+    },
+    {
+     "div": "Junior",
+     "team": "CUSB Red Bulls",
+     "nation": "IT",
+     "pos": 10
     }
    ]
   },
@@ -6669,7 +8684,8 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Solo vincitori e premio Spirit (albo d’oro, niente classifica completa)."
+    "Classifica finale dal database del torneo.",
+    "Finali registrate 0-0 (Open 27–28 e 29–30, Mixed 21–22): posizioni come salvate nel database."
    ],
    "teams": [
     {
@@ -6680,9 +8696,238 @@
     },
     {
      "div": "Open",
+     "team": "UTI",
+     "nation": "GB",
+     "pos": 2
+    },
+    {
+     "div": "Open",
+     "team": "SeXXXpensive",
+     "nation": "INT",
+     "pos": 3
+    },
+    {
+     "div": "Open",
+     "team": "CUSB La Fotta",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Open",
+     "team": "Stinks",
+     "nation": "SE",
+     "pos": 5
+    },
+    {
+     "div": "Open",
+     "team": "Inside Rakete",
+     "nation": "",
+     "pos": 6
+    },
+    {
+     "div": "Open",
+     "team": "Freespeed",
+     "nation": "CH",
+     "pos": 7
+    },
+    {
+     "div": "Open",
+     "team": "Iznogood",
+     "nation": "FR",
+     "pos": 8
+    },
+    {
+     "div": "Open",
+     "team": "Cota G'Old",
+     "nation": "IT",
+     "pos": 9
+    },
+    {
+     "div": "Open",
+     "team": "Scandal",
+     "nation": "US",
+     "pos": 10
+    },
+    {
+     "div": "Open",
+     "team": "Flugsaurier",
+     "nation": "AT",
+     "pos": 11
+    },
+    {
+     "div": "Open",
+     "team": "Cota Rica",
+     "nation": "IT",
+     "pos": 12
+    },
+    {
+     "div": "Open",
+     "team": "Huck & Sea",
+     "nation": "GB",
+     "pos": 13
+    },
+    {
+     "div": "Open",
+     "team": "Super Mannschaft",
+     "nation": "GB",
+     "pos": 14
+    },
+    {
+     "div": "Open",
+     "team": "Afrodiziak",
+     "nation": "",
+     "pos": 15
+    },
+    {
+     "div": "Open",
+     "team": "Yellow Block",
+     "nation": "",
+     "pos": 16
+    },
+    {
+     "div": "Open",
+     "team": "FSL",
+     "nation": "CH",
+     "pos": 17
+    },
+    {
+     "div": "Open",
+     "team": "Tailspin",
+     "nation": "SE",
+     "pos": 18
+    },
+    {
+     "div": "Open",
+     "team": "Hardfisch",
+     "nation": "DE",
+     "pos": 19
+    },
+    {
+     "div": "Open",
+     "team": "Cambo Cakes",
+     "nation": "NL",
+     "pos": 20
+    },
+    {
+     "div": "Open",
+     "team": "Zamperl",
+     "nation": "DE",
+     "pos": 21
+    },
+    {
+     "div": "Open",
+     "team": "Team 42",
+     "nation": "DE",
+     "pos": 22
+    },
+    {
+     "div": "Open",
+     "team": "Hot Sweaty Beavers",
+     "nation": "INT",
+     "pos": 23
+    },
+    {
+     "div": "Open",
+     "team": "Stolichnaya",
+     "nation": "RU",
+     "pos": 24
+    },
+    {
+     "div": "Open",
+     "team": "Black Panthers",
+     "nation": "CH",
+     "pos": 25
+    },
+    {
+     "div": "Open",
+     "team": "Thor's Boner",
+     "nation": "GB",
+     "pos": 26
+    },
+    {
+     "div": "Open",
+     "team": "Chip Butty",
+     "nation": "GB",
+     "pos": 27
+    },
+    {
+     "div": "Open",
+     "team": "Ah Ouh Puc",
+     "nation": "FR",
+     "pos": 28
+    },
+    {
+     "div": "Open",
+     "team": "Wizards",
+     "nation": "CH",
+     "pos": 29
+    },
+    {
+     "div": "Open",
+     "team": "Willy & de Schelleks",
+     "nation": "BE",
+     "pos": 30
+    },
+    {
+     "div": "Open",
+     "team": "Stockholm Syndromes",
+     "nation": "SE",
+     "pos": 31
+    },
+    {
+     "div": "Open",
+     "team": "Kent",
+     "nation": "GB",
+     "pos": 32
+    },
+    {
+     "div": "Open",
+     "team": "The Brown",
+     "nation": "GB",
+     "pos": 33
+    },
+    {
+     "div": "Open",
+     "team": "Inglourious Basterds",
+     "nation": "",
+     "pos": 34
+    },
+    {
+     "div": "Open",
+     "team": "Flyght Club",
+     "nation": "GB",
+     "pos": 35
+    },
+    {
+     "div": "Open",
+     "team": "45 Giri",
+     "nation": "IT",
+     "pos": 36
+    },
+    {
+     "div": "Open",
+     "team": "MILF",
+     "nation": "GB",
+     "pos": 37
+    },
+    {
+     "div": "Open",
+     "team": "Cutty Sharks",
+     "nation": "",
+     "pos": 38
+    },
+    {
+     "div": "Open",
      "team": "Ghosts Missing",
      "nation": "DE",
+     "pos": 39,
      "sotg": true
+    },
+    {
+     "div": "Open",
+     "team": "CUSB Swings",
+     "nation": "IT",
+     "pos": 40
     },
     {
      "div": "Women",
@@ -6692,21 +8937,263 @@
     },
     {
      "div": "Women",
+     "team": "Tequila Boom Boom",
+     "nation": "IT",
+     "pos": 2
+    },
+    {
+     "div": "Women",
+     "team": "Hot Beaches",
+     "nation": "CZ",
+     "pos": 3
+    },
+    {
+     "div": "Women",
+     "team": "CUSB DDT",
+     "nation": "IT",
+     "pos": 4
+    },
+    {
+     "div": "Women",
      "team": "Copenaghen",
      "nation": "DK",
+     "pos": 5,
      "sotg": true
     },
     {
+     "div": "Women",
+     "team": "The Have",
+     "nation": "GB",
+     "pos": 6
+    },
+    {
+     "div": "Women",
+     "team": "Yaka",
+     "nation": "FR",
+     "pos": 7
+    },
+    {
+     "div": "Women",
+     "team": "Cosmic Girls",
+     "nation": "RU",
+     "pos": 8
+    },
+    {
+     "div": "Women",
+     "team": "HyväHyväHyvä",
+     "nation": "FI",
+     "pos": 9
+    },
+    {
+     "div": "Women",
+     "team": "Brilliance",
+     "nation": "",
+     "pos": 10
+    },
+    {
+     "div": "Women",
+     "team": "Dyki Krali",
+     "nation": "UA",
+     "pos": 11
+    },
+    {
+     "div": "Women",
+     "team": "Freespeed",
+     "nation": "CH",
+     "pos": 12
+    },
+    {
+     "div": "Women",
+     "team": "Damengesellschaft",
+     "nation": "DE",
+     "pos": 13
+    },
+    {
+     "div": "Women",
+     "team": "CUSB Dumps",
+     "nation": "IT",
+     "pos": 14
+    },
+    {
+     "div": "Women",
+     "team": "Swiss Milk",
+     "nation": "CH",
+     "pos": 15
+    },
+    {
+     "div": "Women",
+     "team": "Strandperlen",
+     "nation": "DE",
+     "pos": 16
+    },
+    {
      "div": "Mixed",
-     "team": "AssaMix",
+     "team": "ÄssäMix",
      "nation": "FI",
      "pos": 1
     },
     {
      "div": "Mixed",
+     "team": "Horned Melons",
+     "nation": "US",
+     "pos": 2
+    },
+    {
+     "div": "Mixed",
+     "team": "CGNU",
+     "nation": "",
+     "pos": 3
+    },
+    {
+     "div": "Mixed",
+     "team": "Patatas Bravas",
+     "nation": "ES",
+     "pos": 4
+    },
+    {
+     "div": "Mixed",
+     "team": "Shocker",
+     "nation": "GB",
+     "pos": 5
+    },
+    {
+     "div": "Mixed",
+     "team": "Jet Set",
+     "nation": "BE",
+     "pos": 6
+    },
+    {
+     "div": "Mixed",
+     "team": "Arrrrrrr!",
+     "nation": "INT",
+     "pos": 7
+    },
+    {
+     "div": "Mixed",
+     "team": "Morning Glory",
+     "nation": "BE",
+     "pos": 8
+    },
+    {
+     "div": "Mixed",
+     "team": "Frizzly Bears",
+     "nation": "DE",
+     "pos": 9
+    },
+    {
+     "div": "Mixed",
+     "team": "Laywatch",
+     "nation": "GB",
+     "pos": 10
+    },
+    {
+     "div": "Mixed",
+     "team": "Liquor & Cleats",
+     "nation": "",
+     "pos": 11
+    },
+    {
+     "div": "Mixed",
+     "team": "Ah Ouh Puc",
+     "nation": "FR",
+     "pos": 12
+    },
+    {
+     "div": "Mixed",
+     "team": "Ultimus Prime",
+     "nation": "NL",
+     "pos": 13
+    },
+    {
+     "div": "Mixed",
+     "team": "Disc-O-Fever",
+     "nation": "DE",
+     "pos": 14
+    },
+    {
+     "div": "Mixed",
+     "team": "iPlay",
+     "nation": "",
+     "pos": 15
+    },
+    {
+     "div": "Mixed",
+     "team": "Tech Noir",
+     "nation": "GB",
+     "pos": 16
+    },
+    {
+     "div": "Mixed",
+     "team": "Cheek2Cheek",
+     "nation": "",
+     "pos": 17
+    },
+    {
+     "div": "Mixed",
+     "team": "Golden Ants",
+     "nation": "",
+     "pos": 18
+    },
+    {
+     "div": "Mixed",
+     "team": "STD",
+     "nation": "",
+     "pos": 19
+    },
+    {
+     "div": "Mixed",
+     "team": "UFO",
+     "nation": "",
+     "pos": 20
+    },
+    {
+     "div": "Mixed",
+     "team": "Tomahawk",
+     "nation": "",
+     "pos": 21
+    },
+    {
+     "div": "Mixed",
      "team": "The Clan",
      "nation": "GB",
+     "pos": 22,
      "sotg": true
+    },
+    {
+     "div": "Mixed",
+     "team": "Tdisco",
+     "nation": "",
+     "pos": 23
+    },
+    {
+     "div": "Mixed",
+     "team": "Bivni",
+     "nation": "RU",
+     "pos": 24
+    },
+    {
+     "div": "Mixed",
+     "team": "FAB",
+     "nation": "CH",
+     "pos": 25
+    },
+    {
+     "div": "Mixed",
+     "team": "Lightning within 5",
+     "nation": "US",
+     "pos": 26
+    },
+    {
+     "div": "Mixed",
+     "team": "Disc Jockeys Dahlem",
+     "nation": "DE",
+     "pos": 27
+    },
+    {
+     "div": "Mixed",
+     "team": "Multiple Scoregasms",
+     "nation": "",
+     "pos": 28
     },
     {
      "div": "Junior",
@@ -6716,9 +9203,52 @@
     },
     {
      "div": "Junior",
+     "team": "Sun of a Beach",
+     "nation": "",
+     "pos": 2
+    },
+    {
+     "div": "Junior",
+     "team": "Lemon Soda Drinkers",
+     "nation": "IT",
+     "pos": 3
+    },
+    {
+     "div": "Junior",
      "team": "Mighty Hucks",
      "nation": "GB",
+     "pos": 4,
      "sotg": true
+    },
+    {
+     "div": "Junior",
+     "team": "Joker",
+     "nation": "IT",
+     "pos": 5
+    },
+    {
+     "div": "Junior",
+     "team": "Racoon Hunters",
+     "nation": "FI",
+     "pos": 6
+    },
+    {
+     "div": "Junior",
+     "team": "Alligators",
+     "nation": "IT",
+     "pos": 7
+    },
+    {
+     "div": "Junior",
+     "team": "Eagles",
+     "nation": "",
+     "pos": 8
+    },
+    {
+     "div": "Junior",
+     "team": "Thundercatch",
+     "nation": "GB",
+     "pos": 9
     }
    ]
   },
@@ -8099,7 +10629,7 @@
    "special": false,
    "finals": [],
    "notes": [
-    "Junior: Thundercatch 1 compare due volte (5° e 9° posto), come nel libro."
+    "Junior: il libro riporta Thundercatch 1 anche al 9° posto; il database del torneo indica Thundercatch 2."
    ],
    "teams": [
     {
@@ -8720,7 +11250,7 @@
     },
     {
      "div": "Junior",
-     "team": "Thundercatch 1",
+     "team": "Thundercatch 2",
      "nation": "GB",
      "pos": 9
     }
@@ -13072,6 +15602,9 @@
    },
    "special": false,
    "finals": [],
+   "notes": [
+    "Open: il database del torneo inverte le posizioni 29–30 (Wunderteam, Meltdown) e 45–46 (Mwnci See, Old Ones); qui è seguito l’ordine del libro e del sito ufficiale."
+   ],
    "teams": [
     {
      "div": "Open",

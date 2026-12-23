@@ -51,6 +51,26 @@
 .tm-search input::placeholder { color: var(--ink-2); }
 .tm-search input:focus-visible { outline: 2px solid var(--blue-deep); outline-offset: 2px; }
 
+/* ---------- Ricerca globale nella testata (sopra le annate, Figma 952:1365) ---------- */
+/* Una sola ricerca per squadra o nazione su ogni annata e divisione. */
+.tm-headaside { display: grid; justify-items: end; align-content: end; gap: var(--s5); }
+.tm-headaside .rf-head__ill { margin: 0; }
+.tm-search--global { width: min(24rem, 32vw); }
+@media (min-width: 681px) { .tm-search--global { min-width: 18rem; } }
+
+/* Risultati: tutte le annate e divisioni insieme, raggruppate per edizione */
+body.is-gsearch .tm-yearbar,
+body.is-gsearch .tm-year { display: none; }
+.tm-results { display: grid; gap: var(--s7); }
+.tm-results__count { color: var(--ink-2); font-size: var(--fs-sm); }
+.tm-results__count[hidden] { display: none; }
+.tm-results__body { display: grid; gap: var(--s7); }
+.tm-rgroup { display: grid; gap: var(--s4); }
+.tm-rgroup__y { font: 700 var(--fs-2xl)/1 var(--display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.tm-rgroup__list { display: grid; gap: var(--s2); }
+.tm-row__div { flex: none; display: inline-grid; place-items: center; height: 1.5rem; padding: 0 var(--s3); border-radius: 999px; background: var(--mist); color: var(--ink-2); font-size: var(--fs-xs); font-weight: 700; text-box: trim-both cap alphabetic; }
+.tm-row.is-podium .tm-row__div { background: var(--white); }
+
 /* Due colonne: lista a sinistra, finali o scheda dello stato a destra */
 .tm-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 25.5rem); gap: var(--s7) 2.5rem; align-items: start; padding-top: var(--s6); }
 .tm-main { display: grid; gap: var(--s6); }
@@ -143,6 +163,9 @@
   .tm-finals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
+  /* La ricerca, in testata, va a tutta larghezza sotto il testo (l'illustrazione è nascosta) */
+  .tm-headaside { margin-top: var(--s5); justify-items: stretch; }
+  .tm-search--global { width: 100%; }
   .tm-yearbar { margin-top: var(--s6); margin-inline: calc(-1 * var(--gutter)); }
   .tm-years { padding-inline: var(--gutter); gap: 0; }
   .tm-years button { padding: 0 var(--s5); }

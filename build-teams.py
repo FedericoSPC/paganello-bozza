@@ -12,7 +12,7 @@
 import json, random
 from pathlib import Path
 
-V = "20261222e"
+V = "20261223a"
 SCHED = "https://schedule.paganello.com/"
 FORM = "https://forms.gle/"
 YT = "https://www.youtube.com/@ULTIdotTV"
@@ -54,7 +54,7 @@ T = {
     kicker="Every edition, every team", h1="Teams",
     lead="Final placements of every division and the finals on video. The list of the current edition goes up only when it is official.",
     years="Edition", divs="Division", search_l="Search a team or a nation", search_ph="Search a team or a nation…",
-    none="No team matches your search.", teams="teams", pos="Position", seed="Seed",
+    none="No team matches your search.", teams="teams", editions="editions", pos="Position", seed="Seed",
     placement="Final placement", seeding="Initial seeding",
     more="See the full placement", less="Show the podium only",
     finals_h="The finals", finals_more="See all on YouTube", final="final",
@@ -100,7 +100,7 @@ T = {
     kicker="Ogni edizione, ogni squadra", h1="Squadre",
     lead="I piazzamenti finali di ogni divisione e le finali in video. La lista dell’edizione in corso esce solo quando è ufficiale.",
     years="Edizione", divs="Divisione", search_l="Cerca una squadra o una nazione", search_ph="Cerca una squadra o una nazione…",
-    none="Nessuna squadra corrisponde alla ricerca.", teams="squadre", pos="Posizione", seed="Seed",
+    none="Nessuna squadra corrisponde alla ricerca.", teams="squadre", editions="edizioni", pos="Posizione", seed="Seed",
     placement="Classifica finale", seeding="Seeding iniziale",
     more="Vedi tutta la classifica", less="Mostra solo il podio",
     finals_h="Le finali", finals_more="Vedi tutti su YouTube", final="finale",
@@ -172,12 +172,11 @@ def page(k):
         if c == "INT": return f'<span class="tm-nat" title="{t["intl_t"]}">{t["intl"]}</span>'
         return f'<span class="tm-nat">{c}</span>' if c else '<span class="tm-nat tm-nat--none">–</span>'
 
-    # Strumenti comuni: divisioni (una alla volta, come in Figma) e ricerca su tutte le divisioni dell'anno
+    # Strumenti comuni: divisioni (una alla volta, come in Figma). La ricerca è unica, nella testata (sopra le annate).
     def tools(y, divs):
         pills = "".join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-pick="{d}">{d}</button>' for i, d in enumerate(divs))
         return f'''      <div class="tm-tools">
         <div class="tm-pills" role="group" aria-label="{t["divs"]} {y["year"]}">{pills}</div>
-        <label class="tm-search"><span class="sr">{t["search_l"]}</span>{SEARCH}<input type="search" placeholder="{t["search_ph"]}" autocomplete="off" data-team-search></label>
       </div>'''
 
     def block(y, d, rows, current, sfx=""):
@@ -395,7 +394,10 @@ def page(k):
       <h1 id="tm-title">{t["h1"]}</h1>
       <p class="rf-lead">{t["lead"]}</p>
     </div>
-    <img class="rf-head__ill" src="{r}img/figma/naive-lisca.svg" alt="" width="140" height="140">
+    <div class="tm-headaside">
+      <img class="rf-head__ill" src="{r}img/figma/naive-lisca.svg" alt="" width="140" height="140">
+      <label class="tm-search tm-search--global"><span class="sr">{t["search_l"]}</span>{SEARCH}<input type="search" placeholder="{t["search_ph"]}" autocomplete="off" data-global-search aria-controls="tm-results"></label>
+    </div>
   </div>
   <div class="tm-yearbar">
     <div class="tm-years" role="tablist" aria-label="{t["years"]}" data-tabs>
@@ -406,6 +408,11 @@ def page(k):
 
 <!-- 2 · Un anno alla volta: l'anno in corso segue la fase; gli altri sono l'archivio -->
 <section class="tm" aria-labelledby="tm-title">
+  <div class="tm-results" id="tm-results" data-results data-l-teams="{t["teams"]}" data-l-editions="{t["editions"]}" aria-live="polite" hidden>
+    <p class="tm-results__count" data-results-count></p>
+    <div class="tm-results__body" data-results-body></div>
+    <p class="tm-note tm-results__none" data-results-none hidden>{t["none"]}</p>
+  </div>
 {panels}
 </section>
 
