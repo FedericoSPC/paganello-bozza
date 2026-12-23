@@ -25,7 +25,7 @@ SEARCH = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><ci
 PLAY = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>'
 DIVS = ["Real Mixed", "Loose Mixed", "Open", "Women", "U20", "U15"]   # divisioni dell'edizione in corso
 # Ordine delle divisioni nell'archivio: negli anni sono cambiate (Mixed unica fino al 2023, U17 e Junior)
-ORDER = ["Real Mixed", "Loose Mixed", "Mixed", "Open", "Women", "U20", "U17", "Junior", "U15"]
+ORDER = ["Real Mixed", "Loose Mixed", "Mixed", "Open", "Women", "U20", "U17", "Junior", "U15", "Middle School"]
 
 here = Path(__file__).parent
 _DATA = json.loads((here / "data" / "teams-archive.json").read_text(encoding="utf-8"))
@@ -62,6 +62,7 @@ T = {
     teams_none="The teams of this edition aren’t in the archive yet.",
     cancelled="Paganello 2020 was cancelled because of the pandemic.",
     special="Special autumn edition, two days only: {d}.",
+    nopos="For some teams this year the final placement isn’t known.",
     tie="tied", sotg_check="Spirit award to be confirmed", sotg_note="Spirit award to be confirmed: {d}.",
     intl="Intl", intl_t="International team", sotg="SOTG", sotg_t="Spirit of the Game award",
     sample="Sample data for the draft: the real list will replace it.",
@@ -107,6 +108,7 @@ T = {
     teams_none="Le squadre di questa edizione non sono ancora nell’archivio.",
     cancelled="Il Paganello 2020 è stato annullato per la pandemia.",
     special="Edizione speciale d’autunno, di soli due giorni: {d}.",
+    nopos="Per alcune squadre di quest’anno la posizione finale non è nota.",
     tie="pari merito", sotg_check="Premio Spirit da confermare", sotg_note="Premio Spirit da confermare: {d}.",
     intl="Int.", intl_t="Squadra internazionale", sotg="SOTG", sotg_t="Premio Spirit of the Game",
     sample="Dati di esempio della bozza: verranno sostituiti dalla lista vera.",
@@ -184,18 +186,25 @@ def page(k):
         items = []
         for x in rows:
             if current:
-                cls, num, lab = "tm-row", x["seed"], t["seed"]
+                cls = "tm-row"
+                pos_html = f'<span class="sr">{t["seed"]} </span>{x["seed"]}'
             else:
-                pod = x["pos"] <= 3
-                cls = "tm-row" + (" is-podium" if pod else "") + (" is-sotg" if x.get("sotg") else "")
-                num, lab = x["pos"], t["pos"]
-                if x.get("tie"): num, lab = f'{x["tie"]}<span class="sr"> ({t["tie"]})</span>', t["pos"]
+                p = x.get("pos")
+                pod = isinstance(p, int) and p <= 3
+                nopos = p is None
+                cls = "tm-row" + (" is-podium" if pod else "") + (" is-nopos" if nopos else "") + (" is-sotg" if x.get("sotg") else "")
+                if x.get("tie"):
+                    pos_html = f'<span class="sr">{t["pos"]} </span>{x["tie"]}<span class="sr"> ({t["tie"]})</span>'
+                elif nopos:
+                    pos_html = ""
+                else:
+                    pos_html = f'<span class="sr">{t["pos"]} </span>{p}'
             chk = x.get("sotg_check")
             sotg = (f' <span class="tm-sotg{" tm-sotg--check" if chk else ""}" title="{t["sotg_check"] if chk else t["sotg_t"]}">{t["sotg"]}{"?" if chk else ""}</span>'
                     if (not current and x.get("sotg")) else "")
-            items.append(f'<li class="{cls}" data-row><span class="tm-row__pos"><span class="sr">{lab} </span>{num}</span><span class="tm-row__team">{esc(x["team"])}{sotg}</span>{nation(x["nation"])}</li>')
+            items.append(f'<li class="{cls}" data-row><span class="tm-row__pos">{pos_html}</span><span class="tm-row__team">{esc(x["team"])}{sotg}</span>{nation(x["nation"])}</li>')
         title = t["seeding"] if current else t["placement"]
-        hidden_rows = sum(1 for x in rows if not current and x["pos"] > 3 and not x.get("sotg"))
+        hidden_rows = sum(1 for x in rows if not current and not (isinstance(x.get("pos"), int) and x["pos"] <= 3) and not x.get("sotg"))
         more = (f'\n          <button type="button" class="tm-more" aria-expanded="false" aria-controls="{lid}" data-more data-less="{t["less"]}">{t["more"]}</button>'
                 if hidden_rows else "")
         return f'''        <div class="tm-block{" tm-block--seed" if current else ""}" data-block="{d}">
@@ -270,9 +279,10 @@ def page(k):
     </div>'''
         if y["teams"]:
             divs = [d for d in ORDER if any(x["div"] == d for x in y["teams"])]
-            blocks = "\n".join(block(y, d, sorted([x for x in y["teams"] if x["div"] == d], key=lambda x: x["pos"]), False) for d in divs)
+            blocks = "\n".join(block(y, d, sorted([x for x in y["teams"] if x["div"] == d], key=lambda x: (x.get("pos") is None, x.get("pos") or 0)), False) for d in divs)
             notes = []
             if y.get("special") and y.get("dates"): notes.append(t["special"].format(d=y["dates"][k]))
+            if any("pos" not in x for x in y["teams"]): notes.append(t["nopos"])
             chk = [x["div"] for x in y["teams"] if x.get("sotg_check")]
             if chk: notes.append(t["sotg_note"].format(d=", ".join(f'{x} {y["year"]}' for x in chk)))
             sample = "".join(f'\n            <p class="tm-sample">{n}</p>' for n in notes)

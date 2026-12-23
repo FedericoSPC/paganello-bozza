@@ -67,7 +67,7 @@ T = {
           ("Freestyle","Acrobatics with the disc, alone, in pairs or in threes. As in gymnastics or figure skating, every routine is performed to music in front of a panel of judges and the crowd. A show, guaranteed."),
           ("Beyond the fields","The welcome party opens the weekend on Friday night, right on the beach. Then concerts, parties until morning and activities for children: anyone can try throwing a disc.")],
     stats=[("36","edition in 2027"),("6","divisions"),("166","teams"),("20+","nations")],
-    honour="Roll of honour: the winners of every edition since 1991 are in Teams",
+    honour="Every edition since 1991, with winners and placements, is in Teams",
     crew_h="Crew", crew_p="The people who build Paganello every year.",
     crew_note="Hypothetical crew: names, roles and photos to be confirmed.", people="people",
     green_h="Green Paganello", green_p="Since 2008, the project to make the tournament fully sustainable, for the environment and for people. It improves every year.",
@@ -134,7 +134,7 @@ T = {
           ("Freestyle","Acrobazie con il disco, da soli, in coppia o in tre. Come nella ginnastica o nel pattinaggio artistico, ogni esercizio si esegue a ritmo di musica davanti a una giuria e al pubblico. Spettacolo garantito."),
           ("Oltre i campi","Il welcome party apre il weekend il venerdì sera, direttamente in spiaggia. Poi concerti, feste fino al mattino e attività per i bambini: chiunque può provare a lanciare un disco.")],
     stats=[("36","edizione nel 2027"),("6","divisioni"),("166","squadre"),("20+","nazioni")],
-    honour="Albo d’oro: i vincitori di ogni edizione dal 1991 sono in Squadre",
+    honour="Ogni edizione dal 1991, con vincitori e piazzamenti, è in Squadre",
     crew_h="Crew", crew_p="Le persone che costruiscono il Paganello ogni anno.",
     crew_note="Crew ipotetica: nomi, ruoli e foto da confermare.", people="persone",
     green_h="Green Paganello", green_p="Dal 2008, il progetto per rendere il torneo del tutto sostenibile, per l’ambiente e per le persone. Migliora ogni anno.",
@@ -207,7 +207,7 @@ ABOUT = r'''<main id="contenuto">
   </ul>
 </nav>
 
-<!-- 2 · Storia: testo e numeri chiave; l'albo d'oro resta in Squadre -->
+<!-- 2 · Storia: testo e numeri chiave; l'archivio per anno è in Squadre -->
 <section class="ed-sec" id="story" aria-labelledby="h-story">
   <div class="ed-sec__head">
     <h2 id="h-story">{t["story_h"]}</h2>
@@ -216,7 +216,7 @@ ABOUT = r'''<main id="contenuto">
   <div class="ab-story">
     <div class="ab-story__text">
 {story}
-      <p class="ab-story__link"><a class="link" href="teams.html#yalbo">{t["honour"]} {ARROW}</a></p>
+      <p class="ab-story__link"><a class="link" href="teams.html">{t["honour"]} {ARROW}</a></p>
     </div>
     <ul class="ab-stats">
 {stats}
